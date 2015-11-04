@@ -10,6 +10,6 @@ Some classes or files are in the repository that maybe should not be because the
 
 Many of the JUnit tests do not include assert statements.
 
-We've started an issue list at https://github.com/cmu-phil/tetrad/issues](https://github.com/cmu-phil/tetrad/issues) that will track these and other issues that come up.
+We've started an issue list at [https://github.com/cmu-phil/tetrad/issues](https://github.com/cmu-phil/tetrad/issues) that will track these and other issues that come up.
 
 Joe R.
