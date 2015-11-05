@@ -31,3 +31,7 @@ If these instructions don't work for you, please let us know. (Just open an issu
 15. Click OK.
 
 16. Click the little green triangle to the right of the dropdown. The GUI should launch.
+
+Oh and...
+
+- Make sure the language level is set to 1.7 at least, preferably 1.8. Look in File->Project Structure and File->Project Structure->Modules->Sources.
