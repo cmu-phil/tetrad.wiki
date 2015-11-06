@@ -2,7 +2,7 @@ If these instructions don't work for you, please let us know. (Just open an issu
 
 1. Google, download and install the latest IntelliJ IDEA CE (free).
 
-2. If you don't have the latest Java install, install it. Google "oracle java download" and choose the latest JDK for your platform.
+2. If you don't have the latest Java installed, install it. Google "oracle java download" and choose the latest JDK for your platform.
 
 3. Fork the Tetrad repository and clone it to your desktop. Figure out where it went. On a Mac, it went to your Documents folder.
 
