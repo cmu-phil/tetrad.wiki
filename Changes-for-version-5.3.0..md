@@ -1,5 +1,7 @@
 This version is mainly about the conversion of Tetrad from an Ant-based project (of 15 years) to an open-source Maven-based project. There are many code-level changes; the interested party is encouraged to look at the code and issues in the issue tracker that are marked for this release. These should stabilize soon. 
 
+We plan to release this version (i.e. stop publishing snapshots) on November 30, 2015.
+
 Some specific (code-level) changes are as follows:
 
 - In accordance with Maven tradition, version numbers will change from the format a.b.c-d to a.b.c going forward, with snapshots. We will start this with the version 5.3.0. All interim builds will be "snapshot" builds, as with the Maven model.
