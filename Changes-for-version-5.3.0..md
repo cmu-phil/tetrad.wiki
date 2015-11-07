@@ -1,5 +1,7 @@
 This version is mainly about the conversion of Tetrad from an Ant-based project (of 15 years) to an open-source Maven-based project. There are many code-level changes; the interested party is encouraged to look at the code and issues in the issue tracker that are marked for this release. These should stabilize soon. 
 
+No major new features have been added.
+
 We plan to release this version (i.e. stop publishing snapshots) on November 30, 2015.
 
 Some specific (code-level) changes are as follows:
