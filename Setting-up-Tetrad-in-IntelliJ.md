@@ -1,3 +1,5 @@
+*Hold on...we just created submodules for the project...the instructions have changed to something we're not sure of yet...*
+
 If these instructions don't work for you, please let us know. (Just open an issue at https://github.com/cmu-phil/tetrad/issues.)
 
 1. Google, download and install the latest IntelliJ IDEA CE (free).
