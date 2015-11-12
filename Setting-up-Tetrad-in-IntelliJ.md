@@ -1,5 +1,3 @@
-*Hold on...we just created submodules for the project...the instructions have changed to something we're not sure of yet...*
-
 If these instructions don't work for you, please let us know. (Just open an issue at https://github.com/cmu-phil/tetrad/issues.)
 
 1. Google, download and install the latest IntelliJ IDEA CE (free).
@@ -14,7 +12,7 @@ If these instructions don't work for you, please let us know. (Just open an issu
 
 6. Select the *folder* for the Tetrad project you just cloned to your desktop.
 
-7. Click OK until the project is set up. If it asks you to add git root, say yes. If it gives you a choice of Java versions, choose 1.7 or higher. Preferably 1.8.
+7. Click OK until the project is set up. If it asks you to add git root, say yes. If it gives you a choice of Java versions, choose 1.7 or higher. Preferably 1.8. (Choose the most recent version if given a choice.) If it asks you whether you want to set it up as a Maven project, say yes. Please, say yes.
 
 8. Click Maven Projects on the right margin.
 
