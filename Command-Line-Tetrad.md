@@ -1,10 +1,10 @@
 ###Command Line Tetrad
 
-We have a rather rudimentary command line Tetrad facility. At some point it will have to be improved, since a lot of people actually use it, but it works for what it does.
+We have a rather rudimentary command line Tetrad facility. At some point it will have to be improved, since a lot of people actually use it. But it works for what it does.
 
-These are the old instructions. Only the jar path is updated. But they should still work.
+These are the old instructions. Only the jar path is updated.
 
-Step 1: Find the command line jar online. The latest one is:
+Step 1: Find the command line jar online. The latest one as of 11/13/2015 is:
 
 http://www.phil.cmu.edu/projects/tetrad_download/maven/edu/cmu/lib-tetrad/5.3.0-SNAPSHOT/lib-tetrad-5.3.0-20151113.150857-1-tetradcmd.jar
 
