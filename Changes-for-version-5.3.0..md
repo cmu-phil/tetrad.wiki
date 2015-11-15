@@ -8,7 +8,7 @@ Some specific (code-level) changes are as follows:
 
 - In accordance with Maven tradition, version numbers will change from the format a.b.c-d to a.b.c going forward, with snapshots. We will start this with the version 5.3.0. All interim builds will be "snapshot" builds, as with the Maven model.
 
-- Javadocs will now be generated as part of the lifecycle site goal. These throw formatting errors currently that need to be fixed.
+- Javadocs will now be generated as part of the lifecycle site goal. Most of the formatting errors for these have been fixed, though warnings are still issued due to missing or incomplete @param tags.
 
 - (Almost) every class now has a class-level doc.
 
