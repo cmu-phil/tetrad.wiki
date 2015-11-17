@@ -10,7 +10,7 @@ If these instructions don't work for you, please let us know. (Just open an issu
 
 5. Select File->New->Project from Existing Sources.
 
-6. Select the *folder* for the Tetrad project you just cloned to your desktop.
+6. Find the folder for the Tetrad project you just cloned to your desktop. Select the "pom.xml" file just inside of it. (Careful, there are "pom.xml" files inside of subfolders. Don't pick those.)
 
 7. Click OK until the project is set up. If it asks you to add git root, say yes. If it gives you a choice of Java versions, choose 1.7 or higher. Preferably 1.8. (Choose the most recent version if given a choice.) If it asks you whether you want to set it up as a Maven project, say yes. Please, say yes.
 
