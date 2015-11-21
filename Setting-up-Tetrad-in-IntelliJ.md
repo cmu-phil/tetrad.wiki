@@ -1,4 +1,4 @@
-If these instructions don't work for you, please let us know. (Just open an issue at https://github.com/cmu-phil/tetrad/issues.)
+If these instructions don't work for you, please let us know. (Just open an issue at https://github.com/cmu-phil/tetrad/issues.) If someone wants to add instructions for setting up Tetrad in Eclipse, feel free.
 
 1. Google, download and install the latest IntelliJ IDEA CE (free).
 
