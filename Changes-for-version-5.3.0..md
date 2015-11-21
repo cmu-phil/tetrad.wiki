@@ -10,7 +10,7 @@ DMSearch -- searches for endogenous latents, on the assumption that there is no 
 
 Misclassifications -- displays a confusion matrix of edge types for two graphs with the same nodes. In the Comparisons box.
 
-We have fixed a few bugs.
+Bug fixes:
 
 - FOFC was not scaling well with sample size.
 
