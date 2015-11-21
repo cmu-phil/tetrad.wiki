@@ -2,7 +2,7 @@ This version is mainly about the conversion of Tetrad from an Ant-based project 
 
 We plan to release this version (i.e. stop publishing snapshots) on November 30, 2015.
 
-There are many code-level changes; the interested party is encouraged to look at the code and issues in the issue tracker that we have marked for this release. The most important of these is that we have converted the repository into a multi-module format, with the module lib-tetrad being the "model" code and the module tetrad being the "view" code, both referred to by tetrad-parent.
+There are many code-level changes; the interested party is encouraged to look at the issues in the issue tracker that we have marked for this release. The most important of these is that we have converted the repository into a multi-module format, with the module lib-tetrad being the "model" code and the module tetrad being the "view" code, both referred to by tetrad-parent.
 
 New features:
 
