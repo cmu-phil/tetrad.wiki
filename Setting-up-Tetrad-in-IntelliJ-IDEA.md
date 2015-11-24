@@ -1,6 +1,6 @@
 If these instructions don't work for you, please let us know. (Just open an issue at https://github.com/cmu-phil/tetrad/issues.) If someone wants to add instructions for setting up Tetrad in Eclipse, feel free.
 
-1. Google, download and install the latest IntelliJ IDEA CE (free).
+1. Google, download and install the latest IntelliJ IDEA CE (free). This needs to be at least version 15 for these instructions to work.
 
 2. If you don't have the latest Java installed, install it. Google "oracle java download" and choose the latest JDK for your platform.
 
