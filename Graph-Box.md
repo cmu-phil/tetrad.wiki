@@ -1,0 +1,1 @@
+The graph box in the main workspace looks like this: ![](http://i393.photobucket.com/albums/pp17/tetrad-cmu/Wiki/Graph%20Box/Graph%20Box_zpspwbgilfm.png)
