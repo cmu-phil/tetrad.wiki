@@ -4,6 +4,8 @@ We plan to release this version on November 30, 2015.
 
 There are many code-level changes; the interested party is encouraged to look at the issues in the issue tracker that we have marked for this release. The most important of these is that we have converted the repository into a multi-module format, with the module lib-tetrad being the "model" code and the module tetrad being the "view" code, both referred to by tetrad-parent.
 
+Due to problems introduced in recent refactorings, LiNG and LiNGAM are being taken out of the interface until they can be reimplemented, hopefully soon.
+
 New features:
 
 DMSearch -- searches for endogenous latents, on the assumption that there is no more than one path from any input to any output.
