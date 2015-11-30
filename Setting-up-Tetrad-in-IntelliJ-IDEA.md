@@ -18,31 +18,24 @@ If these instructions don't work for you, please let us know. (Just open an issu
 
 9. Double click Tetrad->Lifecycle->compile. This operation may take a while. It has to download all of the dependent jars etc.
 
-10. Select Edit Configurations from the drop-down near the top margin.
+10. From the Navigate menu select Class...
 
-11. Click + -> Application.
+11. Type "Tetrad"; select Tetrad in edu.cmu.tetradapp.
 
-12. Set Name to "Tetrad."
-
-13. For "Main Class" click the three dots to the right and type Tetrad. Then select Tetrad. Click OK.
-
-14. For VM Options, type "-Xmx8g", or the amount of memory you have. (That was 8G.)
-
-15. Select module "tetrad."
-
-16. Click OK.
-
-17. Click the little green triangle to the right of the dropdown. The GUI should launch.
+12. When the class comes up in the editor, right-click (command-click) on the name of the class ("Tetrad") and select Run 'Tetrad.main()'.
 
 Please forgive; we have been working hard to fix up Tetrad so that it can be put out for public consumption; it was a lot less public for some 15 years. As a result, the repository has been changing a lot lately, and IntelliJ sometimes has trouble keeping up. If you're having problems, try the following:
 
-(at the tetrad prompt:) git reset --hard
+(at the tetrad prompt:) 
+
+git pull https://github.com/cmu-phil/tetrad
+git reset --hard
 
 Then delete all of the .iml files. (There are 3 of them.) Also, delete the entire .idea directory.
 
 Then in IntelliJ, File->New->New repository from existing sources. Select the tetrad directory. Go through the setup process again. Accept root. Set up as a Maven project.
 
-(at the tetrad prompt:) mvn package
+(at the tetrad prompt:) mvn compile
 
 It should be reset back to normal.
 
