@@ -8,7 +8,7 @@ Due to problems introduced in recent refactorings, LiNG and LiNGAM are being tak
 
 New features:
 
-DMSearch -- searches for endogenous latents, on the assumption that there is no more than one path from any input to any output.
+DMSearch -- searches for endogenous latent structure, on the assumption that input/output variables are known, and the true causal structure is simply connected. For more details see: "What Is Going on Inside the Arrows? Discovering the Hidden Springs in Causal Models" by Alexander Murray-Watters & Clark Glymour, Philosophy of Science, 2015.
 
 Misclassifications -- displays a confusion matrix of edge types for two graphs with the same nodes. In the Comparisons box.
 
@@ -25,4 +25,3 @@ Bug fixes:
 - Tetrad Command was throwing an exception when running the PC algorithm.
 
 - We have fixed a problem several people noticed with loading multiple data sets, where only the first data sets would be loaded multiple times.
-
