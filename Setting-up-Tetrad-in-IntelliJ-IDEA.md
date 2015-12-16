@@ -14,7 +14,7 @@ If these instructions don't work for you, please let us know. (Just open an issu
 
 7. Click OK until the project is set up. If it asks you to add git root, say yes. If it gives you a choice of Java versions, choose 1.7 or higher. Preferably 1.8. (Choose the most recent version if given a choice.) If it asks you whether you want to set it up as a Maven project, say yes. Please, say yes. You may need to tell it where your Java JDK is if you just downloaded one.
 
-8. Click Maven Projects on the right margin.
+8. Click Maven Projects on the right margin. If you don't see it, there is a button on the bottom of IntelliJ that will reveal the Maven Projects tab.
 
 9. Double click Tetrad->Lifecycle->compile. This operation may take a while. It has to download all of the dependent jars etc.
 
