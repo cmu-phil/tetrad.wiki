@@ -29,6 +29,7 @@ Please forgive; we have been working hard to fix up Tetrad so that it can be put
 (at the tetrad prompt:) 
 
 git pull https://github.com/cmu-phil/tetrad
+
 git reset --hard
 
 Then delete all of the .iml files. (There are 3 of them.) Also, delete the entire .idea directory.
