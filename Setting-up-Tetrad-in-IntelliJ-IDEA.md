@@ -23,21 +23,3 @@ If these instructions don't work for you, please let us know. (Just open an issu
 11. Type "Tetrad"; select Tetrad in edu.cmu.tetradapp.
 
 12. When the class comes up in the editor, right-click (command-click) on the name of the class ("Tetrad") and select Run 'Tetrad.main()'.
-
-Please forgive; we have been working hard to fix up Tetrad so that it can be put out for public consumption; it was a lot less public for some 15 years. As a result, the repository has been changing a lot lately, and IntelliJ sometimes has trouble keeping up. If you're having problems, try the following:
-
-(at the tetrad prompt:) 
-
-git pull https://github.com/cmu-phil/tetrad
-
-git reset --hard
-
-Then delete all of the .iml files. (There are 3 of them.) Also, delete the entire .idea directory.
-
-Then in IntelliJ, File->New->New repository from existing sources. Select the tetrad directory. Go through the setup process again. Accept root. Set up as a Maven project.
-
-(at the tetrad prompt:) mvn compile
-
-It should be reset back to normal.
-
-Hopefully, things will normalize soon.
