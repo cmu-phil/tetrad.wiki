@@ -22,4 +22,4 @@ If these instructions don't work for you, please let us know. (Just open an issu
 
 11. Type "Tetrad"; select Tetrad in edu.cmu.tetradapp.
 
-12. When the class comes up in the editor, right-click (command-click) on the name of the class ("Tetrad") and select Run 'Tetrad.main()'.
+12. When the class comes up in the editor, right-click (command-click) on the name of the class ("Tetrad") and select Run 'Tetrad.main()'. This is the word "Tetrad" that follows the words "public final class".
