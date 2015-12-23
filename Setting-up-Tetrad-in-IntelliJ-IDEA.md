@@ -12,7 +12,7 @@ If these instructions don't work for you, please let us know. (Just open an issu
 
 6. Find the folder for the Tetrad project you just cloned to your desktop. Select the "pom.xml" file just inside of it. (Careful, there are "pom.xml" files inside of subfolders. Don't pick those.)
 
-7. Press return repeatedly until the project is set up. That is accept all of the defaults unless you are smarter than the defaults. If it gives you a choice of Java versions, choose the latest, 1.8 or higher. Choose the most recent version if given a choice. If you don't have a Java version in the list, you will have to click the + and select the location where the most recent Java was installed to. You can google it--e.g. google "java install location mac".
+7. Press return repeatedly until the project is set up. That is, accept all of the defaults unless you are smarter than the defaults. If it gives you a choice of Java versions, choose the latest, 1.8 or higher. If you don't have a Java version in the list, you will have to click the + and select the location where the most recent Java you just installed was installed to. You can google it--e.g. google "java install location mac".
 
 8. Click Maven Projects on the right margin. If you don't see it, click the gray button in the lower left corner of the IntelliJ window to reveal it.
 
