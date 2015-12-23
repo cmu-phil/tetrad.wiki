@@ -2,7 +2,7 @@
 
 We have a rather rudimentary command line Tetrad facility. At some point it will have to be improved, since a lot of people actually use it. But it works for what it does.
 
-*Note that this command line gadget will be replaced by a new command line system sometime in the near future and will be removed shortly after.*
+*Note that this command line gadget will be replaced by a new command line system sometime in the near future and will be deprecated shortly after.*
 
 These are the old instructions. Only the jar path is updated.
 
