@@ -12,9 +12,9 @@ If these instructions don't work for you, please let us know. (Just open an issu
 
 6. Find the folder for the Tetrad project you just cloned to your desktop. Select the "pom.xml" file just inside of it. (Careful, there are "pom.xml" files inside of subfolders. Don't pick those.)
 
-7. Click OK until the project is set up. If it gives you a choice of Java versions, choose the latest, 1.8 or higher. (Choose the most recent version if given a choice.) You may need to tell it where your Java JDK is if you just downloaded one.
+7. Click OK until the project is set up. If it gives you a choice of Java versions, choose the latest, 1.8 or higher. (Choose the most recent version if given a choice.) If you don't have a Java version in the list, you will have to click the + and select the location where the most recent Java was installed to. You can google it--e.g. google "java install location mac".
 
-8. Click Maven Projects on the right margin. If you don't see it, there is a button in the lower left corner of the IntelliJ window that will reveal it.
+8. Click Maven Projects on the right margin. If you don't see it, click the gray button in the lower left corner of the IntelliJ window to reveal it.
 
 9. Double click Tetrad->Lifecycle->compile. This operation may take a while. It has to download all of the dependent jars etc.
 
