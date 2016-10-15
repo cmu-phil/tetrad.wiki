@@ -8,7 +8,7 @@ If these instructions don't work for you, please let us know. (Just open an issu
 
 4. Open up IntelliJ.
 
-5. Select File->New->Project from Existing Sources. (Oh wow, I just found out that recent versions of IntelliJ make this difficult. Workaround: When you first open IntelliJ, you will get a silly dialog that's supposed to make things easy for you. Using whatever dastardly means you can devise, get past this dialog. Create an empty project if need be. Then follow the above instructions.)
+5. Select File->New->Project from Existing Sources. (Recent versions of IntelliJ make this difficult. Workaround: When you first open IntelliJ, you will get a silly dialog that's supposed to make things easy for you. Using whatever dastardly means you can devise, get past this dialog. Create an empty project, for instance. Then follow the above instructions.)
 
 6. Find the folder for the Tetrad project you just cloned to your desktop. Select the "pom.xml" file just inside of it. (Careful, there are "pom.xml" files inside of subfolders. Don't pick those.) 
 
