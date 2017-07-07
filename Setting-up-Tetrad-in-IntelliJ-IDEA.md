@@ -4,9 +4,9 @@ If these instructions don't work for you, please let us know. (Just open an issu
 
 2. If you don't have the latest Java installed, install it. Google "oracle java download" and choose the latest JDK for your platform. The Java version needs to be at least version 1.8.
 
-3. Fork the Tetrad repository and clone it to your desktop. Figure out where it went. On a Mac, it went to your Documents folder.
+3. Clone the Tetrad repository. Remember where you put it. If you're not that familiar with the git clone command, fork the Tetrad repository in the interface and follow the instructions to clone it to your desktop. Figure out where it went. On a Mac, it went to your Documents folder.
 
-4. Open up IntelliJ.
+4. Open up IntelliJ. There may be a splash screen. Use your wits to get past it. You don't need it.
 
 5. Select File->New->Project from Existing Sources. (Recent versions of IntelliJ make this difficult. Workaround: When you first open IntelliJ, you will get a silly dialog that's supposed to make things easy for you. Using whatever dastardly means you can devise, get past this dialog. Create an empty project, for instance. Then follow the above instructions.)
 
