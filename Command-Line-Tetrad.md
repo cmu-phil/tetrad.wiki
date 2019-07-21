@@ -1,4 +1,9 @@
-###Command Line Tetrad
+Command Line Tetrad has been superceded by Causal Command:
+
+The project website is at https://github.com/bd2kccd/causal-cmd
+And builds are available at: https://cloud.ccd.pitt.edu/nexus/content/repositories/releases/edu/cmu/causal-cmd/
+
+Command Line Tetrad
 
 We have a rather rudimentary command line Tetrad facility. At some point it will have to be improved, since a lot of people actually use it. But it works for what it does.
 
