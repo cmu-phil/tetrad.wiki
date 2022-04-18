@@ -1,4 +1,4 @@
-Issues fixed version 6.10.0:
+Issues fixed version 7.1.0:
 
 1. Fixed a problem in the data editor in the GUI where if you delete a column sometimes it would just delete the variable name instead.
 1. Changed defaults for (coef low, coef high) to (0.0, 1.0).
