@@ -175,5 +175,6 @@ Issues fixed version 7.1.0:
 1. Deleted many extraneous branches in the GitHub repository.
 1. Revised project README file to use current information.
 1. Updated the IntelliJ WIKI to use current information.
+1. Changed the Tetrad version for the upcoming release to 7.1.0.
 
 
