@@ -1,3 +1,5 @@
+Issues fixed version 6.10.0:
+
 1.	Fixed a problem in the data editor in the GUI where if you delete a column sometimes it would just delete the variable name instead.
 2.	Changed defaults for (coef low, coef high) to (0.0, 1.0).
 3.	Renamed “depth” back to “maximum size of conditioning set”.
@@ -170,3 +172,6 @@
 169.	For MimBuild, switched pattern algorithm to GRaSP.
 170.	Made a better error message for the case where the user tries to create a standardized SEM IM with a time lag model with latent variables.
 171.	Changed method of randomly initializing rows in a Bayes IM conditional probability table (CPT) to use the Beta(alpha, beta) distribution to pick values, where beta = # columns and alpha = beta / 4.0.
+172.	Deleted many extraneous branches in the GitHub repository.
+173.	Revised project README file to use current information.
+174.	Updated the IntelliJ WIKI to use current information.
