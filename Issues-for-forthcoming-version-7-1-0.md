@@ -178,5 +178,6 @@ Issues fixed version 7.1.0:
 1. Changed the Tetrad version for the upcoming release to 7.1.0.
 1. Fixed method in FOFC for generating structure graph from a clustering to handle the case where the clustering is empty.
 1. Pulled over TestGrasp, GraphoidAxioms, and related code from source branch.
+1. Fixed a bug in the GUI cycle checker.
 
 
