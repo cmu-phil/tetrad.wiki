@@ -29,3 +29,4 @@ NEW ALGORITHMS/FEATURES:
 1. Add IM for times series with latent variables.
 1. Convert Tetrad GUI over to using Java FX. (This is important; the interface now uses Swing, which has been outdated for least two decades now.)
 1. Bayes time series parameterization.
+1. Improve the generalized SEM PM to make it more intuitive.
