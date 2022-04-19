@@ -30,3 +30,6 @@ NEW ALGORITHMS/FEATURES:
 1. Convert Tetrad GUI over to using Java FX. (This is important; the interface now uses Swing, which has been outdated for least two decades now.)
 1. Bayes time series parameterization.
 1. Improve the generalized SEM PM to make it more intuitive.
+1. Include the PCP algorithm in Tetrad.
+1. Include the IGES algorithm in Tetrad.
+
