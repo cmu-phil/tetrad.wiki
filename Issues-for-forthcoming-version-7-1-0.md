@@ -16,7 +16,6 @@ Issues fixed version 7.1.0:
 1. Fixing default linear, Gaussian score to BIC, penalty 2.
 1. Per request, removed TsImages and renamed TsFCI to SvarFCI and TsGFCI to SvarGFCI to align with publication.
 1. Consolidated internal methods for getting a DAG from a CPDAG.
-1. Fixed a p-value lookup bug in KCI.
 1. Fixing the problem where for a fixed IM you can’t get a new dataset when you click Simulate.
 1. Changed “Pattern” to “CPDAG” throughout the code for consistency.
 1. Added a new algorithm, GRaSP, to the search box, with manual entry.
@@ -180,5 +179,6 @@ Issues fixed version 7.1.0:
 1. Fixed method in FOFC for generating structure graph from a clustering to handle the case where the clustering is empty.
 1. Pulled over TestGrasp, GraphoidAxioms, and related code from source branch.
 1. Fixed a bug in the GUI cycle checker.
+1. Fixed a p-value lookup bug in KCI.
 
 
