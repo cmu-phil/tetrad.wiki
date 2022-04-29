@@ -180,5 +180,6 @@ Issues fixed version 7.1.0:
 1. Pulled over TestGrasp, GraphoidAxioms, and related code from source branch.
 1. Fixed a bug in the GUI cycle checker.
 1. Fixed a p-value lookup bug in KCI.
+1. Removed dependency on log4j.
 
 
