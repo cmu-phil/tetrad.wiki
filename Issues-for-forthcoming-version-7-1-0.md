@@ -181,5 +181,6 @@ Issues fixed version 7.1.0:
 1. Fixed a bug in the GUI cycle checker.
 1. Fixed p-value lookup in KCI.
 1. Removed dependency on log4j.
+1. Added average degree and density to the Graph Properties dialog.
 
 
