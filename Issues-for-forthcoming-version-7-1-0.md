@@ -183,5 +183,6 @@ Issues fixed version 7.1.0:
 1. Removed dependency on log4j.
 1. Added average degree and density to the Graph Properties dialog.
 1. Fixed bootstrapping code for IMaGES.
+1. Re-added the 'aggressive cycle checking' parameter to Meek rules, checking for the existence of semidirected paths, and set FGES to use it by default.
 
 
