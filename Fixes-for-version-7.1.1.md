@@ -5,3 +5,4 @@ Forthcoming
 1. Removed some profligate copies of Layouts to the layout clipboard.
 1. Work on experimental algorithm BOSS.
 1. Fixed an issue with FCI that was preventing some colliders from being oriented.
+1. Fixed "enabled experimental" so that the Tetrad app remembers the setting from run to run.
