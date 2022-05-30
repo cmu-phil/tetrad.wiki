@@ -4,3 +4,4 @@ Forthcoming
 1. Fixed graph copy/layout so you can once again copy/paste a graph from one Graph box to another by creating a separate clipboard for Layouts.
 1. Removed some profligate copies of Layouts to the layout clipboard.
 1. Work on experimental algorithm BOSS.
+1. Fixed an issue with FCI that was preventing some colliders from being oriented.
