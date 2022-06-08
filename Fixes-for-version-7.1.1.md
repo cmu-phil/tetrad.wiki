@@ -6,3 +6,4 @@ Forthcoming
 1. Work on experimental algorithm BOSS.
 1. Fixed an issue with FCI that was preventing some colliders from being oriented.
 1. Fixed "enabled experimental" so that the Tetrad app remembers the setting from run to run.
+1. Fixed causal order method to find a causal order as close to a given order of nodes as possible.
