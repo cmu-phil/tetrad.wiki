@@ -4,6 +4,6 @@ Upcoming fixes for 7.1.3
 1. Consolidated BOSS, BOSS-Tuck, and King of Bridges into one class with flags.
 1. Made a version of TeyssierScorer, TeyssierScorer2, that uses only scores.
 1. Converted BOSS algorithms to use TeyssierScorer2.
-1. Made a version of BOSS-tuck that calculates causes and effects of a variables or graphs over Markov blanket variables plus target. Allows for multiple targets.
+1. Made a version of BOSS-tuck, BOSS-MB, that calculates causes and effects of a variables or graphs over Markov blanket variables plus target. Allows for multiple targets.
 1. Did some work on IMaGES to allow it to specify time series and do boostrapping.
 1. Pulled the Zhang-Shen score and the Kim et al. scores (for linear Gaussian high dimensional search) back into the current code.
