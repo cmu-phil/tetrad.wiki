@@ -7,3 +7,4 @@ Upcoming fixes for 7.1.3
 1. Made a version of BOSS-tuck, BOSS-MB, that calculates causes and effects of a variables or graphs over Markov blanket variables plus target. Allows for multiple targets.
 1. Did some work on IMaGES to allow it to specify time series and do boostrapping.
 1. Pulled the Zhang-Shen score and the Kim et al. scores (for linear Gaussian high dimensional search) back into the current code.
+1. Renamed MBFS (Markov Blanket Fan Search) to PC-MB for clarity.
