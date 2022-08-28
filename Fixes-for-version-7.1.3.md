@@ -8,3 +8,4 @@ Upcoming fixes for 7.1.3
 1. Did some work on IMaGES to allow it to specify time series and do boostrapping.
 1. Pulled the Zhang-Shen score and the Kim et al. scores (for linear Gaussian high dimensional search) back into the current code.
 1. Renamed MBFS (Markov Blanket Fan Search) to PC-MB for clarity.
+1. Fixed a bug in DagToPag that was generating some reversed edges.
