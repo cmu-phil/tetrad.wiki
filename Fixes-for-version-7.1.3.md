@@ -10,3 +10,4 @@ Upcoming fixes for 7.1.3
 1. Renamed MBFS (Markov Blanket Fan Search) to PC-MB for clarity.
 1. Fixed a bug in DagToPag that was generating some reversed edges.
 1. Made the FCI complete final orientation ruleset the default throughout Tetrad.
+1. Turned on PAG edge coloring for DAG to PAG in GUi.
