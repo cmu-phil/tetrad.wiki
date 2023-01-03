@@ -35,6 +35,21 @@ Upcoming fixes for 7.1.3
 1. Fixed several bugs in bootstrapping; it appears to work correctly now for all algorithm, except for the time series/bootstrapping combo for IMaGES.
 1. Fixed IMaGES so that it can take an arbitrary score.
 1. Making CSTAR non-experimental.
+1. Turned caching back on in the Teyssier scorer (and off in the SEM BIC score), to accommodate different score types.
+1. Made several adjustments to the Markov checker.
+1. Refactored Knowledge, fixing several bugs.
+1. Added some additional statistics to the algorithm comparison and StatsListEditor--notably some PAG comparison to the true DAG statistics (which appear in the GUI when you compare an estimated PAG back to the true DAG with latents).
+1. Added an intron optimization to BOSS.
+1. Switched from floats to doubles for scores.
+1. Fixed the edge comparison dialog so that now it tells the truth.
+1. Some cleanup/correction to the algorithm Comparison class.
+1. Added DAG to PAG method in SearchGraphUtils for convenience.
+1. Added some bidirected edge stats.
+1. Added a note in contributors section for SEI contributors.
+1. Added code for required edges for GRaSP and BOSS.
+
+
+
 
 
 
