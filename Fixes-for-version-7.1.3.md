@@ -47,7 +47,16 @@ Upcoming fixes for 7.1.3
 1. Added some bidirected edge stats.
 1. Added a note in contributors section for SEI contributors.
 1. Added code for required edges for GRaSP and BOSS.
-
+1. Added some context menus in Search and Simulation boxes where possible for saving graph images, showing graph properties, etc., directly without having to make a graph box first.
+1. (For coders.) Got rid of IKnowledge interface and renamed Knowledge2 to Knowledge throughout (since it was the only remaining implementation of Knowledge.
+1. Added some new graph stats to the Graph Properties dialog.
+1. Got rid of unnecessary graph displays in the comparison editors. (These were slowing things down.)
+1. Got rid of some non-working graph layouts.
+1. Fixed edges so that once again for X-->Y and Xo->Y edges the heads of these edges are to the right. Fixed several corresponding such bugs throughout the code.
+1. Added an API to set graph types (DAG, PAG, unspecified). When random graphs are generated, they are stamped as DAGs, and then algorithms find PAGs, they are stamped as PAGs.
+1. Fixed several errant &gt; and &lt; annotations (should be > or <).
+1. Switched to using a library lngamma function.
+1. Fixed several unit tests.
 
 
 
