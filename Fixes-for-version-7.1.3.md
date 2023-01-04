@@ -57,7 +57,7 @@ Upcoming fixes for 7.1.3
 1. Fixed several errant alternate code notations for < or >.
 1. Switched to using a library lngamma function.
 1. Fixed several unit tests.
-1. Fixed a problem with bookmarking in TeyssierScorer. Now you can bookmark once and then to go that same bookmark repeatedly after that.
+1. Changed bookmarking in TeyssierScorer. Now you can bookmark once and then to go that same bookmark repeatedly after that.
 
 
 
