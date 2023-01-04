@@ -1,6 +1,6 @@
 Upcoming fixes for 7.1.3
 
-1. Added CStaR as an experimental algorithm.
+1. Added CStaR as an non-experimental algorithm.
 1. Consolidated BOSS1/2 using a paramter.
 1. Made a version of BOSS called BOSS-MB that calculates causes and effects of a variables or graphs over Markov blanket variables plus target. Allows for multiple targets. Added this as an experimental algorithm.
 1. Did some work on IMaGES to allow it to specify time series and do boostrapping.
