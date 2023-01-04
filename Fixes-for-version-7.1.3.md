@@ -54,7 +54,7 @@ Upcoming fixes for 7.1.3
 1. Got rid of some non-working graph layouts.
 1. Fixed edges so that once again for X-->Y and Xo->Y edges the heads of these edges are to the right. Fixed several corresponding such bugs throughout the code.
 1. Added an API to set graph types (DAG, PAG, unspecified). When random graphs are generated, they are stamped as DAGs, and then algorithms find PAGs, they are stamped as PAGs.
-1. Fixed several errant alternate annotations notations for < or >.
+1. Fixed several errant alternate code notations for < or >.
 1. Switched to using a library lngamma function.
 1. Fixed several unit tests.
 
