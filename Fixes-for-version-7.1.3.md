@@ -12,6 +12,7 @@ Upcoming fixes for 7.1.3
 1. Changed the display of PAG edge coloring; now solid edges are visible, dashed invislble, thick edges definitely direct, think edges not definitely direct.
 1. Added cancel buttons to the Random Graph popup in the GUI.
 1. Fixed the Paths dialog to get rid of duplicates and rendering issues.
+1. Added notation for latent variables to the Paths dialog (putting the latents in parentheses) to make it easy to find latent confounders for PAGs.
 1. Fixed the Fruchterman-Reingold layout so that it doesn't hang
 1. Fixed the Bayes PM parameter setter in the GUI. Made 3-valued the default.
 1. In Graph displays, put Graph/Edges selector into a tab on the right of the display.
