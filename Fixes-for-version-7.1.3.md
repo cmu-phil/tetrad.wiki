@@ -1,6 +1,6 @@
 Upcoming fixes for 7.1.3
 
-1. Added CStaR as an non-experimental algorithm.
+1. Added CStaR as an non-experimental algorithm. Note that the CStaR and Stability Selection tables only appear if logging is enabled, or else in the terminal/console if Tetrad is launched from the command line or run through causal-cmd.
 1. Consolidated BOSS1/2 using a paramter.
 1. Made a version of BOSS called BOSS-MB that calculates causes and effects of a variables or graphs over Markov blanket variables plus target. Allows for multiple targets. Added this as an experimental algorithm.
 1. Did some work on IMaGES to allow it to specify time series and do boostrapping.
@@ -59,6 +59,15 @@ Upcoming fixes for 7.1.3
 1. Switched to using a library lngamma function.
 1. Fixed several unit tests.
 1. Changed bookmarking in TeyssierScorer. Now you can bookmark once and then to go that same bookmark repeatedly after that.
+1. Added function to compute edge probabilities.
+1. Added edge probability column to edge table.
+1. Fixed label for edge probabilities.
+1. Fixed edge coloring.
+1. Fixed missing edge properties.
+1. Added a menu item to the Graph menu in relevant components to set the graph type to PAG (and therefore do PAG coloring).
+1. Set font for logging text area to monospaced.
+
+
 
 
 
