@@ -66,6 +66,7 @@ Upcoming fixes for 7.1.3
 1. Fixed missing edge properties.
 1. Added a menu item to the Graph menu in relevant components to set the graph type to PAG (and therefore do PAG coloring).
 1. Set font for logging text area to monospaced.
+1. Added edge numbering to bootstrap edge probability table.
 
 
 
