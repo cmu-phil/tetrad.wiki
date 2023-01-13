@@ -68,7 +68,7 @@ Forthcoming fixes for 7.1.3
 1. Set font for logging text area to monospaced to accommodate CStaR.
 1. Added edge numbering to bootstrap edge probability table.
 1. Added path statistics to Stats List Comparison--ancestor F1, semidirected path F1, no semidirected path F1. Can compare arbitrary graphs, with varying interpretations.
-1. Added edge marking statistics to Stats List editor--arrow precision, tail (-->) precision, % bidirected edges implying latent confounders, number of edges of various sorts.
+1. Added edge marking statistics to Stats List Comparison--arrow precision, tail (-->) precision, % bidirected edges implying latent confounders, number of edges of various sorts.
 
 
 
