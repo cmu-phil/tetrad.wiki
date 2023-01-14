@@ -69,6 +69,13 @@ Forthcoming fixes for 7.1.3
 1. Added edge numbering to bootstrap edge probability table.
 1. Added path statistics to Stats List Comparison--ancestor F1, semidirected path F1, no semidirected path F1. Can compare arbitrary graphs, with varying interpretations.
 1. Added edge marking statistics to Stats List Comparison--arrow precision, tail (-->) precision, % bidirected edges implying latent confounders, number of edges of various sorts.
+1. Updated manual to include recent detauls.
+1. Added Poisson Prior score, which uses the Poisson distribution as a prior.
+1. Added Zhang Shen Bound score, which adapt theory by Zhang and Shen.
+1. Added knowledge sensitivity to SP and SP-FCI.
+1. Added choice of DAG/CPDAG/PAG for comparison graph for Edge Comparison as in Stats List Editor.
+1. Added 'seed' parameter to Simulation bog in GUI and causal-cmd to make sure datasets and graphs are identical (with a fixed seed) across bootstrap runs with same parameters (so you can investigate new algorithms under identical conditions).
+1. Added row numbers to Edge Probability Table for bootstrapping.
 
 
 
