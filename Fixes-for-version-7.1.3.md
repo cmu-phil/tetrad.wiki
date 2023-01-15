@@ -24,7 +24,7 @@ Forthcoming fixes for 7.1.3
 1. Made BOSS non-experimental.
 1. Made LV-swap (very) experimental.
 1. For linear, Gaussian models, made EBIC with gamma 0.8 the default score.
-1. Added Kim et al. scores, Poisson Prior score, Zhang-Shen bound scores as optional linear, Gaussian scores.
+1. Added Kim et al. scores as an optional linear, Gaussian scores, following GIC theory of Kim et al.
 1. Some updates to data loading.
 1. Some fixes to the data editor.
 1. Rescaled the scatterplot, q-q plot, and histogram.
@@ -69,8 +69,8 @@ Forthcoming fixes for 7.1.3
 1. Added path statistics to Stats List Comparison--ancestor F1, semidirected path F1, no semidirected path F1. Can compare arbitrary graphs, with varying interpretations.
 1. Added edge marking statistics to Stats List Comparison--arrow precision, tail (-->) precision, % bidirected edges implying latent confounders, number of edges of various sorts.
 1. Updated manual to include recent detauls.
-1. Added Poisson Prior score, which uses the Poisson distribution as a prior.
-1. Added Zhang Shen Bound score, which adapts theory by Zhang and Shen.
+1. Added Poisson Prior linear, Gaussian score, which uses the Poisson distribution as a prior.
+1. Added Zhang Shen Bound linear, Gaussian score, which adapts theory by Zhang and Shen.
 1. Added knowledge sensitivity to SP and SP-FCI.
 1. Added choice of DAG/CPDAG/PAG for comparison graph for Edge Comparison and Misclassifications Comparison as in Stats List Editor.
 1. Added row numbers to Edge Probability Table for bootstrapping.
