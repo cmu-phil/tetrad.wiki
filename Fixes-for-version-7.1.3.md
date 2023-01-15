@@ -78,6 +78,7 @@ Forthcoming fixes for 7.1.3
 1. Fixed saving and loading of graphs with additional bootstrap edge probability information in text format.
 1. Re-added the parallelized option for the algcomparison API.
 1. Added a seed parameter to the bootstrap API, so that successive bootstrap runs (even with different algorithms) will use the same datasets (if a seed is set).
+1. Added a menu item to the Graph box that allows the PAG designation for graphs to turned on or off. When graphs are marked as PAGs, the PAG graph coloring is applied.
 
 
 
