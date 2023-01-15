@@ -76,6 +76,7 @@ Forthcoming fixes for 7.1.3
 1. Added choice of DAG/CPDAG/PAG for comparison graph for Edge Comparison and Misclassifications Comparison as in Stats List Editor.
 1. Added 'seed' parameter to Simulation bog in GUI and causal-cmd to make sure datasets and graphs are identical (with a fixed seed) across bootstrap runs with same parameters (so you can investigate new algorithms under identical conditions).
 1. Added row numbers to Edge Probability Table for bootstrapping.
+1. Added menu items in Graph box to save and load graphs in PCALG PAG format.
 
 
 
