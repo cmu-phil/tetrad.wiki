@@ -35,7 +35,6 @@ Forthcoming fixes for 7.1.3
 1. Added method to generate times series model automatically within various search algorithms. (Specify a maximum lag, automatically generates forbidden knowledge.)
 1. Fixed several bugs in bootstrapping; it appears to work correctly now for all algorithm, except for the time series/bootstrapping combo for IMaGES.
 1. Fixed IMaGES so that it can take an arbitrary score.
-1. Making CSTAR non-experimental.
 1. Turned caching back on in the Teyssier scorer (and off in the SEM BIC score), to accommodate different score types.
 1. Made several adjustments to the Markov checker.
 1. Refactored Knowledge, fixing several bugs.
