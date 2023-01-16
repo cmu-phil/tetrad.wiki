@@ -1,7 +1,7 @@
 Issue fixes for 7.1.3
 
 1. Added CStaR as an non-experimental algorithm. Note that the CStaR and Stability Selection tables only appear if logging is enabled, or else in the terminal/console if Tetrad is launched from the command line or run through causal-cmd.
-1. Consolidated BOSS1/2 using a paramter.
+1. Consolidated BOSS1/2 using a parameter.
 1. Made a version of BOSS called BOSS-MB that calculates causes and effects of a variables or graphs over Markov blanket variables plus target. Allows for multiple targets. Added this as an experimental algorithm.
 1. Did some work on IMaGES to allow it to specify time series and do boostrapping.
 1. Pulled the Zhang-Shen score and the Kim et al. scores (for linear Gaussian high dimensional search) back into the current code.
@@ -13,16 +13,13 @@ Issue fixes for 7.1.3
 1. Added cancel buttons to the Random Graph popup in the GUI.
 1. Fixed the Paths dialog to get rid of duplicates and rendering issues.
 1. Added notation for latent variables to the Paths dialog (putting the latents in parentheses) to make it easy to find latent confounders for PAGs.
-1. Fixed the Fruchterman-Reingold layout so that it doesn't hang
+1. Fixed the Fruchterman-Reingold layout so that it doesn't hang.
 1. Fixed the Bayes PM parameter setter in the GUI. Made 3-valued the default.
 1. In Graph displays, put Graph/Edges selector into a tab on the right of the display.
 1. For bootstrapping, fixed some counting bugs.
 1. For Bayes IM, made random initialization the default.
 1. Changed default coefficient range to (-1, 1) throughout.
 1. Added some more dialogs to the simulation box to make sure user want to simulate a new model &c.
-1. Made BFCI experimental.
-1. Made BOSS non-experimental.
-1. Made LV-swap (very) experimental.
 1. For linear, Gaussian models, made EBIC with gamma 0.8 the default score.
 1. Added Kim et al. scores as an optional linear, Gaussian scores, following GIC theory of Kim et al.
 1. Some updates to data loading.
@@ -43,7 +40,7 @@ Issue fixes for 7.1.3
 1. Switched from floats to doubles for scores.
 1. Fixed the edge comparison dialog so that now it tells the truth.
 1. Some cleanup/correction to the algorithm Comparison class.
-1. Added DAG to PAG method in SearchGraphUtils for convenience.
+1. (For coders.) Added DAG to PAG method in SearchGraphUtils for convenience.
 1. Added some bidirected edge stats.
 1. Added a note in contributors section for SEI contributors.
 1. Added code for required edges for GRaSP and BOSS.
@@ -68,7 +65,7 @@ Issue fixes for 7.1.3
 1. Added edge numbering to bootstrap edge probability table.
 1. Added path statistics to Stats List Comparison--ancestor F1, semidirected path F1, no semidirected path F1. Can compare arbitrary graphs, with varying interpretations.
 1. Added edge marking statistics to Stats List Comparison--arrow precision, tail (-->) precision, % bidirected edges implying latent confounders, number of edges of various sorts.
-1. Updated manual to include recent detauls.
+1. Updated manual to include recent details.
 1. Added Poisson Prior linear, Gaussian score, which uses the Poisson distribution as a prior.
 1. Added Zhang Shen Bound linear, Gaussian score, which adapts theory by Zhang and Shen.
 1. Added knowledge sensitivity to SP and SP-FCI.
