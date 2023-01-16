@@ -1,4 +1,4 @@
-Forthcoming fixes for 7.1.3
+Issue fixes for 7.1.3
 
 1. Added CStaR as an non-experimental algorithm. Note that the CStaR and Stability Selection tables only appear if logging is enabled, or else in the terminal/console if Tetrad is launched from the command line or run through causal-cmd.
 1. Consolidated BOSS1/2 using a paramter.
