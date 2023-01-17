@@ -76,6 +76,9 @@ Issue fixes for 7.1.3
 1. Re-added the parallelized option for the algcomparison API.
 1. Added a seed parameter to the bootstrap API, so that successive bootstrap runs (even with different algorithms) will use the same datasets (if a seed is set).
 1. Added a menu item to the Graph box that allows the PAG designation for graphs to turned on or off. When graphs are marked as PAGs, the PAG graph coloring is applied.
+1. Fixed the graph comparison type choosers for the edgewise, misclassification, and stats list comparisons so that they remember the last choice you made.
+1. In the stats list comparison, moved the new path statistics to the bottom of the list for backward compatibility.
+1. Fixed the loading of text graphs with bootstrap information so that they will be compatible with the causal-cmd revision.
 
 
 
