@@ -80,6 +80,7 @@ Issue fixes for 7.1.3
 1. In the stats list comparison, moved the new path statistics to the bottom of the list for backward compatibility.
 1. Fixed the loading of text graphs with bootstrap information so that they will be compatible with the causal-cmd revision.
 1. Made all random graph dialogs cancelable.
+1. Updated the date on the manual.
 
 
 
