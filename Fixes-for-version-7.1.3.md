@@ -79,6 +79,7 @@ Issue fixes for 7.1.3
 1. Fixed the graph comparison type choosers for the edgewise, misclassification, and stats list comparisons so that they remember the last choice you made.
 1. In the stats list comparison, moved the new path statistics to the bottom of the list for backward compatibility.
 1. Fixed the loading of text graphs with bootstrap information so that they will be compatible with the causal-cmd revision.
+1. Made all random graph dialogs cancelable.
 
 
 
