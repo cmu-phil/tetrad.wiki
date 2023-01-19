@@ -9,3 +9,5 @@ java -jar [name of Tetrad launch file]-launch.jar
 E.g.:
 
 java -jar tetrad-gui-7.1.3-1-launch.jar
+
+You can use tab complete on the name so it's not difficult. (For tab complete, type the first few letters of the filename and press the tab key and it will complete the name. You may need to help it out with additional letters or numbers if you have multiple files with similar names--just type the next letter and press tab again, etc., until you get the entire name.)
