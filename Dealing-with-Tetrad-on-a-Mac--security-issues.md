@@ -1,4 +1,4 @@
-In recent Mac OS's, there are some security blocks put up that prevent Java jars from behaving as expected or prevent saving and loading of files from anywhere except the user directory (/usr/[your username]). This only happens if you try to launch Tetrad by double clicking on the jar. Hopefully these can be solved in the future, but for now there is one important workaround that solves the issues entirely:
+In recent Mac OS's, there are some security blocks put up that prevent Java jars from launching as expected or prevent saving and loading of files from anywhere except the user directory (/usr/[your username]). This only happens if you try to launch Tetrad by double clicking on the jar. Hopefully these can be solved in the future, but for now there is one important workaround that solves the issues entirely:
 
 * Do not open Tetrad by double clicking the jar or right clicking and selecting Open With...!!!!! Very important!!!!
 
