@@ -9,3 +9,5 @@ Alternatively, you can launch Tetrad from the command line in a terminal. Open T
 java -Xmx[g]G [name of Tetrad launch file].jar
 
 You can use tab complete for the name of the file. "[g]" is the number of gigabytes you wish to allocate for RAM. Then you will not have these security issues.
+
+If more security issues come up, I'll come back and add more details to this page. -JR
