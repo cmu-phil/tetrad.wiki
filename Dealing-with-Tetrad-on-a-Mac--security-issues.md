@@ -1,4 +1,4 @@
-In recent Mac OS's, there are some security blocks put up that prevent Java jars from behaving as expected, and file saving and loading is restricted to the user directory (/usr/[your username]). Hopefully these can be solved in the future, but for now one important workaround that solves the issues entirely:
+In recent Mac OS's, there are some security blocks put up that prevent Java jars from behaving as expected, and file saving and loading is restricted to the user directory (/usr/[your username]). Hopefully these can be solved in the future, but for now there is one important workaround that solves the issues entirely:
 
 * Do not open Tetrad by double clicking the jar or right clicking and selecting Open With...!!!!!
 
