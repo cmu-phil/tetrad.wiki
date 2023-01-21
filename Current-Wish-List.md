@@ -28,4 +28,6 @@ NEW ALGORITHMS/FEATURES:
 1. Improve the generalized SEM PM to make it more intuitive.
 1. Include the PCP algorithm in Tetrad.
 1. Include the IGES algorithm in Tetrad.
+1. Codify new method of running tetrad-cmd algs in Python.
+1. Figure out a way to update rcausal.
 
