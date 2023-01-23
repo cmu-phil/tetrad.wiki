@@ -11,3 +11,4 @@ Forthcoming fixes for 7.1.3-2
 1. Added a MAG graph type, for cases when a graph is known to be a MAG, as in results from the PAG to MAG converter.
 1. Added a legal MAG method factored out from the legal PAG method.
 1. Implemented Zhang 2008 Theorem 2 as a revised PAG to MAG algorithm; substituting this for previous PAG to MAG algorithm.
+1. Fixed a bug in the nonparanormal transform where infinite transformed values (due to overflow of the inverse Normal distribution) were messing up the nonparanormal transform calculation and the histogram. Set these to the max or min of the data without the infinite values.
