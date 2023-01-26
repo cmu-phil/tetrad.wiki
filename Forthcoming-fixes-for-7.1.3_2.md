@@ -15,3 +15,4 @@ Forthcoming fixes for 7.1.3-2
 1. Fixed a bug in the nonparanormal transform where infinite transformed values (due to overflow of the inverse Normal distribution) were messing up the nonparanormal transform calculation and the histogram. Set these to the max or min of the data without the infinite values.
 1. Switched from wall time to CPU time in reporting runtimes for algcomaprison.
 1. Switching data saving to false by default for algcomparison.
+1. Setting parallelism down to # processors in algcomparison to accommodate large memory processes.
