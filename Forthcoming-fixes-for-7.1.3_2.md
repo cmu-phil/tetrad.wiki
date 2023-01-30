@@ -16,3 +16,4 @@ Forthcoming fixes for 7.1.3-2
 1. Switched from wall time to CPU time in reporting runtimes for algcomaprison.
 1. Switching data saving to false by default for algcomparison.
 1. Setting parallelism down to # processors in algcomparison to accommodate large memory processes.
+1. Replaced "-" by "0.0" in algorithm comparison tables to aid in further statistical analysis of that data.
