@@ -9,8 +9,8 @@ Forthcoming fixes for 7.1.3-2
 1. Added facility in legal PAG check to return a reason why a graph is not a legal PAG, so the user can check.
 1. Fixed the PAG graph coloring so that PAGs are only colored by the program if they are legal, though the user is given the opportunity to override this (machine) judgment by selecting "Set type to PAG" in the various Graph menus.
 1. Removed the random element of the PAG to MAG converter so that exactly the same MAG is returned every time. This is so that those interested in why graphs are not labeled by the machine as legal PAGs can look to see which implied MAG is being judged.
-1. Added a MAG graph type, for cases when a graph is known to be a MAG, as in results from the PAG to MAG converter.
 1. Added a legal MAG method factored out from the legal PAG method.
+1. Removed graph type enum--already have legal graph checks for DAG, DG, MAG, PAG, will add one for CPDAG, so will just check against the legal graph definition in the appropriate places.
 1. Implemented Zhang 2008 Theorem 2 as a revised PAG to MAG algorithm; substituting this for previous PAG to MAG algorithm.
 1. Fixed a bug in the nonparanormal transform where infinite transformed values (due to overflow of the inverse Normal distribution) were messing up the nonparanormal transform calculation and the histogram. Set these to the max or min of the data without the infinite values.
 1. Switched from wall time to CPU time in reporting runtimes for algcomaprison.
