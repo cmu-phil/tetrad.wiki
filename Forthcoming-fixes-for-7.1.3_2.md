@@ -23,3 +23,4 @@ Forthcoming fixes for 7.1.3-2
 1. Refactoring: Moved methods for generating random graphs into RandomGraph.
 1. Made the implementation of the uniform random graph generator private in RandomGraph.
 1. Moved all layout code in the tetrad.graph package into tetrad.graph.LayoutUtil
+1. Rewrote the Dag class to simply wrap EdgeListGraph and ensure that only directed nodes can be added that don't create cycles (using Paths).
