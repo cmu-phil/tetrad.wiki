@@ -24,3 +24,4 @@ Forthcoming fixes for 7.1.3-2
 1. Moved all layout code in the tetrad.graph package into tetrad.graph.LayoutUtil
 1. Rewrote the Dag class to simply wrap EdgeListGraph and ensure that only directed nodes can be added that don't create cycles (using Paths).
 1. Add a menu item in the GUI to only check to see if a graph is a legal PAG (and color it) on demand.
+1. Closed several stale issues in the issues list. If anyone was hoping for any of those issues to be fixed, please open new issues with up-to-date information, as the codebase has changed considerably since, say, four years go.
