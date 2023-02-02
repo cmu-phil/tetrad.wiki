@@ -21,3 +21,5 @@ Forthcoming fixes for 7.1.3-2
 1. Did some refactoring in the code: (a) Factored out underlining code from graph into separate class, Underlines, (b) factored out all path-checking graph code into a separate class, Paths, (c) factored out all graph persistence code into GraphPersistance, (d) factored out all data persistence methods into DataPersistenace, (e) moved highlighting from graphs to Edge, (f) turned Endpoint into a java enum, (g) Cleanup up all of these classes and organize their methods. This is to help people using the code to work. GraphUtils and DataUtils are what's left over now from these moves. Made all necessary changes in the codebase to accommodate these changes.
 1. Refactoring: Deleted classes from an old GraphConstraint API for checking graph features, no longer being used.
 1. Refactoring: Moved methods for generating random graphs into RandomGraph.
+1. Made the implementation of the uniform random graph generator private in RandomGraph.
+1. Moved all layout code in the tetrad.graph package into tetrad.graph.LayoutUtil
