@@ -11,9 +11,6 @@ Forthcoming fixes for 7.1.3-2
 1. Removed the random element of the PAG to MAG converter so that exactly the same MAG is returned every time. This is so that those interested in why graphs are not labeled by the machine as legal PAGs can look to see which implied MAG is being judged.
 1. Added a legal MAG method factored out from the legal PAG method.
 1. Removed graph type enum--already have legal graph checks for DAG, DG, MAG, PAG, will add one for CPDAG, so will just check against the legal graph definition in the appropriate places.
-1. Deleted classes from an old GraphConstraint API for checking graph features, no longer being used.
-1. Moved methods for generating random graphs into RandomGraph.
-
 1. Implemented Zhang 2008 Theorem 2 as a revised PAG to MAG algorithm; substituting this for previous PAG to MAG algorithm.
 1. Fixed a bug in the nonparanormal transform where infinite transformed values (due to overflow of the inverse Normal distribution) were messing up the nonparanormal transform calculation and the histogram. Set these to the max or min of the data without the infinite values.
 1. Switched from wall time to CPU time in reporting runtimes for algcomaprison.
@@ -22,3 +19,5 @@ Forthcoming fixes for 7.1.3-2
 1. Replaced "-" by "0.0" in algcomparison tables to simplify further statistical analysis of that data.
 1. Fixed a bug preventing checkout of development branch on Windows.
 1. Did some refactoring in the code: (a) Factored out underlining code from graph into separate class, Underlines, (b) factored out all path-checking graph code into a separate class, Paths, (c) factored out all graph persistence code into GraphPersistance, (d) factored out all data persistence methods into DataPersistenace, (e) moved highlighting from graphs to Edge, (f) turned Endpoint into a java enum, (g) Cleanup up all of these classes and organize their methods. This is to help people using the code to work. GraphUtils and DataUtils are what's left over now from these moves. Made all necessary changes in the codebase to accommodate these changes.
+1. Refactoring: Deleted classes from an old GraphConstraint API for checking graph features, no longer being used.
+1. Refactoring: Moved methods for generating random graphs into RandomGraph.
