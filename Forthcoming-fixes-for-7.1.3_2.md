@@ -24,3 +24,4 @@ Forthcoming fixes for 7.1.3-2
 1. Made the implementation of the uniform random graph generator private in RandomGraph.
 1. Moved all layout code in the tetrad.graph package into tetrad.graph.LayoutUtil
 1. Rewrote the Dag class to simply wrap EdgeListGraph and ensure that only directed nodes can be added that don't create cycles (using Paths).
+1. Realized the legal PAG check was expensive for large graphs, so revised the menu item to only check to see if a graph is a legal PAG (and color it) on demand.
