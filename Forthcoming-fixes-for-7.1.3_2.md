@@ -7,7 +7,6 @@ Forthcoming fixes for 7.1.3-2
 1. Fixed a bug in GraphUtils which was doing the wrong check for the existsInducingPath(.) check.
 1. Added test for legal PAG and added this check to the relevant latent variable algorithms.
 1. Added facility in legal PAG check to return a reason why a graph is not a legal PAG, so the user can check.
-1. Fixed the PAG graph coloring so that PAGs are only colored by the program if they are legal, though the user is given the opportunity to override this (machine) judgment by selecting "Set type to PAG" in the various Graph menus.
 1. Removed the random element of the PAG to MAG converter so that exactly the same MAG is returned every time. This is so that those interested in why graphs are not labeled by the machine as legal PAGs can look to see which implied MAG is being judged.
 1. Added a legal MAG method factored out from the legal PAG method.
 1. Removed graph type enum--already have legal graph checks for DAG, DG, MAG, PAG, will add one for CPDAG, so will just check against the legal graph definition in the appropriate places.
@@ -24,4 +23,4 @@ Forthcoming fixes for 7.1.3-2
 1. Made the implementation of the uniform random graph generator private in RandomGraph.
 1. Moved all layout code in the tetrad.graph package into tetrad.graph.LayoutUtil
 1. Rewrote the Dag class to simply wrap EdgeListGraph and ensure that only directed nodes can be added that don't create cycles (using Paths).
-1. Realized the legal PAG check was expensive for large graphs, so revised the menu item to only check to see if a graph is a legal PAG (and color it) on demand.
+1. Add a menu item in the GUI to only check to see if a graph is a legal PAG (and color it) on demand.
