@@ -28,4 +28,4 @@ Forthcoming fixes for 7.1.3-2
 1. Added experimental algorithm, PAG-Sampling-RFCI.
 1. Added seed parameter for Sem Simulation, Bayes Net Simulation, and Conditional Gaussian Simulation, allowing (when set to something other than -1) for the exact same graphs and datasets to be simulated. This can be useful to try new algorithms on the same data as before.
 1. Switched Math. to FastMath. throughout the codebase.
-1. Exposed 'alpha' parameter for both FOFC and BPC; for FOFC in addition exposed the 'checkSignificance' parameter.
+1. Exposed 'alpha' parameter for both FOFC and BPC; for FOFC in addition exposed the 'checkSignificance' parameter for checking the significance of clusters.
