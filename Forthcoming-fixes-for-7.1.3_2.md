@@ -31,8 +31,8 @@ Forthcoming fixes for 7.1.3-2
 1. Fixed a bug in bootstrapping where if you set a seed results would different depending on whether you selected verbose or not.
 1. Fixed a bug in the knowledge editor where if a variable name didn't satisfy a certain spec, dragging and dropping between tiers would fail. Fixed this by no longer checking the variable name specs.
 1. Started a class called GraphTools to collect up some graph methods from graph theory.
-1. Added an experimental algorithm, BOSS-DC.
 1. Printing out p-values to log for FOFC and BPC for the clusters returned by the algorithms.
 1. Fixed a residual issue in Edgewise comparison, where edge substitutions were reported in an unintuitive order.
 1. Added a class, MillisecondPrecision, that returns wall time, user time, or CPU time uniformly in milliseconds, with a class that will return one of these three according to an enum that is set. Refactored all timing code throughout to use this class.
 1. In particular, algcomparison class now uniformly returns CPU times, so that if the ElapsedTime() stat is added to the table it will be in CPU time.
+1. Added an experimental algorithm, BOSS-DCE (BOSS Divide and Conquer, Experimental).
