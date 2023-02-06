@@ -35,3 +35,5 @@ Forthcoming fixes for 7.1.3-2
 1. Added an experimental algorithm, BOSS-DC.
 1. Printing out p-values to log for FOFC and BPC for the clusters returned by the algorithms.
 1. Fixed a residual issue in Edgewise comparison, where edge substitutions were reported in an unintuitive order.
+1. Added a class, MillisecondPrecision, that returns wall time, user time, or CPU time uniformly in milliseconds, with a class that will return one of these three according to an enum that is set. Refactored all timing code throughout to use this class.
+1. In particular, the Comparison class in algcomparison class now uniformly returns CPU times, so that if the ElapsedTime() stat is added to the table it will be in CPU time.
