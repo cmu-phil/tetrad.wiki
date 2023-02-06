@@ -34,3 +34,4 @@ Forthcoming fixes for 7.1.3-2
 1. Started a class called GraphTools to collect up some graph methods from graph theory.
 1. Added an experimental algorithm, BOSS-DC.
 1. Printing out p-values to log for FOFC and BPC for the clusters returned by the algorithms.
+1. Fixed a residual issue in Edgewise comparison.
