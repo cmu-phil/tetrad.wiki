@@ -33,3 +33,4 @@ Forthcoming fixes for 7.1.3-2
 1. Fixed a bug in the knowledge editor where if a variable name didn't satisfy a certain spec, dragging and dropping between tiers would fail. Fixed this by no longer checking the variable name specs.
 1. Started a class called GraphTools to collect up some graph methods from graph theory.
 1. Added an experimental algorithm, BOSS-DC.
+1. Printing out p-values to log for FOFC and BPC for the clusters returned by the algorithms.
