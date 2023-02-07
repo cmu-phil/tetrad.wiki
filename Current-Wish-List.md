@@ -1,12 +1,7 @@
-STUFF WE ALREADY KNOW STILL NEEDS TO BE DONE IN TETRAD
-
-LOW HANGING FRUIT:
 1. Output PNG files in PDF format.
 1. Think about updating our discrete scores according to the presentation Clark found (in the #random channel).
 1. Coordinate with causal-learn (Python). For overlapping code, there should be no discrepancy.
 1. Double check code in Tetrad for KCI.
-
-NEW ALGORITHMS/FEATURES:
 1. Code up Biwei’s general score for Tetrad.
 1. Code up a gadget that lets you type in a specific list of conditional independence facts for use in search, perhaps closed under specific graphoid axioms.
 1. Add a plot matrix display (i.e., a matrix of histograms and scatterplots, as in R).
