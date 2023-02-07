@@ -36,3 +36,4 @@ Forthcoming fixes for 7.1.3-2
 1. Added a class, MillisecondPrecision, that returns wall time, user time, or CPU time uniformly in milliseconds, with a class that will return one of these three according to an enum that is set. Refactored all timing code throughout to use this class.
 1. In particular, algcomparison class now uniformly returns CPU times, so that if the ElapsedTime() stat is added to the table it will be in CPU time.
 1. Added an experimental algorithm, BDCE (BOSS Divide and Conquer, Experimental).
+1. Fixed an issue in RFCI where with the same data and independence test (e.g., Fisher Z) different results were obtained on different runs. The problem was that a non-stable version of FasConcurrent was being used. Substituted the non-concurrent FAS instead.
