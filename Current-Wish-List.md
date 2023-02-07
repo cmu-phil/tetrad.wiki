@@ -25,6 +25,4 @@
 1. Include the IGES algorithm in Tetrad.
 1. Codify new method of running tetrad-cmd algs in Python.
 1. Figure out a way to update rcausal.
-1. Revise elapsed time calculations to do wall time, user time, CPU time.
-1. Switch from Math. to FastMath. throughout the code where feasible.
 
