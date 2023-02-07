@@ -12,7 +12,7 @@ NEW ALGORITHMS/FEATURES:
 1. Add a plot matrix display (i.e., a matrix of histograms and scatterplots, as in R).
 1. Fix LING and put it in the interface. (This is the linear/NG cyclic algorithm.)
 1. Fix ION algorithm and put it in the interface. (This is an overlapping datasets algorithm using conditional independence testing.)
-1. Fix DM Search and add it to the interface. (This is an algorithm for finding latent structure between inputs and outputs.)
+1. Recode DM Search and add it to the interface. (This is an algorithm for finding latent structure between inputs and outputs.)
 1. Fix the linear unmixing algorithm and add it to the interface (that is, an algorithm that decomposes linear mixtures in their component distributions).
 1. Make a tool to help users check causal Markov and faithfulness conditions for a model.
 1. Generally, improve parallelization throughout the codebase.
