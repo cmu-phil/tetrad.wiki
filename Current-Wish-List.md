@@ -1,6 +1,4 @@
-1. Output images in PDF format.
-1. Think about updating our discrete scores according to the presentation Clark found (in the #random channel).
-1. Coordinate with causal-learn (Python). For overlapping code, there should be no discrepancy.
+Algorithms.
 1. Double check code in Tetrad for KCI.
 1. Make a faster version of LiNGAM. (The one in Tetrad can only go up to about 10 variables.)
 1. Code up Biwei’s general score for Tetrad.
@@ -9,6 +7,11 @@
 1. Include the PCP algorithm in Tetrad.
 1. Include the IGES algorithm in Tetrad.
 1. Implement Percovic adjustment set algorithm
+
+Other.
+1. Output images in PDF format.
+1. Think about updating our discrete scores according to the presentation Clark found (in the #random channel).
+1. Coordinate with causal-learn (Python). For overlapping code, there should be no discrepancy.
 1. Code up a gadget that lets you type in a specific list of conditional independence facts for use in search, perhaps closed under specific graphoid axioms.
 1. Add a plot matrix display (i.e., a matrix of histograms and scatterplots, as in R).
 1. Recode DM Search and add it to the interface. (This is an algorithm for finding latent structure between inputs and outputs.)
