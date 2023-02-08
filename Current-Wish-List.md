@@ -34,5 +34,6 @@ Other.
 1. Get Tetrad in a place where it can easily be incorporated into R and Python (in a more stable way than pycausal and rcausal).
 1. Extract a Tetrad library for more general use elsewhere.
 1. Update the data reader documentation and causal command documentation.
+1. Convert Tetrad documentation into a nicer format.
 
 
