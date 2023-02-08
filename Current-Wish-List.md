@@ -1,4 +1,4 @@
-1. Output PNG files in PDF format.
+1. Output images in PDF format.
 1. Think about updating our discrete scores according to the presentation Clark found (in the #random channel).
 1. Coordinate with causal-learn (Python). For overlapping code, there should be no discrepancy.
 1. Double check code in Tetrad for KCI.
