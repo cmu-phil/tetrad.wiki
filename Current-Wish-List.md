@@ -29,4 +29,5 @@
 1. Put the functionality back in the GUI that allows you to run multiple dataset using the same search box. (...estimator...etc.)
 1. Get Tetrad in a place where it can easily be incorporated into R and Python (in a more stable way than pycausal and rcausal).
 1. Extract a Tetrad library for more general use elsewhere.
+1. Implement Percovic adjustment set algorithm
 
