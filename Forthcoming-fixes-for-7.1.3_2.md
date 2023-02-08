@@ -38,3 +38,4 @@ Forthcoming fixes for 7.1.3-2
 1. Added an experimental algorithm, BDCE (BOSS Divide and Conquer, Experimental).
 1. Fixed an issue in RFCI where with the same data and independence test (e.g., Fisher Z) different results were obtained on different runs. The problem was that a non-stable version of FasConcurrent was being used. Substituted the non-concurrent FAS instead. Also, made 'stable = true' the default for FasConcurrent.
 1. Adjusted the Paths.causalOrdering method (now called validOrder) so that it gives a valid causal order for either a DAG _or_ a CPDAG. (Was just DAG.)
+1. Fixed an issue preventing FGES from running sometimes in concurrent settings, where multiple copies of FGES are run in parallel.
