@@ -25,5 +25,5 @@
 1. Include the IGES algorithm in Tetrad.
 1. Codify new method of running tetrad-cmd algs in Python.
 1. Figure out a way to update rcausal.
-1. Do pipelines of operations in a way that's accessible to command line.
+1. Do pipelines of operations in a way that's accessible to command line, like CFCI with an initial graph from BOSS output.
 
