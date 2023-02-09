@@ -1,6 +1,6 @@
 Algorithms.
-1. Implement Percovic adjustment set algorithm
-1. Double check code in Tetrad for KCI.
+1. Implement Percovic adjustment set algorithm.
+1. Double check code in Tetrad for KCI against causal-learn.
 1. Code up Biwei’s general score for Tetrad.
 1. Include the IGES algorithm in Tetrad.
 1. Make a faster version of LiNGAM. (The one in Tetrad can only go up to about 10 variables.)
