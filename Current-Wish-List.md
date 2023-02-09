@@ -25,7 +25,7 @@ Interface.
 1. Add IM for times series with latent variables.
 
 Python and R.
-1. Get Tetrad in a place where it can easily be incorporated into R and Python (in a more stable way than pycausal and rcausal).
+1. Get Tetrad to a place where it can easily be incorporated into R and Python (in a more stable way than pycausal and rcausal).
 1. Codify new method of running tetrad-cmd algs in Python.
 1. Figure out a way to update rcausal, pycausal.
 
