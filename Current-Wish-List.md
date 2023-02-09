@@ -10,17 +10,17 @@ Algorithms.
 1. Implement Percovic adjustment set algorithm
 1. Fix the linear unmixing algorithm and add it to the interface (that is, an algorithm that decomposes linear mixtures in their component distributions).
 1. Do pipelines of operations in a way that's accessible to command line, like CFCI with an initial graph from BOSS output.
+1. Coordinate with causal-learn (Python). For overlapping code, there should be no discrepancy.
 
 Interface.
-1. Coordinate with causal-learn (Python). For overlapping code, there should be no discrepancy.
 1. Add a plot matrix display (i.e., a matrix of histograms and scatterplots, as in R).
 1. Output images in PDF format.
 1. Convert Tetrad GUI over to using Java FX.
-1. Improve the generalized SEM PM to make it more intuitive.
+1. Improve the generalized SEM PM interface to make it more intuitive.
 1. Add a display of adjustment sets to the interface.
 1. Add Conditional Gaussian PM, IM, estimator. (Some work was done on this, need to survey and complete it.)
 1. With conditional gaussian PM, allow simulations of mixed data with specific variable definitions (i.e., continuous, or discrete with pre-set numbers of categories).
-1. Code up a gadget that lets you type in a specific list of conditional independence facts for use in search, perhaps closed under specific graphoid axioms
+1. Code up a gadget that lets you type in a specific list of conditional independence facts for use in search, perhaps closed under specific graphoid axioms.
 1. Bayes time series parameterization.
 1. Put the functionality back in the GUI that allows you to run multiple dataset using the same search box. (...estimator...etc.)
 1. Add a gadget to check ground truth in the form of a knowledge file.
