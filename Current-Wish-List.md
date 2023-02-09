@@ -22,6 +22,7 @@ Interface.
 1. Bayes time series parameterization.
 1. Add IM for times series with latent variables.
 1. Convert Tetrad GUI over to using Java FX.
+1. Add an option to swap between bootstrapped output visualizations modes: {preserved, highest, majority}.
 
 Python and R.
 1. Get Tetrad to a place where it can easily be incorporated into R and Python (in a more stable way than pycausal and rcausal).
