@@ -9,8 +9,6 @@ Algorithms.
 1. Recode DM Search and add it to the interface. (This is an algorithm for finding latent structure between inputs and outputs.)
 1. Implement Percovic adjustment set algorithm
 1. Fix the linear unmixing algorithm and add it to the interface (that is, an algorithm that decomposes linear mixtures in their component distributions).
-1. Do pipelines of operations in a way that's accessible to command line, like CFCI with an initial graph from BOSS output.
-1. Coordinate with causal-learn (Python). For overlapping code, there should be no discrepancy.
 
 Interface.
 1. Add a plot matrix display (i.e., a matrix of histograms and scatterplots, as in R).
@@ -40,3 +38,5 @@ Other.
 1. Generally, improve parallelization throughout the codebase.
 1. Move the Tetrad manual to a nicer format, perhaps like causal-learn’s.
 1. Extract a Tetrad library for more general use elsewhere.
+1. Do pipelines of operations in a way that's accessible to command line, like CFCI with an initial graph from BOSS output.
+1. Coordinate with causal-learn (Python). For overlapping code, there should be no discrepancy.
