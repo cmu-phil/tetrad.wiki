@@ -7,6 +7,7 @@ Algorithms.
 1. Include the PCP algorithm in Tetrad.
 1. Include the IGES algorithm in Tetrad.
 1. Implement Percovic adjustment set algorithm
+1. Implement demixer.
 
 Other.
 1. Output images in PDF format.
