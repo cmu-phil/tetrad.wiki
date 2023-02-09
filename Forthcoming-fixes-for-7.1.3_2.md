@@ -42,3 +42,4 @@ Forthcoming fixes for 7.1.3-2
 1. Setting the default for 'verbose' to 'false'; to see verbose output, the user will have to turn verbose output on (in causal-cmd, select the --verbose flag). This is critical for bootstrapping and for causal-cmd.
 1. Fixed the verbose output from bootstrapping so that if verbose is set to default (which is now is by default) only the final graph with edge probability counts is printed.
 1. Fixed an array out of bounds error in ProbabiliticTest; now RFCI with ProbabilisticTest returns consistent results.
+1. Cleaned up use of initial graphs throughout the code.
