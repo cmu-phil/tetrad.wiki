@@ -30,12 +30,11 @@ Python and R.
 
 Documentation.
 1. Update the data reader documentation and causal command documentation.
-1. Convert Tetrad documentation into a nicer format.
+1. Move the Tetrad manual to a nicer format, perhaps like causal-learn’s.
 
 Other.
 1. Think about updating our discrete scores according to the presentation Clark found (in the #random channel).
 1. Generally, improve parallelization throughout the codebase.
-1. Move the Tetrad manual to a nicer format, perhaps like causal-learn’s.
 1. Extract a Tetrad library for more general use elsewhere.
 1. Do pipelines of operations in a way that's accessible to command line, like CFCI with an initial graph from BOSS output.
 1. Coordinate with causal-learn (Python). For overlapping code, there should be no discrepancy.
