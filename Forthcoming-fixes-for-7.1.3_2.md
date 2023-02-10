@@ -43,8 +43,6 @@ Forthcoming fixes for 7.1.3-2
 1. Fixed the verbose output from bootstrapping so that if verbose is set to default (which is now is by default) only the final graph with edge probability counts is printed.
 1. Fixed an array out of bounds error in ProbabiliticTest; now RFCI with ProbabilisticTest returns consistent results.
 1. Cleaned up use of initial graphs throughout the code.
-1. Put intron reasoning back in BOSS
-1. Do BES for BOSS only if better mutation improves the score.
-1. Took out isLegalPag() calls in Edgewise comparison; this hangs the interface for large graphs.
+1. Took out legal PAG reasoning in Edgewise comparison; this hangs the interface for large graphs.
 1. Removed path statistics from the Stats List comparison in the GUI, as they hang the interface for large graph.
 1. Changing default for ZSB risk bound to 0.1.
