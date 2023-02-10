@@ -45,4 +45,4 @@ Forthcoming fixes for 7.1.3-2
 1. Cleaned up use of initial graphs throughout the code.
 1. Took out legal PAG reasoning in Edgewise comparison; this hangs the interface for large graphs.
 1. Removed path statistics from the Stats List comparison in the GUI, as they hang the interface for large graph.
-1. Changing default for ZSB risk bound to 0.1.
+1. Changed default for ZSB risk bound to 0.1.
