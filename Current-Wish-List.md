@@ -26,7 +26,7 @@ Interface.
 
 Python and R.
 1. Get Tetrad to a place where it can easily be incorporated into R and Python (in a more stable way than pycausal and rcausal).
-1. Codify new method of running tetrad-cmd algs in Python.
+1. Codify the new method of running tetrad-cmd algorithms in Python.
 1. Figure out a way to update rcausal, pycausal.
 
 Documentation.
@@ -37,5 +37,6 @@ Other.
 1. Think about updating our discrete scores according to the presentation Clark found (in the #random channel).
 1. Generally, improve parallelization throughout the codebase.
 1. Extract a Tetrad library for more general use elsewhere.
-1. Do pipelines of operations in a way that's accessible to command line, like CFCI with an initial graph from BOSS output.
-1. Coordinate with causal-learn (Python). For overlapping code, there should be no discrepancy.
+1. Do pipelines of operations in a way that's accessible to the command line, like CFCI with an initial graph from BOSS output.
+1. Coordinate with causal-learn (Python). For overlapping codes, there should be no discrepancy.
+1. Specify semantics and build software connections for specifying external graphs for more algorithms, such as PC, FCI, etc.
