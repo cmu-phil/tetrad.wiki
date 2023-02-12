@@ -46,3 +46,4 @@ Forthcoming fixes for 7.1.3-2
 1. Took out legal PAG reasoning in Edgewise comparison; this hangs the interface for large graphs.
 1. Removed path statistics from the Stats List comparison in the GUI, as they hang the interface for large graph.
 1. Changed default for Zhang-Shen risk bound to 0.1.
+1. In causal-cmd, a mechanism has been set up to specify initial graphs for an algorithm. Algorithms that implement the TakesExternalGraph interface will be able to accept such external graphs. These include all of the pairwise orientation algorithms, such as FASK-PW, RSkew, etc., and FGES, which will use the external graph as an initial graph in search. Future plans include making initial graphs available to other algorithms, though this functionality will have to be built.
