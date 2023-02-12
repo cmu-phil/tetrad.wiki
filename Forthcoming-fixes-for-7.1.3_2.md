@@ -39,11 +39,11 @@ Forthcoming fixes for 7.1.3-2
 1. Fixed an issue in RFCI where with the same data and independence test (e.g., Fisher Z) different results were obtained on different runs. The problem was that a non-stable version of FasConcurrent was being used. Substituted the non-concurrent FAS instead. 
 1. Adjusted the Paths.causalOrdering method (now called validOrder) so that it gives a valid causal order for either a DAG _or_ a CPDAG. (Was just DAG.)
 1. Fixed an issue preventing FGES from running sometimes in concurrent settings, where multiple copies of FGES are run in parallel.
-1. Setting the default for 'verbose' to 'false'; to see verbose output, the user will have to turn verbose output on (in causal-cmd, select the --verbose flag). This is critical for bootstrapping and for causal-cmd.
+1. Setting the default for 'verbose' to 'false'; to see the verbose output, the user will have to turn the verbose output on (in causal-cmd, select the --verbose flag). This is critical for bootstrapping and for causal-cmd.
 1. Fixed the verbose output from bootstrapping so that if verbose is set to default (which is now is by default) only the final graph with edge probability counts is printed.
-1. Fixed an array out of bounds error in ProbabiliticTest; now RFCI with ProbabilisticTest returns consistent results.
-1. Cleaned up use of initial graphs throughout the code.
+1. Fixed an array out-of-bounds error in ProbabiliticTest; now RFCI with ProbabilisticTest returns consistent results.
+1. Cleaned up the use of initial graphs throughout the code.
 1. Took out legal PAG reasoning in Edgewise comparison; this hangs the interface for large graphs.
-1. Removed path statistics from the Stats List comparison in the GUI, as they hang the interface for large graph.
+1. Removed path statistics from the Stats List comparison in the GUI, as they hang the interface for a large graph.
 1. Changed default for Zhang-Shen risk bound to 0.1.
-1. In causal-cmd, a mechanism has been set up to specify initial graphs for an algorithm. Algorithms that implement the TakesExternalGraph interface will be able to accept such external graphs. These include all of the pairwise orientation algorithms, such as FASK-PW, RSkew, etc., and FGES, which will use the external graph as an initial graph in search. Future plans include making initial graphs available to other algorithms, though this functionality will have to be built.
+1. In causal-cmd, a mechanism has been set up to specify initial graphs for an algorithm. Algorithms that implement the TakesExternalGraph interface will be able to accept such external graphs. These include all of the pairwise orientation algorithms, such as FASK-PW, RSkew, etc., and FGES, which will use the external graph as an initial graph in search. Future plans include making initial graphs available to other algorithms, though this functionality will have to be built. In the interface, one specifies an initial graph for search by drawing an edge from a Graph box to a Search box, in addition to an edge from Simulation or Data to the same Search box.
