@@ -46,4 +46,6 @@ Forthcoming fixes for 7.1.3-2
 1. Took out legal PAG reasoning in Edgewise comparison; this hangs the interface for large graphs.
 1. Removed path statistics from the Stats List comparison in the GUI, as they hang the interface for a large graph.
 1. Changed default for Zhang-Shen risk bound to 0.1.
-1. In causal-cmd, a mechanism has been set up to specify initial graphs for an algorithm. Algorithms that implement the TakesExternalGraph interface will be able to accept such external graphs. These include all of the pairwise orientation algorithms, such as FASK-PW, RSkew, etc., and FGES, which will use the external graph as an initial graph in search. Future plans include making initial graphs available to other algorithms, though this functionality will have to be built and will be deferred to a future release. In the interface, one specifies an initial graph for search by drawing an edge from a Graph box to a Search box, in addition to an edge from Simulation or Data to the same Search box.
+1. For causal-cmd, a mechanism has been set up for specifying an external graph for an algorithm. Use the --external-graph parameter.
+1. Cleaned up the API in Tetrad for dealing with external graphs. This included pairwise orientation algorithms like R3, RSkew, etc.
+1. Adjusted code for FGES in the interface (and causal-cmd) so that it can use an external graph as a bound graph. That is, if you give it an external graph, it will give an orientation of that graph consistent with the data, as a CPDAG.
