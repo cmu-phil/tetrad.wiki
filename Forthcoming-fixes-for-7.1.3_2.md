@@ -1,4 +1,4 @@
-Forthcoming fixes for 7.1.3-2
+Forthcoming fixes for 7.2.0
 
 1. Fixed an issue with converting DAGs to CPDAGs with background knowledge for GRaSP, BOSS, SP, etc.
 1. Added a Wiki page https://github.com/cmu-phil/tetrad/wiki/Dealing-with-Tetrad-on-a-Mac--security-issues. This will be kept up to date if new details emerge.
@@ -50,3 +50,4 @@ Forthcoming fixes for 7.1.3-2
 1. Cleaned up the API in Tetrad for dealing with external graphs. This included pairwise orientation algorithms like R3, RSkew, etc.
 1. Adjusted code for FGES in the interface (and causal-cmd) so that it can use an external graph as a bound graph. That is, if you give it an external graph, it will give an orientation of that graph consistent with the data, as a CPDAG.
 1. Set the default penalty discount for the Kim et al. score to 1.
+1. Fixed a bug for the SEM and Bayes simulations where if you did a simulation and re-opened the simulation box some parameters would disappear.
