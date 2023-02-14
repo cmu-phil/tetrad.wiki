@@ -51,3 +51,5 @@ Forthcoming fixes for 7.2.0
 1. Adjusted code for FGES in the interface (and causal-cmd) so that it can use an external graph as a bound graph. That is, if you give it an external graph, it will give an orientation of that graph consistent with the data, as a CPDAG.
 1. Set the default penalty discount for the Kim et al. score to 1.
 1. Fixed a bug for the SEM and Bayes simulations where if you did a simulation and re-opened the simulation box some parameters would disappear.
+1. Made some adjustments to the GUI to allow comparison boxes to open without hanging for large, dense graphs.
+1. Fixed some instability in the RFCI algorithm.
