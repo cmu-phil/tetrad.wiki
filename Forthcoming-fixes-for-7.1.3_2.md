@@ -49,3 +49,4 @@ Forthcoming fixes for 7.1.3-2
 1. For causal-cmd, a mechanism has been set up for specifying an external graph for an algorithm. Use the --external-graph parameter.
 1. Cleaned up the API in Tetrad for dealing with external graphs. This included pairwise orientation algorithms like R3, RSkew, etc.
 1. Adjusted code for FGES in the interface (and causal-cmd) so that it can use an external graph as a bound graph. That is, if you give it an external graph, it will give an orientation of that graph consistent with the data, as a CPDAG.
+1. Set the default penalty discount for the Kim et al. score to 1.
