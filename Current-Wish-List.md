@@ -1,4 +1,6 @@
-(B) Bryan
+Trying to decide what to do for the next release, getting comments from the hoi polloi...
+
+(B) Bryan (J) Joe
 
 Algorithms.
 1. Implement Perkovic adjustment set algorithm. 
@@ -14,7 +16,8 @@ Algorithms.
 1. Make a faster version of LiNGAM. (The one in Tetrad can only go up to about 10 variables.) I guess DirectLiNGAM.
     - (B) Vote for DirectLiNGAM.
 1. Fix LING and put causal-cmd. (This is the linear/NG cyclic algorithm.)
-1. Try again to put TwoStep in Tetrad??? Maybe to much linear algebra.
+1. Try again to put TwoStep in Tetrad??? 
+    - (J) Legacy code problems, maybe too much linear algebra for Java, though could look at it again
 1. Fix ION algorithm and put it in the interface. (This is an overlapping datasets algorithm using conditional independence testing.)
 1. Include the PCP algorithm in Tetrad.
     - (B) No.
@@ -28,10 +31,10 @@ Interface.
 1. Output images in PDF format.
 1. Add a plot matrix display (i.e., a matrix of histograms and scatterplots, as in R).
 1. Add a gadget to check ground truth in the form of a knowledge file.
-1. Put the functionality back in the GUI that allows you to run multiple dataset using the same search box. (...estimator...etc.)
+1. Put the functionality back in the GUI that allows you to run multiple datasets using the same search box. (...estimator...etc.)
 1. Improve the generalized SEM PM interface to make it more intuitive.
 1. Add a display of adjustment sets to the interface.
-1. Add Conditional Gaussian PM, IM, estimator. (Some work was done on this, need to survey and complete it.) Als, with conditional gaussian PM, allow simulations of mixed data with specific variable definitions (i.e., continuous, or discrete with pre-set numbers of categories).
+1. Add Conditional Gaussian PM, IM, and Estimator. (Some work was done on this, need to survey and complete it.) Als, with conditional gaussian PM, allow simulations of mixed data with specific variable definitions (i.e., continuous, or discrete with pre-set numbers of categories).
 1. Code up a gadget that lets you type in a specific list of conditional independence facts for use in search, perhaps closed under specific graphoid axioms.
 1. Bayes time series parameterization.
 1. Add IM for times series with latent variables.
@@ -40,8 +43,8 @@ Interface.
 
 Python and R.
     - (B) Maybe put some effort into making the Python and R workflows easier so it's not a deal-breaker.
-    - See if JavaBridge is less buggy now.
-    - Get documentation updated so that someone who wants to run Tetrad algorithms in Python can do so. (Temporary solution.)
+    - (B) Get documentation updated so that someone who wants to run Tetrad algorithms in Python can do so. (Temporary solution.)
+    - (J) See if JavaBridge is less buggy now.
 1. Get Tetrad to a place where it can easily be incorporated into R and Python (in a more stable way than pycausal and rcausal).
 1. Codify the new method of running tetrad-cmd algorithms in Python.
 1. Figure out a way to update rcausal, pycausal.
@@ -55,6 +58,7 @@ Other.
 1. Generally, improve parallelization throughout the codebase.
 1. Extract a Tetrad library for more general use elsewhere.
 1. Do pipelines of operations in a way that's accessible to the command line, like CFCI with an initial graph from BOSS output.
+    - (J) Should do for the next release. Need to think it through so the interface is intuitive.
 1. Coordinate with causal-learn (Python). For overlapping codes, there should be no discrepancy.
 1. Specify semantics and build software connections for specifying external graphs for more algorithms, such as PC, FCI, etc.
 1. Implement a better way to download and run the Tetrad GUI on a Mac.
