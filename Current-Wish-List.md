@@ -5,7 +5,7 @@ Algorithms.
 1. Include the IGES algorithm in Tetrad.
 1. Include instance-specific GES.
 1. Make a faster version of LiNGAM. (The one in Tetrad can only go up to about 10 variables.) I guess DirectLiNGAM.
-1. Fix LING and put it in the interface. (This is the linear/NG cyclic algorithm.)
+1. Fix LING and put causal-cmd. (This is the linear/NG cyclic algorithm.)
 1. Fix ION algorithm and put it in the interface. (This is an overlapping datasets algorithm using conditional independence testing.)
 1. Include the PCP algorithm in Tetrad.
 1. Recode DM Search and add it to the interface. (This is an algorithm for finding latent structure between inputs and outputs.)
