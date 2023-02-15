@@ -1,15 +1,28 @@
+(B) Bryan
+
 Algorithms.
-1. Implement Percovic adjustment set algorithm.
+1. Implement Perkovic adjustment set algorithm. 
+    - (B) Other packages do estimation better. Maybe try to make Tetrad more consistent with other packages?
+    - (B) Long term goal maybe, try to find stuff that's _good_ to put in Tetrad maybe?
 1. Double check code in Tetrad for KCI against causal-learn.
+    - (B) Good.
 1. Code up Biwei’s general score for Tetrad.
+    - (B) Good.
 1. Include the IGES algorithm in Tetrad.
-1. Include instance-specific GES.
+    - (B) Bryan may do this. Could just put a parameter in FGES to go IGES.
+1. Include instance-specific GES. (Talk to Greg about this.)
 1. Make a faster version of LiNGAM. (The one in Tetrad can only go up to about 10 variables.) I guess DirectLiNGAM.
+    - (B) Vote for DirectLiNGAM.
 1. Fix LING and put causal-cmd. (This is the linear/NG cyclic algorithm.)
+1. Try again to put TwoStep in Tetrad??? Maybe to much linear algebra.
 1. Fix ION algorithm and put it in the interface. (This is an overlapping datasets algorithm using conditional independence testing.)
 1. Include the PCP algorithm in Tetrad.
+    - (B) No.
+    - (B) No. Bootstrapping may already be sufficient.
 1. Recode DM Search and add it to the interface. (This is an algorithm for finding latent structure between inputs and outputs.)
+    - (B) No. Legacy code problems and probably no one every using the algorithm.
 1. Fix the linear unmixing algorithm and add it to the interface (that is, an algorithm that decomposes linear mixtures in their component distributions).
+    - (B) Seems to be someone else's problem than Joe's to solve.
 
 Interface.
 1. Output images in PDF format.
@@ -26,6 +39,9 @@ Interface.
 1. Add an option to swap between bootstrapped output visualizations modes: {preserved, highest, majority}.
 
 Python and R.
+    - (B) Maybe put some effort into making the Python and R workflows easier so it's not a deal-breaker.
+    - See if JavaBridge is less buggy now.
+    - Get documentation updated so that someone who wants to run Tetrad algorithms in Python can do so. (Temporary solution.)
 1. Get Tetrad to a place where it can easily be incorporated into R and Python (in a more stable way than pycausal and rcausal).
 1. Codify the new method of running tetrad-cmd algorithms in Python.
 1. Figure out a way to update rcausal, pycausal.
