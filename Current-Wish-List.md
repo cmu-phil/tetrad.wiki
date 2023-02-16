@@ -1,6 +1,6 @@
 Trying to decide what to do for the next release, getting comments from the hoi polloi...
 
-(B) Bryan (J) Joe
+(B) Bryan (J) Joe (P) Peter
 
 Algorithms.
 1. Implement Perkovic adjustment set algorithm. 
@@ -18,7 +18,8 @@ Algorithms.
 1. Fix LING and put causal-cmd. (This is the linear/NG cyclic algorithm.)
 1. Try again to put TwoStep in Tetrad??? 
     - (J) Legacy code problems, maybe too much linear algebra for Java, though could look at it again
-1. Fix ION algorithm and put it in the interface. (This is an overlapping datasets algorithm using conditional independence testing.)
+1. Fix ION, IOD (?) algorithm and put it in the interface. (This is an overlapping datasets algorithm using conditional independence testing.)
+    - The one that assumes all PAGs are compatible, maybe not worth doing.
 1. Include the PCP algorithm in Tetrad.
     - (B) No.
     - (B) No. Bootstrapping may already be sufficient.
@@ -26,6 +27,7 @@ Algorithms.
     - (B) No. Legacy code problems and probably no one every using the algorithm.
 1. Fix the linear unmixing algorithm and add it to the interface (that is, an algorithm that decomposes linear mixtures in their component distributions).
     - (B) Seems to be someone else's problem than Joe's to solve.
+1. Add GIN.
 
 Interface.
 1. Output images in PDF format.
@@ -40,6 +42,7 @@ Interface.
 1. Add IM for times series with latent variables.
 1. Convert Tetrad GUI over to using Java FX.
 1. Add an option to swap between bootstrapped output visualizations modes: {preserved, highest, majority}.
+1. Put algorithm comparison into the interface.
 
 Python and R.
     - (B) Maybe put some effort into making the Python and R workflows easier so it's not a deal-breaker.
