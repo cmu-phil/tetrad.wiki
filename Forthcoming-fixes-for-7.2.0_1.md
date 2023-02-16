@@ -1,4 +1,4 @@
-Issue for 7.2.0-1
+Updates for 7.2.0-1
 
 This is a bug fix release; Fixing some issues reported in 7.2.0 since release.
 
