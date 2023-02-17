@@ -19,7 +19,7 @@ Algorithms.
 1. Try again to put TwoStep in Tetrad??? 
     - (J) Legacy code problems, maybe too much linear algebra for Java, though could look at it again
 1. Fix ION, IOD (?) algorithm and put it in the interface. (This is an overlapping datasets algorithm using conditional independence testing.)
-    - The one that assumes all PAGs are compatible, maybe not worth doing.
+    - (P) The one that assumes all PAGs are compatible, maybe not worth doing.
 1. Include the PCP algorithm in Tetrad.
     - (B) No.
     - (B) No. Bootstrapping may already be sufficient.
