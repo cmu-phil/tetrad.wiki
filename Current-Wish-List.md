@@ -20,6 +20,7 @@ Algorithms.
     - (J) Legacy code problems, maybe too much linear algebra for Java, though could look at it again
 1. Fix ION, IOD (?) algorithm and put it in the interface. (This is an overlapping datasets algorithm using conditional independence testing.)
     - (P) The one that assumes all PAGs are compatible, maybe not worth doing.
+    - (C) Uninformative, pretty useless.
 1. Include the PCP algorithm in Tetrad.
     - (B) No.
     - (B) No. Bootstrapping may already be sufficient.
