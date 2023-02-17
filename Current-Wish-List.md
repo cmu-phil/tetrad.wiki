@@ -27,7 +27,8 @@ Algorithms.
 1. Recode DM Search and add it to the interface. (This is an algorithm for finding latent structure between inputs and outputs.)
     - (B) No. Legacy code problems and probably no one ever using the algorithm.
 1. Fix the linear unmixing algorithm and add it to the interface (that is, an algorithm that decomposes linear mixtures in their component distributions).
-    - (B) Seems to be someone else's problem than Joe's to solve.
+    - (B) Seems to be someone else's problem than Joe's to solve. (C) Valuable algorithm. Madelyn should have code.
+
 1. Add GIN.
 
 Interface.
