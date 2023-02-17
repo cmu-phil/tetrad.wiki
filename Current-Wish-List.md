@@ -1,6 +1,6 @@
 Trying to decide what to do for the next release, getting comments from the hoi polloi...
 
-(B) Bryan (J) Joe (P) Peter
+(B) Bryan (J) Joe (P) Peter (C) Clark
 
 Algorithms.
 1. Implement Perkovic adjustment set algorithm. 
