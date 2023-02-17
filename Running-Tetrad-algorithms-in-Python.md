@@ -1,4 +1,4 @@
-The best way to run Tetrad algorithms in Python that we know of as of 2023.02.08 is to make calls to causal-cmd using os.sys. Several examples of this may be found in this script:
+The best way to run recent builds of Tetrad algorithms in Python that we know of as of 2023.02.08 is to make calls to causal-cmd using os.sys. Several examples of this may be found in this script:
 
 https://github.com/cmu-phil/algocompy/blob/main/causalcmd/tetrad_cmd_algs.py
 
