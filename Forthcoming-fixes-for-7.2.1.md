@@ -9,4 +9,4 @@ This is a bug fix release; Fixing some issues reported in 7.2.0 since release.
 1. CStaR was missing from the manual; fixed.
 1. The descriptions for CStaR, GRaSP-FCI, and IMaGES did not appear in the interface; fixed.
 1. Removing experimental BOSS-MB from the interface since it's based on an outdated BOSS.
-1. FOFC was not available for covariance matrices; fixed. Similarly for IMaGES.
+1. FOFC was not available for covariance matrices; fixed. Similarly fixed for IMaGES.
