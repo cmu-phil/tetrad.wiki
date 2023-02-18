@@ -65,5 +65,4 @@ Other.
 1. Do pipelines of operations in a way that's accessible to the command line, like CFCI with an initial graph from BOSS output.
     - (J) Should do for the next release. Need to think it through so the interface is intuitive.
 1. Coordinate with causal-learn (Python). For overlapping codes, there should be no discrepancy.
-1. Specify semantics and build software connections for specifying external graphs for more algorithms, such as PC, FCI, etc.
 1. Implement a better way to download and run the Tetrad GUI on a Mac.
