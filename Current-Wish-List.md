@@ -17,7 +17,7 @@ Algorithms.
     - (B) Vote for DirectLiNGAM.
 1. Fix LING and put causal-cmd. (This is the linear/NG cyclic algorithm.)
 1. Try again to put TwoStep in Tetrad??? 
-    - (J) Legacy code problems, maybe too much linear algebra for Java, though could look at it again
+    - (J) Still might be too much linear algebra for Java, though could look at it again
 1. Fix ION, IOD (?) algorithm and put it in the interface. (This is an overlapping datasets algorithm using conditional independence testing.)
     - (P) The one that assumes all PAGs are compatible, maybe not worth doing.
     - (C) Uninformative, pretty useless.
