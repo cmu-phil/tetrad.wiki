@@ -30,6 +30,7 @@ Algorithms.
     - (B) Seems to be someone else's problem than Joe's to solve. (C) Valuable algorithm. Madelyn should have code.
 
 1. Add GIN.
+1. Fix BPC--DONE I THINK! BEING REVIEWED.
 
 Interface.
 1. Output images in PDF format.
