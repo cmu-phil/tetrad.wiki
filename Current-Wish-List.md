@@ -43,7 +43,7 @@ Interface.
 1. Bayes time series parameterization.
 1. Add IM for times series with latent variables.
 1. Convert Tetrad GUI over to using Java FX.
-1. Add an option to swap between bootstrapped output visualizations modes: {preserved, highest, majority}.
+1. Add an option to swap between bootstrapped output visualizations modes: {preserved, highest, majority} after a bootstrapping operation has been done.
 1. Put algorithm comparison into the interface.
 1. Figure out how to put elapsed time into the interface. (Currently you need to look at the console output for it.)
 
