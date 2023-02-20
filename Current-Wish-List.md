@@ -15,7 +15,7 @@ Algorithms.
 1. Include instance-specific GES. (Talk to Greg about this.)
 1. Make a faster version of LiNGAM. (The one in Tetrad can only go up to about 10 variables.) I guess DirectLiNGAM.
     - (B) Vote for DirectLiNGAM.
-1. Fix LING and put causal-cmd. (This is the linear/NG cyclic algorithm.)
+1. Fix LING and put in causal-cmd. (This is the linear/NG cyclic algorithm.)
 1. Try again to put TwoStep in Tetrad??? 
     - (J) Still might be too much linear algebra for Java, though could look at it again
 1. Fix ION, IOD (?) algorithm and put it in the interface. (This is an overlapping datasets algorithm using conditional independence testing.)
