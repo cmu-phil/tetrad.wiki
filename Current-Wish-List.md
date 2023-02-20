@@ -70,3 +70,4 @@ Other.
     - (J) Should do for the next release. Need to think it through so the interface is intuitive.
 1. Coordinate with causal-learn (Python). For overlapping codes, there should be no discrepancy.
 1. Implement a better way to download and run the Tetrad GUI on a Mac.
+1. Collect usage statistics for Tetrad, causal-cmd.
