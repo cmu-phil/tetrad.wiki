@@ -31,6 +31,8 @@ Algorithms.
 
 1. Add GIN.
 1. Fix BPC--DONE I THINK! BEING REVIEWED.
+    * (J) This seems to function well now, though the code for it is incomprehensible.
+    * (J) If it needs to be refactored to be comprehensible, that is a HUGE project.
 
 Interface.
 1. Output images in PDF format.
