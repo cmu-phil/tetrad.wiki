@@ -45,6 +45,7 @@ Interface.
 1. Convert Tetrad GUI over to using Java FX.
 1. Add an option to swap between bootstrapped output visualizations modes: {preserved, highest, majority}.
 1. Put algorithm comparison into the interface.
+1. Figure out how to put elapsed time into the interface. (Currently you need to look at the console output for it.)
 
 Python and R.
     - (B) Maybe put some effort into making the Python and R workflows easier so it's not a deal-breaker.
