@@ -4,11 +4,11 @@ Trying to decide what to do for the next release, seeking comments...
 
 Underway currently.
 1. BOSS, a revision of GRaSP that scales better, and some related algorithms.
-    - (J) Bryan and Joe are currently working on this.
+    - Bryan and Joe are currently working on this.
 1. Alternative possibly more accurate FCI-like LV algorithms (like GRaSP-FCI).
-    - (J) Bryan, and Joe currently working on this.
+    - Bryan, and Joe currently working on this.
 1. Score-based LV algorithm.
-    - (J) Bryan is working on this.
+    - Bryan is working on this.
 
 Algorithms.
 1. Implement Perkovic adjustment set algorithm. 
