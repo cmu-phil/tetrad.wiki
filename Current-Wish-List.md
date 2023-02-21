@@ -9,6 +9,9 @@ Underway currently.
     - Bryan, and Joe currently working on this.
 1. Score-based LV algorithm.
     - Bryan is working on this.
+1. Figure out how to put elapsed time into the interface. (Currently, you need to look at the console output for it.)
+1. Fix BPC--DONE!
+    * (J) If the (legacy) code needs to be refactored to be comprehensible, that is a large project.
 
 Algorithms.
 1. Implement Perkovic adjustment set algorithm. 
@@ -38,9 +41,7 @@ Algorithms.
     - (B) Seems to be someone else's problem than Joe's to solve. (C) Valuable algorithm. Madelyn should have code.
 
 1. Add GIN.
-1. Fix BPC--DONE I THINK!.
-    * (J) This seems to function well now, though the code for it is incomprehensible.
-    * (J) If the (legacy) code needs to be refactored to be comprehensible, that is a large project.
+
 
 Interface.
 1. Output images in PDF format.
@@ -56,7 +57,7 @@ Interface.
 1. Convert Tetrad GUI over to using Java FX.
 1. Add an option to swap between bootstrapped output visualizations modes: {preserved, highest, majority} after a bootstrapping operation has been done.
 1. Put algorithm comparison into the interface.
-1. Figure out how to put elapsed time into the interface. (Currently you need to look at the console output for it.)
+
 
 Python and R.
     - (B) Maybe put some effort into making the Python and R workflows easier so it's not a deal-breaker.
