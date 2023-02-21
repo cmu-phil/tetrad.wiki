@@ -6,7 +6,7 @@ Algorithms.
 1. Implement Perkovic adjustment set algorithm. 
     - (B) Other packages do estimation better. Maybe try to make Tetrad more consistent with other packages?
     - (B) Long-term goal, maybe, try to find stuff that's _good_ to put in Tetrad maybe?
-1. BOSS, a revision of GRaSP that scales better.
+1. BOSS, a revision of GRaSP that scales better, and some related algorithms.
     - (J) Bryan and Joe are currently working on this.
 1. Alternative possibly more accurate FCI-like LV algorithms (like GRaSP-FCI).
     - (J) Bryan, and Joe currently working on this.
