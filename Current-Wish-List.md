@@ -10,6 +10,8 @@ Algorithms.
     - (J) Bryan and Joe are currently working on this.
 1. Alternative possibly more accurate FCI-like LV algorithms (like GRaSP-FCI).
     - (J) Bryan, and Joe currently working on this.
+1. Score-based LV algorithm.
+    - (J) Bryan is working on this.
 1. Double-check the code in Tetrad for KCI against causal-learn.
     - (B) Good.
 1. Code up Biwei’s general score for Tetrad.
