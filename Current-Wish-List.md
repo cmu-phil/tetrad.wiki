@@ -2,16 +2,18 @@ Trying to decide what to do for the next release, seeking comments...
 
 (B) Bryan (J) Joe (P) Peter (C) Clark
 
-Algorithms.
-1. Implement Perkovic adjustment set algorithm. 
-    - (B) Other packages do estimation better. Maybe try to make Tetrad more consistent with other packages?
-    - (B) Long-term goal, maybe, try to find stuff that's _good_ to put in Tetrad maybe?
+Underway currently.
 1. BOSS, a revision of GRaSP that scales better, and some related algorithms.
     - (J) Bryan and Joe are currently working on this.
 1. Alternative possibly more accurate FCI-like LV algorithms (like GRaSP-FCI).
     - (J) Bryan, and Joe currently working on this.
 1. Score-based LV algorithm.
     - (J) Bryan is working on this.
+
+Algorithms.
+1. Implement Perkovic adjustment set algorithm. 
+    - (B) Other packages do estimation better. Maybe try to make Tetrad more consistent with other packages?
+    - (B) Long-term goal, maybe, try to find stuff that's _good_ to put in Tetrad maybe?
 1. Double-check the code in Tetrad for KCI against causal-learn.
     - (B) Good.
 1. Code up Biwei’s general score for Tetrad.
