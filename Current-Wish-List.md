@@ -1,4 +1,16 @@
-Trying to decide what to do for the next release, seeking comments...
+Trying to decide what to do for the next release, seeking comments...'
+
+And...we decided to to these issues!
+
+Python and R.
+    - (B) Maybe put some effort into making the Python and R workflows easier so it's not a deal-breaker.
+    - (B) Get documentation updated so that someone who wants to run Tetrad algorithms in Python can do so. (Temporary solution.)
+    - (J) See if JavaBridge is less buggy now.
+1. Get Tetrad to a place where it can easily be incorporated into R and Python (in a more stable way than pycausal and rcausal).
+1. Codify the new method of running tetrad-cmd algorithms in Python.
+1. Figure out a way to update rcausal, pycausal.
+
+---
 
 (B) Bryan (J) Joe (P) Peter (C) Clark
 
@@ -61,14 +73,6 @@ Interface.
 1. Add an option to swap between bootstrapped output visualizations modes: {preserved, highest, majority} after a bootstrapping operation has been done.
 1. Put algorithm comparison into the interface.
 
-
-Python and R.
-    - (B) Maybe put some effort into making the Python and R workflows easier so it's not a deal-breaker.
-    - (B) Get documentation updated so that someone who wants to run Tetrad algorithms in Python can do so. (Temporary solution.)
-    - (J) See if JavaBridge is less buggy now.
-1. Get Tetrad to a place where it can easily be incorporated into R and Python (in a more stable way than pycausal and rcausal).
-1. Codify the new method of running tetrad-cmd algorithms in Python.
-1. Figure out a way to update rcausal, pycausal.
 
 Documentation.
 1. Update the data reader documentation and causal command documentation.
