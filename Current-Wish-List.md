@@ -53,6 +53,7 @@ Interface.
 1. Improve the generalized SEM PM interface to make it more intuitive.
 1. Add a display of adjustment sets to the interface.
 1. Add Conditional Gaussian PM, IM, and Estimator. (Some work was done on this, need to survey and complete it.) Als, with conditional gaussian PM, allow simulations of mixed data with specific variable definitions (i.e., continuous, or discrete with pre-set numbers of categories).
+    * We do still have Kong's old branch still, could be used as a starting point, though the work was very unfinished.
 1. Code up a gadget that lets you type in a specific list of conditional independence facts for use in search, perhaps closed under specific graphoid axioms.
 1. Bayes time series parameterization.
 1. Add IM for times series with latent variables.
