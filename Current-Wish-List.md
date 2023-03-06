@@ -6,7 +6,7 @@ Python and R.
     - (J) See if JavaBridge is less buggy now.
 1. IN PROGRESS: We made a Python project, [py-tetrad](https://github.com/cmu-phil/py-tetrad), that shows how to use JPype to incorporate arbitrary Tetrad code into a Python workflow.
 1. In some cases, we need to adjust Tetrad to make it easier to call from py-tetrad.
-1. We will update our Python algorithm comparison tool, [algocompy](https://github.com/cmu-phil/algocompy), to allow comparisons of algorithms cross-platform.
+1. IN PROGRESS: We will update our Python algorithm comparison tool, [algocompy](https://github.com/cmu-phil/algocompy), to allow comparisons of algorithms cross-platform.
 1. We need to think of how to incorporate Tetrad into R, as an update to the old [r-causal](https://github.com/bd2kccd/r-causal)
 
 ---
