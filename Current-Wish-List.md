@@ -1,4 +1,4 @@
-We decided to to these issues!
+We decided to do these issues!
 
 Python and R.
     - (B) Maybe put some effort into making the Python and R workflows easier so it's not a deal-breaker.
