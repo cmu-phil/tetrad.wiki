@@ -1,14 +1,13 @@
-Trying to decide what to do for the next release, seeking comments...'
-
-And...we decided to to these issues!
+We decided to to these issues!
 
 Python and R.
     - (B) Maybe put some effort into making the Python and R workflows easier so it's not a deal-breaker.
     - (B) Get documentation updated so that someone who wants to run Tetrad algorithms in Python can do so. (Temporary solution.)
     - (J) See if JavaBridge is less buggy now.
-1. Get Tetrad to a place where it can easily be incorporated into R and Python (in a more stable way than pycausal and rcausal).
-1. Codify the new method of running tetrad-cmd algorithms in Python.
-1. Figure out a way to update rcausal, pycausal.
+1. IN PROGRESS: We made a Python project, [py-tetrad](https://github.com/cmu-phil/py-tetrad), that shows how to use JPype to incorporate arbitrary Tetrad code into a Python workflow.
+1. In some cases, we need to adjust Tetrad to make it easier to call from py-tetrad.
+1. We will update our Python algorithm comparison tool, [algocompy](https://github.com/cmu-phil/algocompy), to allow comparisons of algorithms cross-platform.
+1. We need to think of how to incorporate Tetrad into R, as an update to the old [r-causal](https://github.com/bd2kccd/r-causal)
 
 ---
 
