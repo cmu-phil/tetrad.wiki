@@ -6,4 +6,4 @@ Forthcoming new features and bug fixes.
 1. IN PROGRESS: Plan to figure out how to run Tetrad algorithms in R for the most recent version of Tetrad.
 1. The string "new thread" was confusingly being printed sometimes--removed this.
 1. Changed the name of BicScore to DiscreteBicScore for clarity.
-1. Consolidated two PC versions in the code to use the more up to date one.
+1. Consolidated versions of PC, CPC, and PCMAX in the code to use the more up-to-date ones.
