@@ -7,3 +7,4 @@ Forthcoming new features and bug fixes.
 1. The string "new thread" was confusingly being printed sometimes--removed this.
 1. Changed the name of BicScore to DiscreteBicScore for clarity.
 1. Consolidated versions of PC, CPC, and PCMAX in the code to use the more up-to-date ones.
+1. Revised the constructors for CG, took structure prior out, and made it separately settable.
