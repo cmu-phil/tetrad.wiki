@@ -8,3 +8,4 @@ Forthcoming new features and bug fixes.
 1. Changed the name of BicScore to DiscreteBicScore for clarity.
 1. Consolidated versions of PC, CPC, and PCMAX in the code to use the more up-to-date ones.
 1. Revised the constructors for CG, took structure prior out, and made it separately settable.
+1. Fixed some bugs in the mixed variable tests and scores so that they can successfully be run from Python.
