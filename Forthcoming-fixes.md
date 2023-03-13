@@ -11,3 +11,5 @@ Forthcoming new features and bug fixes.
 1. Renamed DegenerateGaussianScore--the old one as DegenerateGaussianScoreOld (deprecated), the new one as DegenerateGaussianScore.
 1. Moved a new implementation of Boss into the build from another branch.
 1. Rewrote the [Tetrad README](https://github.com/cmu-phil/tetrad/blob/development/README.md) for clarity.
+1. TODO: Bootstrapping issue?
+1. TODO: New knowledge functionality for the permutation algorithms, GRaSP, BOSS, SP?
