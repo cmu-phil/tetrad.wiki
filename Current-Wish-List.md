@@ -1,10 +1,11 @@
 We met and decided to do these issues!
 
-Python and R.
+Python.
 1. DONE: We made a Python project, [py-tetrad](https://github.com/cmu-phil/py-tetrad), that shows how to use JPype to incorporate arbitrary Tetrad code into a Python workflow.
-1. IN PROGRESS: Sometimes, we need to adjust Tetrad to make it easier to call from py-tetrad.
-1. IN PROGRESS: We will update our Python algorithm comparison tool, [algocompy](https://github.com/cmu-phil/algocompy), to allow comparisons of algorithms cross-platform.
-1. IN PROGRESS: We need to think of how to incorporate Tetrad into R as an update to the old [r-causal](https://github.com/bd2kccd/r-causal)
+1. We should update our Python algorithm comparison tool, [algocompy](https://github.com/cmu-phil/algocompy), to allow comparisons of algorithms cross-platform. This will be a Python wrapper for the [causal-compare](https://github.com/bd2kccd/causal-compare), which was just updated.
+
+R?
+1. We maybe should consider incorporating Tetrad into R as an update to the old [r-causal](https://github.com/bd2kccd/r-causal). I started working on this a little.
 
 ---
 
@@ -21,7 +22,7 @@ Opinions by (B) Bryan (J) Joe (P) Peter (C) Clark
 Algorithms.
 1. Implement the Perkovic adjustment set algorithm. 
     - (B) Other packages do estimation better. Try to make Tetrad more consistent with other packages.
-    - (B) Long-term goal, maybe, try to find stuff that's _good_ to put in Tetrad?
+    - (B) Long-term goal, try to find stuff that's _good_ to put in Tetrad.
 1. Double-check the code in Tetrad for KCI against causal-learn.
     - (B) Good.
 1. Code up Biwei’s general score for Tetrad.
@@ -69,7 +70,7 @@ Interface.
 
 Documentation.
 1. Update the data reader documentation and causal command documentation.
-1. Move the Tetrad manual to a friendlier format, perhaps like causal-learn’s.
+1. Move the Tetrad manual to a friendlier format, like causal-learns.
 
 Other.
 1. Think about updating our discrete scores according to the presentation Clark found (in the #random channel).
