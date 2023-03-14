@@ -17,3 +17,4 @@ Forthcoming new features and bug fixes.
 1. Fixed an issue with BOSS where the variables were returned in an order different from the original order.
 1. Switched FGES &c from storing node and model scores as "BIC" (using a BIC score) to "Score" (using the score from the constructor).
 1. Fixed a problem with the Bayes estimator where correct p-values, bic scores, etc., were not displayed.
+1. Simplified the IndependenceTest interface, making default implementations for several methods, in preparation for use in py-tetrad.
