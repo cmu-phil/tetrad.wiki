@@ -13,3 +13,4 @@ Forthcoming new features and bug fixes.
 1. Rewrote the [Tetrad README](https://github.com/cmu-phil/tetrad/blob/development/README.md) for clarity.
 1. TODO: Bootstrapping issue?
 1. TODO: New knowledge functionality for the permutation algorithms, GRaSP, BOSS, SP?
+1. Fixed calculation of true negatives for ArrowConfusion and BidirectedConfusion. (Thanks huiouyang16!)
