@@ -14,3 +14,4 @@ Forthcoming new features and bug fixes.
 1. TODO: Bootstrapping issue?
 1. TODO: New knowledge functionality for the permutation algorithms, GRaSP, BOSS, SP?
 1. Fixed calculation of true negatives for ArrowConfusion and BidirectedConfusion. (Thanks huiouyang16!)
+1. Fixed an issue with BOSS where the variables were returned in an order different from the given order.
