@@ -13,6 +13,7 @@ Forthcoming new features and bug fixes.
 1. Rewrote the [Tetrad README](https://github.com/cmu-phil/tetrad/blob/development/README.md) for clarity.
 1. TODO: Bootstrapping issue?
 1. TODO: New knowledge functionality for the permutation algorithms, GRaSP, BOSS, SP?
+1. TODO: Fixing the JSON format graph saving/loading.
 1. Fixed calculation of true negatives for ArrowConfusion and BidirectedConfusion. (Thanks huiouyang16!)
 1. Fixed an issue with BOSS where the variables were returned in an order different from the original order.
 1. Switched FGES &c from storing node and model scores as "BIC" (using a BIC score) to "Score" (using the score from the constructor).
