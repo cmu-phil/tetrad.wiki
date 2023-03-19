@@ -18,4 +18,4 @@ Forthcoming new features and bug fixes.
 1. Fixed a problem with the Bayes estimator where correct p-values, BIC scores, etc., were not displayed.
 1. Simplified the IndependenceTest interface, making default implementations for several methods in preparation for use in py-tetrad.
 1. Simplified the Score interface, making default implementations for several methods in preparation for use in py-tetrad.
-1. Added new knowledge functionality for the permutation algorithms BOSS, SP. Now searches are done within each tier separately, allowing for more extensive searches if tiered background knowledge is available.
+1. Added new knowledge functionality for the permutation algorithms BOSS, SP. Now searches are done within each tier separately, allowing for more extensive searches if tiered background knowledge is available, and, e.g., forbid within tier works as expected.
