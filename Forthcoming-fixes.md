@@ -12,11 +12,10 @@ Forthcoming new features and bug fixes.
 1. Moved a new implementation of Boss into the build from another branch.
 1. Rewrote the [Tetrad README](https://github.com/cmu-phil/tetrad/blob/development/README.md) for clarity.
 1. Fixed issue with "high" bootstrap graph not being rendered correctly.
-1. TODO: New knowledge functionality for the permutation algorithms, GRaSP, BOSS, SP?
-1. TODO: Fixing the JSON format graph saving/loading.
 1. Fixed calculation of true negatives for ArrowConfusion and BidirectedConfusion. (Thanks huiouyang16!)
 1. Fixed an issue with BOSS where the variables were returned in an order different from the original order.
 1. Switched FGES &c from storing node and model scores as "BIC" (using a BIC score) to "Score" (using the score from the constructor).
-1. Fixed a problem with the Bayes estimator where correct p-values, bic scores, etc., were not displayed.
-1. Simplified the IndependenceTest interface, making default implementations for several methods, in preparation for use in py-tetrad.
-1. Simplified the Score interface, making default implementations for several methods, in preparation for use in py-tetrad.
+1. Fixed a problem with the Bayes estimator where correct p-values, BIC scores, etc., were not displayed.
+1. Simplified the IndependenceTest interface, making default implementations for several methods in preparation for use in py-tetrad.
+1. Simplified the Score interface, making default implementations for several methods in preparation for use in py-tetrad.
+1. Added new knowledge functionality for the permutation algorithms BOSS, SP. Now searches are done within each tier separately, allowing for more extensive searches if tiered background knowledge is available.
