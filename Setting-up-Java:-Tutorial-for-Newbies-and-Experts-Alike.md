@@ -20,7 +20,7 @@ You could install various versions of the Java JVM; for the Tetrad interface, yo
 
 Go to this website and follow the instructions:
 
-Website: [https://www.oracle.com/java/technologies/downloads/](https://www.oracle.com/java/technologies/downloads/)
+[https://www.oracle.com/java/technologies/downloads/](https://www.oracle.com/java/technologies/downloads/)
 
 Some notes:
 
