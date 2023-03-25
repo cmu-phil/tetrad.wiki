@@ -25,9 +25,8 @@ Website: [https://www.oracle.com/java/technologies/downloads/](https://www.oracl
 Some notes:
 
 * You must make an account and agree to a license
-* You will need to agree to a license.
 * You must select a JVM matching your platform and chip type.
-* The "DMG" install is probably most straightforward if you install it on a Mac. This is a standard Mac installer; you're probably used to it.
+* The "DMG" install is probably most straightforward if you install it on a Mac.
 
 ## Corretto Java JVM Install
 
