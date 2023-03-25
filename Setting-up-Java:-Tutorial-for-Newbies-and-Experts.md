@@ -17,7 +17,7 @@ If you have version 1.8 or below:
 
 # If you need to install Java, find a recent version of Java with a version number _greater than 1.8_ and install it.
 
-There are various ways to install Java 9 or above on your machine; you may already have a preference. We list three here.
+There are various ways to install Java 9 or above on your machine; you may already have a preference. We list several here.
 
 ## If you are new to Java, consider installing Java from the _Oracle website_. 
 
