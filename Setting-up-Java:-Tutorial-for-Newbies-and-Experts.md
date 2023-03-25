@@ -1,6 +1,6 @@
 This page contains instructions for setting up Java on various platforms for using Tetrad. It is correct as of 3/25/2023; if it needs to be updated, please [make an issue](https://github.com/cmu-phil/tetrad/issues) to complain.
 
-# First, if you have Java, please check the version. It needs to be _greater than version 1.8_.
+## First, if you have Java, please check the version. It needs to be _greater than version 1.8_.
 
 Open a Terminal window on a Mac or Linux or a Command window on Windows and type:
 ```
@@ -16,11 +16,11 @@ If you have version 1.8 or below:
 * Please install a more recent version! Preferably the _most recent stable_ version.
 * Some functionality in Tetrad, such as data loading, will not work correctly for version 1.8 due to changes in the Java JVM since version 1.8.
 
-# If you need to install Java, find a recent version of Java with a version number _greater than 1.8_ and install it.
+## If you need to install Java, find a recent version of Java with a version number _greater than 1.8_ and install it.
 
 There are various ways to install Java 9 or above on your machine; you may already have a preference. We list several here.
 
-## If you are new to Java, consider installing Java from the _Oracle website_. 
+### If you are new to Java, consider installing Java from the _Oracle website_. 
 
 Website: [https://www.oracle.com/java/technologies/downloads/](https://www.oracle.com/java/technologies/downloads/)
 
@@ -32,7 +32,7 @@ Website: [https://www.oracle.com/java/technologies/downloads/](https://www.oracl
 * This install method is easy except for making the account and agreeing to the license.
 * Google gives confusing advice and may link you to version 1.8. Use the above URL instead.
 
-## Another truly excellent option is the Amazon Corretto JVM, which implements the OpenJDK JVM.
+### Another truly excellent option is the Amazon Corretto JVM, which implements the OpenJDK JVM.
 
 Website: [https://docs.aws.amazon.com/corretto/latest/corretto-17-ug/downloads-list.html](https://docs.aws.amazon.com/corretto/latest/corretto-17-ug/downloads-list.html)
 
@@ -42,12 +42,12 @@ Website: [https://docs.aws.amazon.com/corretto/latest/corretto-17-ug/downloads-l
 * The install instructions may require non-novice steps but are straightforward for experts.
 * Google gives confusing advice and may link you to version 1.8. Use the above URL instead, or choose a version in Google greater than 1.8.
 
-## If you use _brew_ on a Mac, you may install Java through brew.
+### If you use _brew_ on a Mac, you may install Java through brew.
 
 * If you're doing this, we assume you are an expert user and know how to look up how to do this.
 * Google is your friend here; make sure you install a version greater than 1.8, but brew will not mess this up for you.
 
-## If you use _anaconda_ on a Mac, you may install Java through anaconda.
+### If you use _anaconda_ on a Mac, you may install Java through anaconda.
 
 * If you're doing this, we assume you are an expert user and know how to look up how to do this.
 * Google is your friend here; make sure you install a version greater than 1.8, but anaconda will not mess this up for you.
