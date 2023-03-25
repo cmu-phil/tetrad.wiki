@@ -45,12 +45,12 @@ Website: [https://docs.aws.amazon.com/corretto/latest/corretto-17-ug/downloads-l
 ### If you use _brew_ on a Mac, you may install Java through brew.
 
 * If you're doing this, we assume you are an expert user and know how to look up how to do this.
-* Google is your friend here; make sure you install a version greater than 1.8, but brew will not mess this up for you.
+* Google is your friend here; make sure you install a version greater than 1.8, but brew will not screw this up for you.
 
 ### If you use _anaconda_ on a Mac, you may install Java through anaconda.
 
 * If you're doing this, we assume you are an expert user and know how to look up how to do this.
-* Google is your friend here; make sure you install a version greater than 1.8, but anaconda will not mess this up for you.
+* Google is your friend here; make sure you install a version greater than 1.8, but anaconda will not screw this up for you.
 
 ### For Windows
 
