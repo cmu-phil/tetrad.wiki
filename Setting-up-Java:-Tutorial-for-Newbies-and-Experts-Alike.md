@@ -11,7 +11,7 @@ If Java is installed, this will print out the Java version you are using. You ne
 
 ## If you need to install Java, find a recent version of Java with a version number _greater than 1.8_ and install it.
 
-You could install various versions of the Java JVM; for the Tetrad interface, you only need to find one with a recent version number greater than 1.8, whichever one you use. We have two options here but feel free to explore.
+You could install various versions of the Java JVM; for the Tetrad interface, you only need to find one with a recent version number greater than 1.8, whichever one you use. We have two options that work well on Mac, Windows and Linux.
 
 * Oracle
 * Corretto
@@ -30,11 +30,15 @@ Some notes:
 
 ## Corretto Java JVM Install
 
-The Corretto JVM does not require that you make an account or sign a license; you may prefer this. The Corretto JVM works identically on Mac, Windows, and Linux. The install instructions may only be evident if you're used to installing software using command-line options.
-
 Go to this website and follow the instructions: 
 
 [https://docs.aws.amazon.com/corretto/latest/corretto-17-ug/downloads-list.html](https://docs.aws.amazon.com/corretto/latest/corretto-17-ug/downloads-list.html)
+
+Some Notes:
+
+* You do not need to make an account or agree to a license.
+* You must select a JVM matching your platform and chip type.
+* The install instructions may only be evident if you're used to installing software using command-line options.
 
 ## If you're an expert...
 
