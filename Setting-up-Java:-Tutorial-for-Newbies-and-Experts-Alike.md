@@ -62,7 +62,7 @@ If you're installing Java on Linux and don't want to use the Oracle or Corretto 
 
 ### Other options are available
 
-Maybe you already prefer something else! For instance, there are specialty JVMs like [GraalVM](https://www.graalvm.org/) or [Zulu](https://www.azul.com/downloads/?package=jdk#zulu) that you may like.
+Maybe you already prefer something else! For instance, there are high-performance options like [GraalVM](https://www.graalvm.org/) or [Zulu](https://www.azul.com/downloads/?package=jdk#zulu) that you may like.
 
 ### If you're setting Tetrad up in IntelliJ, it can download and install various JVMs from a dropdown menu. 
 
