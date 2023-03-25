@@ -1,4 +1,4 @@
-We believe this is correct as of 3/25/2023; if it needs to be updated, please [make an issue](https://github.com/cmu-phil/tetrad/issues) to complain.
+We believe this is correct as of 3/25/2023; if it needs to be updated, please [submit an issue](https://github.com/cmu-phil/tetrad/issues).
 
 ## Check the version if you already have Java.
 
