@@ -27,7 +27,8 @@ Website: [https://www.oracle.com/java/technologies/downloads/](https://www.oracl
     * You will need to agree to a license.
     * You must select a JVM matching your platform and chip type.
     * Follow the instructions on that page to install Java.
-    * This install method is very easy except for making the account and agreeing to the license.
+    * This install method is easy except for making the account and agreeing to the license.
+    * Google is not your friend here and may link you to version 1.8. Use the above URL instead.
 
 ## Another truly excellent option is the Amazon Corretto JVM, which implements the OpenJDK JVM.
 
@@ -38,13 +39,14 @@ Website: [https://docs.aws.amazon.com/corretto/latest/corretto-17-ug/downloads-l
     * Follow the instructions on that page to install Java.
     * The install instructions may require non-novice steps but are straightforward.
 
+
 ## If you use _brew_ on a Mac, you may install Java through brew.
     * If you're doing this, we assume you are an expert user and know how to look up how to do this.
-    * Google is your friend; make sure you install a version greater than 1.8, but brew will not mess this up for you.
+    * Google is your friend here; make sure you install a version greater than 1.8, but brew will not mess this up for you.
 
 ## If you use _anaconda_ on a Mac, you may install Java through anaconda.
     * If you're doing this, we assume you are an expert user and know how to look up how to do this.
-    * Google is your friend; make sure you install a version greater than 1.8, but anaconda will not mess this up for you.
+    * Google is your friend here; make sure you install a version greater than 1.8, but anaconda will not mess this up for you.
 
 
 
