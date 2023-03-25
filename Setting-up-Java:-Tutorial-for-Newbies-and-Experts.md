@@ -2,7 +2,7 @@ This page contains instructions for setting up Java on various platforms for usi
 
 # First, if you have Java, please check the version. It needs to be _greater than version 1.8_.
 
-Open a Terminal window on a Mac or a Command window on Windows and type:
+Open a Terminal window on a Mac or Linux or a Command window on Windows and type:
 ```
 java -version
 ```
