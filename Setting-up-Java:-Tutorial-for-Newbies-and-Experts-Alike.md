@@ -37,26 +37,28 @@ Go to this website and follow the instructions:
 
 [https://docs.aws.amazon.com/corretto/latest/corretto-17-ug/downloads-list.html](https://docs.aws.amazon.com/corretto/latest/corretto-17-ug/downloads-list.html)
 
-## If you're already an expert, there are many options for installing Java JVM's, and the only advice is to make sure you install a version greater than 1.8.
+## If you're an expert...
+
+If you're already an expert, there are many options for installing Java JVMs, and the only advice is to install a version greater than 1.8.
 
 * If you use _brew_ on a Mac, you may install Java through brew.
 * If you use _anaconda_ on a Mac, you may install Java through anaconda.
 
-## Some notes
+Some notes:
 
-### Windows
+For Windows:
 
 The above methods (Oracle and Corretto) are excellent and have already set all the environment variables for you, so you don't have to worry about it. Still, if you want to refrain from using them, there are articles about how to do it online, so google away! Please ensure you don't install 1.8; there was a time when only 1.8 was available for Windows, but that has long passed.
 
-### Linux
+For Linux:
 
 If you're installing Java on Linux and don't want to use the Oracle or Corretto options above, you are already in expert mode, so google a way to do that for your Linux version if you don't know how. Again, please don't install version 1.8. On Linux, installing 1.8 would be challenging anyway.
 
-## Other options are available
+Other options are available!
 
-Maybe you already prefer something else! For instance, there are high-performance options like [GraalVM](https://www.graalvm.org/) or [Zulu](https://www.azul.com/downloads/?package=jdk#zulu) that you may like. If you have an AMD chip ("aarch64"), pick a JVM option for AMD ("aarch64"), as you will immediately get a performance boost.
+For instance, there are high-performance options like [GraalVM](https://www.graalvm.org/) or [Zulu](https://www.azul.com/downloads/?package=jdk#zulu) that you may like. If you have an AMD chip ("aarch64"), pick a JVM option for AMD ("aarch64"), as you will immediately get a performance boost.
 
-### If you're a Java programmer setting Tetrad up in IntelliJ, it can download and install various JVMs from a dropdown menu. 😎 
+If you're a Java programmer setting Tetrad up in IntelliJ, it can download and install various JVMs from a dropdown menu. 😎 
 
 This is sinful but easy. Have fun. Here's a [Wiki page for that](https://github.com/cmu-phil/tetrad/wiki/Setting-up-Tetrad-in-IntelliJ-IDEA).
 
