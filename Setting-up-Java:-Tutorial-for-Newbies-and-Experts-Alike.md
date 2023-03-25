@@ -43,7 +43,7 @@ Some Notes:
 
 ## If you're an expert...
 
-If you're already an expert, there are many options for installing Java JVMs, and the only advice is to install a version greater than 1.8. Feel free to explore!
+If you're already an expert 😎, there are many options for installing Java JVMs, and the only advice is to install a version greater than 1.8. Feel free to explore!
 
 * If you use _brew_ on a Mac, you may install Java through brew
 * If you use _anaconda_ (_conda_) on a Mac, you may install Java through anaconda
