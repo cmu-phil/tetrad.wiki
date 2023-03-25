@@ -31,7 +31,7 @@ Some notes:
 
 ## Corretto Java JVM Install
 
-The Corretto JVM does not require that you make and account or sign a license; you may prefer this. The install instructions may only be obvious if you're used to installing software using command-line options.
+The Corretto JVM does not require that you make an account or sign a license; you may prefer this. The Corretto JVM works identically on Mac, Windows, and Linux. The install instructions may only be obvious if you're used to installing software using command-line options.
 
 Go to this website and follow the instructions: 
 
