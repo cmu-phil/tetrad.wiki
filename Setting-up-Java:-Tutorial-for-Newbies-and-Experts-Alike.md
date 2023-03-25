@@ -48,7 +48,7 @@ Some Notes:
 
 ## If you're an expert...
 
-If you're already an expert 😎, there are many options for installing Java JDKs, and the only advice you may need is to install a version greater than 1.8 to get data loading to work in the interface.
+If you're already an expert 😎, there are many options for installing Java JDKs, and the only advice you may need is to install a version greater than 1.8 to get data loading to work in the interface, at least for Oracle.
 
 Some notes:
 
