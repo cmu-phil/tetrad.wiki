@@ -58,7 +58,7 @@ The above methods (Oracle and Corretto) are excellent and have already set all t
 
 ### Note For Linux
 
-If you're installing Java on Linux and don't want to use the Oracle or Corretto options above, you are already in expert mode, so google a way to do that for your Linux version if you don't know how.
+If you're installing Java on Linux and don't want to use the Oracle or Corretto options above, you are already in expert mode, so google a way to do that for your Linux version if you don't know how. Again, don't install version 1.8.
 
 ### Other options are available
 
