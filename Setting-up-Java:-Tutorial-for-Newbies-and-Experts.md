@@ -62,7 +62,7 @@ The above methods (Oracle and Corretto) are excellent, but if you want to avoid 
 
 ### If you're setting Tetrad up in IntelliJ, IntelliJ itself has the ability to download and install a wide variety of JVMs from a dropdown menu. 
 
-It is pitifully easy.
+It is pitifully easy. Here's a [Wiki page for that](https://github.com/cmu-phil/tetrad/wiki/Setting-up-Tetrad-in-IntelliJ-IDEA).
 
 
 
