@@ -30,7 +30,7 @@ Website: [https://www.oracle.com/java/technologies/downloads/](https://www.oracl
 * The "DMG" install is probably most straightforward if you install it on a Mac. This is a standard Mac installer; you're probably used to it.
 * Follow the instructions on that page to install Java.
 * This install method is easy except for making the account and agreeing to the license.
-* Google gives confusing advice and may link you to version 1.8. You can use the above URL instead.
+* Google gives confusing advice and may link you to version 1.8. Use the above URL instead.
 
 ## Another truly excellent option is the Amazon Corretto JVM, which implements the OpenJDK JVM.
 
