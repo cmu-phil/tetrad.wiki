@@ -12,7 +12,7 @@ java -version
 * If you're doing computationally heavy work, please consider an _even more recent_ version. Pick the _most recent stable_ version.
 
 If you have version 1.8 or below:
-* Please install a more recent version.
+* Please install a more recent version, preferably the _most recent stable_ version.
 * Some functionality in Tetrad, such as data loading, will not work properly in these versions due to changes in the Java JVM since version 1.8.
 
 # If you need to install Java, find a recent version of Java with a version number _greater than 1.8_ and install it.
