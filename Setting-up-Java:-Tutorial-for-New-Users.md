@@ -30,6 +30,9 @@ There are various ways to install Java 9 or above on your machine; you may alrea
     * Follow the instructions on that page to install Java.
     * The install instructions may require non-novice steps but are straightforward.
 
+## If you use brew on a Mac, you may install Java through brew.
+    * If you're doing this, we assume you are an expert user and know how to look up how to do this.
+
 ## If you use anaconda on a Mac, you may install Java through anaconda.
     * If you're doing this, we assume you are an expert user and know how to look up how to do this.
 
