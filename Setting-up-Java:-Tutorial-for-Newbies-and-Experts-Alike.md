@@ -68,5 +68,5 @@ Maybe you already prefer something else! For instance, there are high-performanc
 
 This is sinful but easy. Have fun. Here's a [Wiki page for that](https://github.com/cmu-phil/tetrad/wiki/Setting-up-Tetrad-in-IntelliJ-IDEA).
 
-And if you're working on Tetrad in either Java or Python, we love you. We don't know you, but we love you.
+And if you're working on Tetrad in either Java or Python, we love you. We don't know you, but we love you. Please contribute if you are doing amazing work.
 
