@@ -30,7 +30,7 @@ Website: [https://www.oracle.com/java/technologies/downloads/](https://www.oracl
 * The "DMG" install is probably most straightforward if you install it on a Mac. This is a standard Mac installer; you're probably used to it.
 * Follow the instructions on that page to install Java.
 * This install method is easy except for making the account and agreeing to the license.
-* Google gives confusing advice and may link you to version 1.8. Use the above URL instead, or choose a version in Google greater than 1.8.
+* Google gives confusing advice and may link you to version 1.8. You can use the above URL instead or choose a version in Google greater than 1.8.
 
 ### Another truly excellent option is the Amazon Corretto JVM, which implements the OpenJDK JVM.
 
@@ -51,6 +51,8 @@ Website: [https://docs.aws.amazon.com/corretto/latest/corretto-17-ug/downloads-l
 
 * If you're doing this, we assume you are an expert user and know how to look up how to do this.
 * Google is your friend here; make sure you install a version greater than 1.8, but anaconda will not mess this up for you.
+
+### For Windows, the above methods (Oracle and Corretto) are excellent, but if you want to avoid using them, there are articles online about how to do it, so good away! Please ensure you don't install 1.8; there was a time when only 1.8 was available for Windows, but that has long passed.
 
 ### If you're installing Java on Linux, you are already in expert mode, so google a way to do that.
 
