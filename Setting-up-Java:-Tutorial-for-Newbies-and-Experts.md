@@ -24,7 +24,7 @@ There are various ways to install Java 9 or above on your machine; you may alrea
 Website: [https://www.oracle.com/java/technologies/downloads/](https://www.oracle.com/java/technologies/downloads/)
 
 * You will need to make an account.
-* You will need to agree to a license.a
+* You will need to agree to a license.
 * You must select a JVM matching your platform and chip type.
 * The "DMG" install is probably most straightforward if you install it on a Mac. This is a standard Mac installer; you're probably used to it.
 * Follow the instructions on that page to install Java.
