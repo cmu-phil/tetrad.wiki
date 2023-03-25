@@ -58,13 +58,13 @@ The above methods (Oracle and Corretto) are excellent and have already set all t
 
 ### Note For Linux
 
-If you're installing Java on Linux and don't want to use the Oracle or Corretto options above, you are already in expert mode, so google a way to do that for your Linux version if you don't know how. Again, don't install version 1.8.
+If you're installing Java on Linux and don't want to use the Oracle or Corretto options above, you are already in expert mode, so google a way to do that for your Linux version if you don't know how. Again, wait to install version 1.8.
 
 ### Other options are available
 
 Maybe you already prefer something else! For instance, there are high-performance options like [GraalVM](https://www.graalvm.org/) or [Zulu](https://www.azul.com/downloads/?package=jdk#zulu) that you may like.
 
-### If you're setting Tetrad up in IntelliJ, it can download and install various JVMs from a dropdown menu. 😎 
+### If you're a Java programmer setting Tetrad up in IntelliJ, first of all, we love you, but the point is it can download and install various JVMs from a dropdown menu. 😎 
 
 This is sinful but easy. Have fun. Here's a [Wiki page for that](https://github.com/cmu-phil/tetrad/wiki/Setting-up-Tetrad-in-IntelliJ-IDEA).
 
