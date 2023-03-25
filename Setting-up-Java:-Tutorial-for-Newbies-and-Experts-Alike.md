@@ -7,11 +7,11 @@ Open a [Terminal window on Mac](https://support.apple.com/guide/terminal/open-or
 java -version
 ```
 
-If Java is installed, this will print out the Java version you are using. For the Tetrad interface, you're good if you have a version of at least 9. For computationally heavy work, please install the most recent stable version; see notes below.
+If Java is installed, this will print out the Java version you are using. You need a version greater than 1.8 (version 8) for the Tetrad interface. For computationally heavy work, please install the most recent stable version; see notes below.
 
 ## If you need to install Java, find a recent version of Java with a version number _greater than 1.8_ and install it.
 
-You could install various versions of the Java JVM; for the Tetrad interface, all you need is to find one with a recent version number, greater than 1.8, whichever one you use. We give here two options but feel free to explore.
+You could install various versions of the Java JVM; for the Tetrad interface, you only need to find one with a recent version number greater than 1.8, whichever one you use. We have two options here but feel free to explore.
 
 * Oracle
 * Corretto
@@ -31,7 +31,7 @@ Some notes:
 
 ## Corretto Java JVM Install
 
-The Corretto JVM does not require that you make an account or sign a license; you may prefer this. The Corretto JVM works identically on Mac, Windows, and Linux. The install instructions may only be obvious if you're used to installing software using command-line options.
+The Corretto JVM does not require that you make an account or sign a license; you may prefer this. The Corretto JVM works identically on Mac, Windows, and Linux. The install instructions may only be evident if you're used to installing software using command-line options.
 
 Go to this website and follow the instructions: 
 
