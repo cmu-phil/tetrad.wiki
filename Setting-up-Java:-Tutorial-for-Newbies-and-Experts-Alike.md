@@ -9,7 +9,7 @@ java -version
 
 * If Java is installed, this will print out the Java version you are using.
 * For the Tetrad interface, you're good if you have a version of at least 9! The Tetrad interface will function properly!
-* If you're doing computationally heavy work, please consider an _even more recent_ version. Pick the _most recent stable_ version.
+* If you're doing computationally heavy work, please consider a _much more recent_ version. Pick the _most recent stable_ version.
 
 If you have version 1.8 or below:
 
