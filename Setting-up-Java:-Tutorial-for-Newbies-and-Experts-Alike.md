@@ -1,4 +1,4 @@
-This tutorial shows how to install a version of Java on your machine that will work with Tetrad. I still need to get a Windows machine, so if these details need to be fixed for Windows, please [let us know](https://github.com/cmu-phil/tetrad/issues). I'll get one soon. (Sorry; I've been a Mac person for decades now.) -JR
+This tutorial shows how to install a version of Java on your machine that will work with Tetrad. I still need to get a Windows machine, so if these details need to be fixed for Windows, please [let us know](https://github.com/cmu-phil/tetrad/issues). I'll get one soon. (Sorry, I've been a Mac person for decades now.) -JR
 
 Last we checked, there was a version conflict for Oracle version 1.8 for data loading in the Tetrad interface, so you'll need a more recent version than the standard 1.8 to run our Tetrad interface. In any case, recent versions with version numbers at least 9 work fine. For the Corretto option below, even version 1.8 works fine. We will sort this out. This is a problem since Google and Oracle present version 1.8 as the standard option. (Corretto does not.)
 
@@ -44,7 +44,7 @@ Some Notes:
 
 * You do not need to make an account or agree to a license
 * You must select a JDK matching your platform and chip type
-* There are many options, but the 'PKG' install for Mac (or .mdi for Windows) generally does the trick--these should give you the usual install wizard, so should make for easy installs
+* There are many options, but the 'PKG' install for Mac (or .mdi for Windows) generally does the trick--these should give you the usual install wizard, so they should make for easy installs
 
 ## If you're an expert...
 
