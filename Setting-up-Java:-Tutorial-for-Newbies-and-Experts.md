@@ -1,4 +1,4 @@
-This page contains instructions for setting up Java on various platforms for using Tetrad. It is correct as of 3/25/2023; if it needs to be updated, please [make an issue](https://github.com/cmu-phil/tetrad/issues) to complain.
+This page contains instructions for setting up Java on various platforms for using Tetrad. We believe it is correct as of 3/25/2023; if it needs to be updated, please [make an issue](https://github.com/cmu-phil/tetrad/issues) to complain.
 
 ## First, if you have Java, please check the version. It needs to be _greater than version 1.8_.
 
