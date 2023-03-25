@@ -28,32 +28,31 @@ Some notes:
 * You will need to agree to a license.
 * You must select a JVM matching your platform and chip type.
 * The "DMG" install is probably most straightforward if you install it on a Mac. This is a standard Mac installer; you're probably used to it.
-* Follow the instructions on that page to install Java.
-* This install method is easy except for making the account and agreeing to the license.
-* Google gives confusing advice and may link you to version 1.8. You can use the above URL instead or choose a version in Google greater than 1.8.
 
 ## Corretto Java JVM Install
 
-The Corretto JVM does not require that you make and account or sign a license; you may prefer this. The install instructions may not be obvious if you're not used to installing software.
+The Corretto JVM does not require that you make and account or sign a license; you may prefer this. The install instructions may only be obvious if you're used to installing software using command-line options.
 
 Go to this website and follow the instructions: 
 
 [https://docs.aws.amazon.com/corretto/latest/corretto-17-ug/downloads-list.html](https://docs.aws.amazon.com/corretto/latest/corretto-17-ug/downloads-list.html)
 
-## If you're already an expert, we give here several notes to help you choose a JVM to install, especially if you're interested in high performance.
+## If you're already an expert, there are many options for installing Java JVM's, and the only advice is to make sure you install a version greater than 1.8.
 
 * If you use _brew_ on a Mac, you may install Java through brew.
 * If you use _anaconda_ on a Mac, you may install Java through anaconda.
 
-### Note For Windows
+## Some notes
+
+### Windows
 
 The above methods (Oracle and Corretto) are excellent and have already set all the environment variables for you, so you don't have to worry about it. Still, if you want to refrain from using them, there are articles about how to do it online, so google away! Please ensure you don't install 1.8; there was a time when only 1.8 was available for Windows, but that has long passed.
 
-### Note For Linux
+### Linux
 
 If you're installing Java on Linux and don't want to use the Oracle or Corretto options above, you are already in expert mode, so google a way to do that for your Linux version if you don't know how. Again, please don't install version 1.8. On Linux, installing 1.8 would be challenging anyway.
 
-### Other options are available
+## Other options are available
 
 Maybe you already prefer something else! For instance, there are high-performance options like [GraalVM](https://www.graalvm.org/) or [Zulu](https://www.azul.com/downloads/?package=jdk#zulu) that you may like. If you have an AMD chip ("aarch64"), pick a JVM option for AMD ("aarch64"), as you will immediately get a performance boost.
 
