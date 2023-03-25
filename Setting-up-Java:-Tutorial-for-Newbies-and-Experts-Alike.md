@@ -31,7 +31,7 @@ Some notes:
 
 ## Corretto Java JVM Install
 
-This is our preferred JVM; it implements the free and open OpenJDK. Go to this website and follow the instructions: 
+This is our _preferred JVM_; it implements the free and open OpenJDK. Go to this website and follow the instructions: 
 
 [https://docs.aws.amazon.com/corretto/latest/corretto-17-ug/downloads-list.html](https://docs.aws.amazon.com/corretto/latest/corretto-17-ug/downloads-list.html)
 
