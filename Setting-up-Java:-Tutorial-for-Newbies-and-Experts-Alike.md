@@ -1,56 +1,49 @@
 Java has been developed for a long time, and many options are available, but let's cut through the chatter, shall we? We believe this is correct as of 3/25/2023; if it needs to be updated, please [make an issue](https://github.com/cmu-phil/tetrad/issues) to complain.
 
-## First, please check the version if you already have Java. It needs to be _greater than version 1.8_.
+## Check the version if you already have Java.
 
 Open a [Terminal window on Mac](https://support.apple.com/guide/terminal/open-or-quit-terminal-apd5265185d-f365-44cb-8b09-71a064a42125/mac#:~:text=Terminal%20for%20me-,Open%20Terminal,%2C%20then%20double%2Dclick%20Terminal.) or Linux (we assume you know how) or a [Command prompt on Windows](https://www.howtogeek.com/235101/10-ways-to-open-the-command-prompt-in-windows-10/) and type:
 ```
 java -version
 ```
 
-* If Java is installed, this will print out the Java version you are using.
-* For the Tetrad interface, you're good if you have a version of at least 9! The Tetrad interface will function properly!
-* If you're doing computationally heavy work, please consider a _much more recent_ version. Pick the _most recent stable_ version.
-
-If you have version 1.8 or below:
-
-* Please install a more recent version! Preferably the _most recent stable_ version.
-* Some functionality in Tetrad, such as data loading, **will not work correctly** for version 1.8 due to changes in the Java language since version 1.8.
+If Java is installed, this will print out the Java version you are using. For the Tetrad interface, you're good if you have a version of at least 9. For computationally heavy work, please install the most recent stable version; see notes below.
 
 ## If you need to install Java, find a recent version of Java with a version number _greater than 1.8_ and install it.
 
-There are various ways to install Java 9 or above on your machine; you may already have a preference. We list several here.
+You could install various versions of the Java JVM; for the Tetrad interface, all you need is to find one with a recent version number, greater than 1.8, whichever one you use. We give here two options but feel free to explore.
 
-# _If you are new to Java, consider installing Java from the Oracle website_. 
+* Oracle
+* Corretto
+
+## Oracle Java JVM Install
+
+Go to this website and follow the instructions:
 
 Website: [https://www.oracle.com/java/technologies/downloads/](https://www.oracle.com/java/technologies/downloads/)
 
-* You must make an account, which you will immediately forget. Ugh.
-* You will need to agree to a license. Ugh.
+Some notes:
+
+* You must make an account and agree to a license
+* You will need to agree to a license.
 * You must select a JVM matching your platform and chip type.
 * The "DMG" install is probably most straightforward if you install it on a Mac. This is a standard Mac installer; you're probably used to it.
 * Follow the instructions on that page to install Java.
 * This install method is easy except for making the account and agreeing to the license.
 * Google gives confusing advice and may link you to version 1.8. You can use the above URL instead or choose a version in Google greater than 1.8.
 
-### Another truly excellent option is the Amazon Corretto JVM, which implements the OpenJDK JVM.
+## Corretto Java JVM Install
 
-Website: [https://docs.aws.amazon.com/corretto/latest/corretto-17-ug/downloads-list.html](https://docs.aws.amazon.com/corretto/latest/corretto-17-ug/downloads-list.html)
+The Corretto JVM does not require that you make and account or sign a license; you may prefer this. The install instructions may not be obvious if you're not used to installing software.
 
-* This does not require an account, nor does it require that you agree to a license. YAY!
-* We have tested this JVM on Mac, Windows, and Linux, and it works well cross-platform.
-* Follow the instructions on that page to install Java.
-* The install instructions may require non-novice steps but are straightforward for experts.
-* Google gives confusing advice and may link you to version 1.8. Use the above URL instead, or choose a version in Google greater than 1.8.
+Go to this website and follow the instructions: 
 
-### If you use _brew_ on a Mac, you may install Java through brew.
+[https://docs.aws.amazon.com/corretto/latest/corretto-17-ug/downloads-list.html](https://docs.aws.amazon.com/corretto/latest/corretto-17-ug/downloads-list.html)
 
-* If you're doing this, we assume you are an expert user and know how to look up how to do this.
-* Google is your friend here; make sure you install a version greater than 1.8, but brew will not screw this up for you.
+## If you're already an expert, we give here several notes to help you choose a JVM to install, especially if you're interested in high performance.
 
-### If you use _anaconda_ on a Mac, you may install Java through anaconda.
-
-* If you're doing this, we assume you are an expert user and know how to look up how to do this.
-* Google is your friend here; make sure you install a version greater than 1.8, but anaconda will not screw this up for you.
+* If you use _brew_ on a Mac, you may install Java through brew.
+* If you use _anaconda_ on a Mac, you may install Java through anaconda.
 
 ### Note For Windows
 
