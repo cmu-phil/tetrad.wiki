@@ -64,9 +64,9 @@ If you're installing Java on Linux and don't want to use the Oracle or Corretto 
 
 Maybe you already prefer something else! For instance, there are high-performance options like [GraalVM](https://www.graalvm.org/) or [Zulu](https://www.azul.com/downloads/?package=jdk#zulu) that you may like.
 
-### If you're a Java programmer setting Tetrad up in IntelliJ, first of all, we love you, but the point is it can download and install various JVMs from a dropdown menu. 😎 
+### If you're a Java programmer setting Tetrad up in IntelliJ, is it can download and install various JVMs from a dropdown menu. 😎 
 
 This is sinful but easy. Have fun. Here's a [Wiki page for that](https://github.com/cmu-phil/tetrad/wiki/Setting-up-Tetrad-in-IntelliJ-IDEA).
 
-
+And if you're working on Tetrad in either Java or Python, we love you. We don't know you, but we love you.
 
