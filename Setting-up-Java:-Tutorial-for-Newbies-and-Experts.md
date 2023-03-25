@@ -23,32 +23,33 @@ There are various ways to install Java 9 or above on your machine; you may alrea
 
 Website: [https://www.oracle.com/java/technologies/downloads/](https://www.oracle.com/java/technologies/downloads/)
 
-    * You will need to make an account.
-    * You will need to agree to a license.
-    * You must select a JVM matching your platform and chip type.
-    * The "DMG" install is probably most straightforward if you install it on a Mac. This is a standard Mac installer; you're probably used to it.
-    * Follow the instructions on that page to install Java.
-    * This install method is easy except for making the account and agreeing to the license.
-    * Google is not your friend here and may link you to version 1.8. You can use the above URL instead.
+* You will need to make an account.
+* You will need to agree to a license.a
+* You must select a JVM matching your platform and chip type.
+* The "DMG" install is probably most straightforward if you install it on a Mac. This is a standard Mac installer; you're probably used to it.
+* Follow the instructions on that page to install Java.
+* This install method is easy except for making the account and agreeing to the license.
+* Google is not your friend here and may link you to version 1.8. You can use the above URL instead.
 
 ## Another truly excellent option is the Amazon Corretto JVM, which implements the OpenJDK JVM.
 
 Website: [https://docs.aws.amazon.com/corretto/latest/corretto-17-ug/downloads-list.html](https://docs.aws.amazon.com/corretto/latest/corretto-17-ug/downloads-list.html)
 
-    * This does not require an account, nor does it require that you agree to a license. YAY!
-    * We have tested this JVM on Mac, Windows, and Linux, and it works well cross-platform.
-    * Follow the instructions on that page to install Java.
-    * The install instructions may require non-novice steps but are straightforward for experts.
-    * Google gives confusing advice and may link you to version 1.8. Use the above URL instead, or choose a version in Google greater than 1.8.
-
+* This does not require an account, nor does it require that you agree to a license. YAY!
+* We have tested this JVM on Mac, Windows, and Linux, and it works well cross-platform.
+* Follow the instructions on that page to install Java.
+* The install instructions may require non-novice steps but are straightforward for experts.
+* Google gives confusing advice and may link you to version 1.8. Use the above URL instead, or choose a version in Google greater than 1.8.
 
 ## If you use _brew_ on a Mac, you may install Java through brew.
-    * If you're doing this, we assume you are an expert user and know how to look up how to do this.
-    * Google is your friend here; make sure you install a version greater than 1.8, but brew will not mess this up for you.
+
+* If you're doing this, we assume you are an expert user and know how to look up how to do this.
+* Google is your friend here; make sure you install a version greater than 1.8, but brew will not mess this up for you.
 
 ## If you use _anaconda_ on a Mac, you may install Java through anaconda.
-    * If you're doing this, we assume you are an expert user and know how to look up how to do this.
-    * Google is your friend here; make sure you install a version greater than 1.8, but anaconda will not mess this up for you.
+
+* If you're doing this, we assume you are an expert user and know how to look up how to do this.
+* Google is your friend here; make sure you install a version greater than 1.8, but anaconda will not mess this up for you.
 
 
 
