@@ -13,7 +13,7 @@ java -version
 
 If you have version 1.8 or below:
 * Please install a more recent version, preferably the _most recent stable_ version.
-* Some functionality in Tetrad, such as data loading, will not work properly for version 1.8 due to changes in the Java JVM since version 1.8.
+* Some functionality in Tetrad, such as data loading, will not work correctly for version 1.8 due to changes in the Java JVM since version 1.8.
 
 # If you need to install Java, find a recent version of Java with a version number _greater than 1.8_ and install it.
 
@@ -26,9 +26,10 @@ Website: [https://www.oracle.com/java/technologies/downloads/](https://www.oracl
     * You will need to make an account.
     * You will need to agree to a license.
     * You must select a JVM matching your platform and chip type.
+    * The "DMG" install is probably most straightforward if you install it on a Mac. This is a standard Mac installer; you're probably used to it.
     * Follow the instructions on that page to install Java.
     * This install method is easy except for making the account and agreeing to the license.
-    * Google is not your friend here and may link you to version 1.8. Use the above URL instead.
+    * Google is not your friend here and may link you to version 1.8. You can use the above URL instead.
 
 ## Another truly excellent option is the Amazon Corretto JVM, which implements the OpenJDK JVM.
 
