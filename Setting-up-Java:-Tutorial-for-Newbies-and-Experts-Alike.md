@@ -52,11 +52,11 @@ Website: [https://docs.aws.amazon.com/corretto/latest/corretto-17-ug/downloads-l
 * If you're doing this, we assume you are an expert user and know how to look up how to do this.
 * Google is your friend here; make sure you install a version greater than 1.8, but anaconda will not screw this up for you.
 
-### For Windows
+### Note For Windows
 
 The above methods (Oracle and Corretto) are excellent and have already set all the environment variables for you, so you don't have to worry about it. Still, if you want to refrain from using them, there are articles about how to do it online, so google away! Please ensure you don't install 1.8; there was a time when only 1.8 was available for Windows, but that has long passed.
 
-### For Linux
+### Note For Linux
 
 If you're installing Java on Linux and don't want to use the Oracle or Corretto options above, you are already in expert mode, so google a way to do that for your Linux version if you don't know how.
 
