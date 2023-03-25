@@ -1,6 +1,6 @@
 The situation for installing Java on your machine is complex since Java has been developed for a long time, and many options are available, but let's cut through the chatter, shall we? We believe this is correct as of 3/25/2023; if it needs to be updated, please [make an issue](https://github.com/cmu-phil/tetrad/issues) to complain.
 
-## First, if you have Java, please check the version. It needs to be _greater than version 1.8_.
+## First, please check the version if you already have Java. It needs to be _greater than version 1.8_.
 
 Open a [Terminal window on Mac](https://support.apple.com/guide/terminal/open-or-quit-terminal-apd5265185d-f365-44cb-8b09-71a064a42125/mac#:~:text=Terminal%20for%20me-,Open%20Terminal,%2C%20then%20double%2Dclick%20Terminal.) or Linux (we assume you know how) or a [Command prompt on Windows](https://www.howtogeek.com/235101/10-ways-to-open-the-command-prompt-in-windows-10/) and type:
 ```
