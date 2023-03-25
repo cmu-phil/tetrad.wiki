@@ -60,7 +60,9 @@ The above methods (Oracle and Corretto) are excellent, but if you want to avoid 
 
 If you're installing Java on Linux and don't want to use the Oracle or Corretto options above, you are already in expert mode, so google a way to do that for your Linux version if you don't know how.
 
-# # # Other options are available; you already prefer something else! For instance, there are specialty JVMs like [GraalVM](https://www.graalvm.org/) or [Zulu](https://www.azul.com/downloads/?package=jdk#zulu) that you may like.
+### Other options are available.
+
+Maybe you already prefer something else! For instance, there are specialty JVMs like [GraalVM](https://www.graalvm.org/) or [Zulu](https://www.azul.com/downloads/?package=jdk#zulu) that you may like.
 
 ### If you're setting Tetrad up in IntelliJ, it can download and install various JVMs from a dropdown menu. 
 
