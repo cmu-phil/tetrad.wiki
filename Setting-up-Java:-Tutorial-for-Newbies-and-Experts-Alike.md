@@ -1,4 +1,4 @@
-The situation for installing Java on your machine is complex since Java has been developed for a long time, and many options are available, but let's cut through the chatter, shall we? We believe this is correct as of 3/25/2023; if it needs to be updated, please [make an issue](https://github.com/cmu-phil/tetrad/issues) to complain.
+Java has been developed for a long time, and many options are available, but let's cut through the chatter, shall we? We believe this is correct as of 3/25/2023; if it needs to be updated, please [make an issue](https://github.com/cmu-phil/tetrad/issues) to complain.
 
 ## First, please check the version if you already have Java. It needs to be _greater than version 1.8_.
 
