@@ -6,11 +6,14 @@ Open a Terminal window on a Mac or a Command window on Windows and type:
 ```
 java -version
 ```
-This will print out the Java version you are using.
 
-If you have a version of at least 9, you're good!
+* This will print out the Java version you are using.
+* You're good if you have a version of at least 9! The Tetrad interface will function properly!
+* If you're doing computationally heavy work, please consider an _even more recent_ version. Pick the _most recent stable_ version.
 
-Otherwise, if you have version 1.8 or below, please install a more recent version; some functionality in Tetrad, such as data loading, will not work properly in these versions due to changes in the Java JVM since version 1.8.
+If you have version 1.8 or below:
+* Please install a more recent version.
+* Some functionality in Tetrad, such as data loading, will not work properly in these versions due to changes in the Java JVM since version 1.8.
 
 # If you need to install Java, find a recent version of Java with a version number _greater than 1.8_ and install it.
 
