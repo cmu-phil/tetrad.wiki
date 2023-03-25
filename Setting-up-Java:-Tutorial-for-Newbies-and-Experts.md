@@ -52,6 +52,8 @@ Website: [https://docs.aws.amazon.com/corretto/latest/corretto-17-ug/downloads-l
 * If you're doing this, we assume you are an expert user and know how to look up how to do this.
 * Google is your friend here; make sure you install a version greater than 1.8, but anaconda will not mess this up for you.
 
+### If you're installing Java on Linux, you are already in expert mode, so google a way to do that.
+
 ### Other options are available; maybe you already have a preference! For instance, there are specialty JVMs like [GraalVM](https://www.graalvm.org/) or [Zulu](https://www.azul.com/downloads/?package=jdk#zulu) that you may prefer.
 
 
