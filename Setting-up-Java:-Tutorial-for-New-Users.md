@@ -33,16 +33,18 @@ Website: [https://www.oracle.com/java/technologies/downloads/](https://www.oracl
 
 Website: [https://docs.aws.amazon.com/corretto/latest/corretto-17-ug/downloads-list.html](https://docs.aws.amazon.com/corretto/latest/corretto-17-ug/downloads-list.html)
 
-    * This does not require an account, nor does it require that you agree to a license.
+    * This does not require an account, nor does it require that you agree to a license. YAY!
     * We have tested this JVM on Mac, Windows, and Linux, and it works well cross-platform.
     * Follow the instructions on that page to install Java.
     * The install instructions may require non-novice steps but are straightforward.
 
 ## If you use _brew_ on a Mac, you may install Java through brew.
     * If you're doing this, we assume you are an expert user and know how to look up how to do this.
+    * Google is your friend; make sure you install a version greater than 1.8, but brew will not mess this up for you.
 
 ## If you use _anaconda_ on a Mac, you may install Java through anaconda.
     * If you're doing this, we assume you are an expert user and know how to look up how to do this.
+    * Google is your friend; make sure you install a version greater than 1.8, but anaconda will not mess this up for you.
 
 
 
