@@ -17,6 +17,7 @@ Otherwise, if you have version 1.8 or below, please install a more recent versio
 There are various ways to install Java 9 or above on your machine; you may already have a preference. We list three here.
 
 ## If you are new to Java, consider installing Java from the _Oracle website_. 
+
     * [https://www.oracle.com/java/technologies/downloads/](https://www.oracle.com/java/technologies/downloads/)
     * You will need to make an account.
     * You will need to agree to a license.
@@ -24,6 +25,7 @@ There are various ways to install Java 9 or above on your machine; you may alrea
     * Follow the instructions on that page to install Java.
 
 ## Another truly excellent option is the Amazon Corretto JVM, which implements the OpenJDK JVM.
+
     * [https://docs.aws.amazon.com/corretto/latest/corretto-17-ug/downloads-list.html](https://docs.aws.amazon.com/corretto/latest/corretto-17-ug/downloads-list.html)
     * This does not require an account, nor does it require that you agree to a license.
     * We have tested this JVM on Mac, Windows, and Linux, and it works well cross-platform.
