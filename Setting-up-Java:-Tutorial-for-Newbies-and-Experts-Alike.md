@@ -57,8 +57,4 @@ Other options are available!
 
 For instance, there are high-performance options like [GraalVM](https://www.graalvm.org/) or [Zulu](https://www.azul.com/downloads/?package=jdk#zulu) that you may like. If you have an AMD chip ("aarch64"), pick a JVM option for AMD ("aarch64"), as you will immediately get a performance boost.
 
-If you're a Java programmer setting Tetrad up in IntelliJ, it can download and install various JVMs from a dropdown menu. 😎 
-
-This is sinful but easy. Have fun. Here's a [Wiki page for that](https://github.com/cmu-phil/tetrad/wiki/Setting-up-Tetrad-in-IntelliJ-IDEA).
-
-
+If you're a Java programmer setting Tetrad up in IntelliJ, it can download and install various JVMs from a dropdown menu.
