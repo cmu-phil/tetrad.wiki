@@ -25,6 +25,7 @@ Website: [https://www.oracle.com/java/technologies/downloads/](https://www.oracl
 Some notes:
 
 * You must make an account and agree to a license
+* You must avoid any option that insists you install version 1.8 (version 8).
 * You must select a JVM matching your platform and chip type.
 * The "DMG" install is probably most straightforward if you install it on a Mac.
 
