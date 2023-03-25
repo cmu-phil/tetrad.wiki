@@ -24,7 +24,7 @@ There are various ways to install Java 9 or above on your machine; you may alrea
 
 Website: [https://www.oracle.com/java/technologies/downloads/](https://www.oracle.com/java/technologies/downloads/)
 
-* You will need to make an account, which you will immediately forget. Ugh.
+* You must make an account, which you will immediately forget. Ugh.
 * You will need to agree to a license. Ugh.
 * You must select a JVM matching your platform and chip type.
 * The "DMG" install is probably most straightforward if you install it on a Mac. This is a standard Mac installer; you're probably used to it.
@@ -54,7 +54,7 @@ Website: [https://docs.aws.amazon.com/corretto/latest/corretto-17-ug/downloads-l
 
 ### For Windows
 
-The above methods (Oracle and Corretto) are excellent and already set all of the environment variables for you so you don't have to worry about it, but if you want to avoid using them, there are articles about how to do it online, so google away! Please ensure you don't install 1.8; there was a time when only 1.8 was available for Windows, but that has long passed.
+The above methods (Oracle and Corretto) are excellent and have already set all the environment variables for you, so you don't have to worry about it. Still, if you want to refrain from using them, there are articles about how to do it online, so google away! Please ensure you don't install 1.8; there was a time when only 1.8 was available for Windows, but that has long passed.
 
 ### For Linux
 
