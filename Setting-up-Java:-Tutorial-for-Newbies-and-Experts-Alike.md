@@ -11,12 +11,12 @@ If Java is installed, this will print out the Java version you are using. You ne
 
 ## If you need to install Java, find a recent version of Java with a version number _greater than 1.8_ and install it.
 
-You could install various versions of the Java JVM; for the Tetrad interface, you only need to find one with a recent version number greater than 1.8, whichever one you use. We have two options that work well on Mac, Windows and Linux.
+You could install various versions of the Java JDK; for the Tetrad interface, you only need to find one with a recent version number greater than 1.8, whichever one you use. We have two options that work well on Mac, Windows and Linux.
 
 * Oracle
 * Corretto
 
-## Oracle Java JVM Install
+## Oracle Java JDK Install
 
 Go to this website and follow the instructions:
 
@@ -26,24 +26,24 @@ Some notes:
 
 * You must make an account and agree to a license
 * You must avoid any option that insists you install version 1.8 (version 8)
-* You must select a JVM matching your platform and chip type
+* You must select a JDK matching your platform and chip type
 * The "DMG" install is probably most straightforward if you install it on a Mac
 
-## Corretto Java JVM Install
+## Corretto Java JDK Install
 
-This is our _preferred JVM_; it implements the free and open OpenJDK. Go to this website and follow the instructions: 
+This is our _preferred JDK_; it implements the free and open OpenJDK. Go to this website and follow the instructions: 
 
 [https://docs.aws.amazon.com/corretto/latest/corretto-17-ug/downloads-list.html](https://docs.aws.amazon.com/corretto/latest/corretto-17-ug/downloads-list.html)
 
 Some Notes:
 
 * You do not need to make an account or agree to a license
-* You must select a JVM matching your platform and chip type
+* You must select a JDK matching your platform and chip type
 * There are many options, but the 'PKG' install for your platform generally does the trick
 
 ## If you're an expert...
 
-If you're already an expert 😎, there are many options for installing Java JVMs, and the only advice is to install a version greater than 1.8. Feel free to explore!
+If you're already an expert 😎, there are many options for installing Java JDKs, and the only advice is to install a version greater than 1.8. Feel free to explore!
 
 * If you use _brew_ on a Mac, you may install Java through brew
 * If you use _anaconda_ (_conda_) on a Mac, you may install Java through anaconda
@@ -53,5 +53,5 @@ If you're already an expert 😎, there are many options for installing Java JVM
 Other options are available!
 
 * For instance, there are high-performance options like [GraalVM](https://www.graalvm.org/) or [Zulu](https://www.azul.com/downloads/?package=jdk#zulu) that you may like. 
-* If you have an AMD chip, pick a JVM option for AMD ("aarch64"), as you will immediately get a performance boost
-* If you're a Java programmer setting Tetrad up in IntelliJ IDEA, it can download and install various JVMs from a dropdown menu
+* If you have an AMD chip, pick a JDK option for AMD ("aarch64"), as you will immediately get a performance boost
+* If you're a Java programmer setting Tetrad up in IntelliJ IDEA, it can download and install various JDKs from a dropdown menu
