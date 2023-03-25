@@ -1,4 +1,8 @@
-This tutorial shows how to install a version of Java on your machine that will work with Tetrad. I still need to get a Windows machine, so if these details don't work well for Windows, please [let us know](https://github.com/cmu-phil/tetrad/issues). I'll get one soon. -JR
+This tutorial shows how to install a version of Java on your machine that will work with Tetrad. I still need to get a Windows machine, so if these details need to be fixed for Windows, please [let us know](https://github.com/cmu-phil/tetrad/issues). I'll get one soon. -JR
+
+Last we checked, there was a version conflict for Oracle version 1.8 for data loading in the Tetrad interface, so you'll need a more recent version than the standard 1.8 to run our Tetrad interface. In any case, recent versions with version numbers at least 9 work fine. For the Corretto option below, even version 1.8 works fine. We will sort this out. This is a problem since Google and Oracle present version 1.8 as the standard option.
+
+The safest thing is to install a version of the JDK that's at least version 9. Installing a JDK is fine; it includes the JRE for any recent version, even for Windows.
 
 ## Check the version if you already have Java.
 
@@ -7,9 +11,9 @@ Open a [Terminal window on Mac](https://support.apple.com/guide/terminal/open-or
 java -version
 ```
 
-If Java is installed, this will print out the Java version you are using. You need a version greater than 1.8 (version 8) for the Tetrad interface. For computationally heavy work, please install the most recent stable version; see notes below.
+If Java is installed, this will print out the Java version you are using. If you have an Oracle install (it will tell you), you will need a version greater than 1.8 (version 8) for the Tetrad interface, especially on Windows. But we still need to check the very latest 1.8 build. (We will.)
 
-## If you need to install Java, find a recent version of Java with a version number _greater than 1.8_ and install it.
+## If you need to install Java, find and install an appropriate version.
 
 You could install various versions of the Java JDK; for the Tetrad interface, you only need to find one with a recent version number greater than 1.8, whichever one you use. We have two options that work well on Mac, Windows and Linux.
 
@@ -25,7 +29,8 @@ Go to this website and follow the instructions:
 Some notes:
 
 * You must make an account and agree to a license
-* You must avoid any option that insists you install version 1.8 (version 8)
+* We believe currently that you need an Oracle version _greater than 1.8_, so don't follow links that ask you to download version 1.8
+* Downloading and installing a JDK instead of a JRE is fine; the JDK includes the JRE so that the program will run fine with it
 * You must select a JDK matching your platform and chip type
 * The "DMG" install is probably most straightforward if you install it on a Mac
 
@@ -43,14 +48,14 @@ Some Notes:
 
 ## If you're an expert...
 
-If you're already an expert 😎, there are many options for installing Java JDKs, and the only advice is to install a version greater than 1.8. Feel free to explore!
+If you're already an expert 😎, there are many options for installing Java JDKs, and the only advice you may need is to install a version greater than 1.8 to get data loading to work in the interface.
 
 Some notes:
 
 * If you use _brew_ on a Mac, you may install Java through brew
 * If you use _anaconda_ (_conda_) on a Mac, you may install Java through anaconda
-* For Windows, the above methods (Oracle and Corretto) are excellent and have already set all the environment variables for you, so you don't have to worry about it. Still, if you want to refrain from using them, there are articles about how to do it online, so google away! Please ensure you don't install 1.8
-* For Linux, if you're installing Java on Linux and don't want to use the Oracle or Corretto options above, you are already in expert mode, so google a way to do that for your Linux version if you don't know how. Again, please install a version greater than 1.8
+* For Windows, the above methods (Oracle and Corretto) are excellent and have already set all the environment variables for you, so you don't have to worry about it. Still, if you want to refrain from using them, there are articles about how to do it online, so google away! For Oracle, you may need to install a version greater than 1.8; we will check (see above).
+* For Linux, if you're installing Java on Linux and don't want to use the Oracle or Corretto options above, you are already in expert mode, so google a way to do that for your Linux version if you don't know how.
 
 Other options are available!
 
