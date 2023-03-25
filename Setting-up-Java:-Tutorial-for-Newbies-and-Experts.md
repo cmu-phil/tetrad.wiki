@@ -1,4 +1,4 @@
-This page contains instructions for setting up Java on various platforms for using Tetrad. We believe it is correct as of 3/25/2023; if it needs to be updated, please [make an issue](https://github.com/cmu-phil/tetrad/issues) to complain.
+This page contains instructions for setting up Java on various platforms for using Tetrad. The situation is complex since Java has been developed for a long time, and many options are available. We believe it is correct as of 3/25/2023; if it needs to be updated, please [make an issue](https://github.com/cmu-phil/tetrad/issues) to complain.
 
 ## First, if you have Java, please check the version. It needs to be _greater than version 1.8_.
 
@@ -52,7 +52,9 @@ Website: [https://docs.aws.amazon.com/corretto/latest/corretto-17-ug/downloads-l
 * If you're doing this, we assume you are an expert user and know how to look up how to do this.
 * Google is your friend here; make sure you install a version greater than 1.8, but anaconda will not mess this up for you.
 
-### For Windows, the above methods (Oracle and Corretto) are excellent, but if you want to avoid using them, there are articles online about how to do it, so good away! Please ensure you don't install 1.8; there was a time when only 1.8 was available for Windows, but that has long passed.
+### For Windows
+
+The above methods (Oracle and Corretto) are excellent, but if you want to avoid using them, there are articles online about how to do it, so good away! Please ensure you don't install 1.8; there was a time when only 1.8 was available for Windows, but that has long passed.
 
 ### If you're installing Java on Linux, you are already in expert mode, so google a way to do that.
 
