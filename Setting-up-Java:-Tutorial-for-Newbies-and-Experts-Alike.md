@@ -29,10 +29,10 @@ Go to this website and follow the instructions:
 Some notes:
 
 * You must make an account and agree to a license
-* We believe currently that you need an Oracle version _greater than 1.8_, so don't follow links that ask you to download version 1.8
 * Downloading and installing a JDK instead of a JRE is fine; the JDK includes the JRE so that the program will run fine with it
 * You must select a JDK matching your platform and chip type
 * The "DMG" install is probably most straightforward if you install it on a Mac
+* We believe currently that you need an Oracle version _greater than 1.8_ for data loading in the Tetrad interface, though we will check that for the very latest 1.8 build soon
 
 ## Corretto Java JDK Install
 
@@ -45,7 +45,7 @@ Some Notes:
 * You do not need to make an account or agree to a license
 * You must select a JDK matching your platform and chip type
 * There are many options, but the 'PKG' install for Mac (or .mdi for Windows) generally does the trick--these should give you the usual install wizard, so they should make for easy installs
-* JDK 1.8 appears to work for Corretto for data loading in the Tetrad interface, though we will double-check that on a Windows machine soon.
+* JDK 1.8 appears to work for Corretto for data loading in the Tetrad interface, though we will double-check that on a Windows machine soon
 
 ## If you're an expert...
 
