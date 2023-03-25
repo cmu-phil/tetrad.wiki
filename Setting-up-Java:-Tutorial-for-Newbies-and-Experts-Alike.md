@@ -66,7 +66,7 @@ Maybe you already prefer something else! For instance, there are high-performanc
 
 ### If you're setting Tetrad up in IntelliJ, it can download and install various JVMs from a dropdown menu. 😎 
 
-This is sinful but easy. Here's a [Wiki page for that](https://github.com/cmu-phil/tetrad/wiki/Setting-up-Tetrad-in-IntelliJ-IDEA).
+This is sinful but easy. Have fun. Here's a [Wiki page for that](https://github.com/cmu-phil/tetrad/wiki/Setting-up-Tetrad-in-IntelliJ-IDEA).
 
 
 
