@@ -38,6 +38,7 @@ Website: [https://docs.aws.amazon.com/corretto/latest/corretto-17-ug/downloads-l
     * We have tested this JVM on Mac, Windows, and Linux, and it works well cross-platform.
     * Follow the instructions on that page to install Java.
     * The install instructions may require non-novice steps but are straightforward.
+    * Google gives confusing advice and may link you to version 1.8. Use the above URL instead, or choose a version in Google greater than 1.8.
 
 
 ## If you use _brew_ on a Mac, you may install Java through brew.
