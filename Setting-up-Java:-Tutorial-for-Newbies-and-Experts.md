@@ -54,13 +54,15 @@ Website: [https://docs.aws.amazon.com/corretto/latest/corretto-17-ug/downloads-l
 
 ### For Windows
 
-The above methods (Oracle and Corretto) are excellent, but if you want to avoid using them, there are articles online about how to do it, so good away! Please ensure you don't install 1.8; there was a time when only 1.8 was available for Windows, but that has long passed.
+The above methods (Oracle and Corretto) are excellent, but if you want to avoid using them, there are articles online about how to do it, so good away! Please make sure you don't install 1.8; there was a time when only 1.8 was available for Windows, but that has long passed.
 
 ### If you're installing Java on Linux, you are already in expert mode, so google a way to do that.
 
 ### Other options are available; maybe you already have a preference! For instance, there are specialty JVMs like [GraalVM](https://www.graalvm.org/) or [Zulu](https://www.azul.com/downloads/?package=jdk#zulu) that you may prefer.
 
-### If you're setting Tetrad up in IntelliJ, IntelliJ itself has the ability to download and install a wide variety of JVM's from a dropdown menu. It is pitifully easy.
+### If you're setting Tetrad up in IntelliJ, IntelliJ itself has the ability to download and install a wide variety of JVMs from a dropdown menu. 
+
+It is pitifully easy.
 
 
 
