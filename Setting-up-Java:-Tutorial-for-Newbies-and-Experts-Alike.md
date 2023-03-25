@@ -38,7 +38,7 @@ Some Notes:
 
 * You do not need to make an account or agree to a license.
 * You must select a JVM matching your platform and chip type.
-* The install instructions may only be evident if you're used to installing software using command-line options.
+* There are many options, but the 'PKG' install for your platform generally does the trick.
 
 ## If you're an expert...
 
