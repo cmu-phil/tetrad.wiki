@@ -14,13 +14,13 @@ If you have version 1.8 or below, please install a more recent version; some fun
 
 ## If you need to install Java, find a recent version of Java with a version number greater than 1.8 (i.e., 8) and install it.
 
-There are various ways to install Java 9 or above on your machine. If you are new to Java, consider installing it from the Oracle website. You will need to make an account there and agree to a license, and you will need to select a JVM that matches your platform and possibly chip type. Here is the Oracle website to download a recent version (not version 8 or 1.8):
+There are various ways to install Java 9 or above on your machine. If you are new to Java, consider installing it from the Oracle website. You will need to make an account there and agree to a license, and you will need to select a JVM that matches your platform and possibly chip type. Here is the Oracle website to download a recent version (not version 8 or 1.8).
 ```
 https://www.oracle.com/java/technologies/downloads/
 ```
 Another good option is the Amazon Corretto JVM:
-``
-`https://docs.aws.amazon.com/corretto/latest/corretto-17-ug/downloads-list.html
+```
+https://docs.aws.amazon.com/corretto/latest/corretto-17-ug/downloads-list.html
 ```
     - This does not require an account, nor does it require that you agree to a license.
     - We have tested this JVM on Mac, Windows, and Linux, and it works well cross-platform.
