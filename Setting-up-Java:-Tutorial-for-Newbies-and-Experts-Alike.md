@@ -47,7 +47,7 @@ If you're already an expert, there are many options for installing Java JVMs, an
 * If you use _brew_ on a Mac, you may install Java through brew.
 * If you use _anaconda_ on a Mac, you may install Java through anaconda.
 * For Windows, the above methods (Oracle and Corretto) are excellent and have already set all the environment variables for you, so you don't have to worry about it. Still, if you want to refrain from using them, there are articles about how to do it online, so google away! Please ensure you don't install 1.8; there was a time when only 1.8 was available for Windows, but that has long passed.
-* For Linux, if you're installing Java on Linux and don't want to use the Oracle or Corretto options above, you are already in expert mode, so google a way to do that for your Linux version if you don't know how. Again, please don't install version 1.8. On Linux, installing 1.8 would be challenging anyway.
+* For Linux, if you're installing Java on Linux and don't want to use the Oracle or Corretto options above, you are already in expert mode, so google a way to do that for your Linux version if you don't know how. Again, please install a version greater than 1.8.
 
 Other options are available!
 
