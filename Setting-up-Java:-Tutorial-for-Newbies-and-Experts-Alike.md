@@ -54,7 +54,7 @@ Website: [https://docs.aws.amazon.com/corretto/latest/corretto-17-ug/downloads-l
 
 ### For Windows
 
-The above methods (Oracle and Corretto) are excellent, but if you want to avoid using them, there are articles about how to do it online, so google away! Please ensure you don't install 1.8; there was a time when only 1.8 was available for Windows, but that has long passed.
+The above methods (Oracle and Corretto) are excellent and already set all of the environment variables for you so you don't have to worry about it, but if you want to avoid using them, there are articles about how to do it online, so google away! Please ensure you don't install 1.8; there was a time when only 1.8 was available for Windows, but that has long passed.
 
 ### For Linux
 
