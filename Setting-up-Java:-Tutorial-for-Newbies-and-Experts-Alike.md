@@ -20,7 +20,7 @@ If you have version 1.8 or below:
 
 There are various ways to install Java 9 or above on your machine; you may already have a preference. We list several here.
 
-## _If you are new to Java_, consider installing Java from the _Oracle website_. 
+# _If you are new to Java_, consider installing Java from the _Oracle website_. 
 
 Website: [https://www.oracle.com/java/technologies/downloads/](https://www.oracle.com/java/technologies/downloads/)
 
