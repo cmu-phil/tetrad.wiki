@@ -54,14 +54,13 @@ To install Amazon's build of OpenJDK, go to this website and follow the instruct
 
 [https://docs.aws.amazon.com/corretto/latest/corretto-17-ug/downloads-list.html](https://docs.aws.amazon.com/corretto/latest/corretto-17-ug/downloads-list.html)
 
-To install Microsoft's build of OpenJDK, follow [this link](https://learn.microsoft.com/en-us/java/openjdk/install).
-
 ## ...If you're an expert... 😎
 
 If you're already an expert, there are many options for installing Java JDKs, and the only advice you may need is to install a version greater than 1.8 (version 9 or higher) to get the Tetrad data loader to work for Oracle.
 
 Some notes:
 
+* You may prefer some other build of OpenJDK, such as [Microsoft's](https://learn.microsoft.com/en-us/java/openjdk/install).
 * If you use _brew_ on a Mac, you may install Java through brew
 * If you use _anaconda_ (_conda_) on a Mac, you may install Java through anaconda
 * For Windows, the above methods (Oracle and Corretto) are excellent and have already set all the environment variables for you, so you don't have to worry about it. Still, if you want to refrain from using them, there are articles about how to do it online, so google away! For Oracle, you may need to install a version greater than 1.8; we will check (see above).
