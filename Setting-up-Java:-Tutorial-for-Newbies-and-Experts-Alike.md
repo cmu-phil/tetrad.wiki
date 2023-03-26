@@ -2,7 +2,7 @@ This tutorial shows how to install a version of Java on your machine that will w
 
 Date of last edit: 2023/03/26
 
-Some notes:
+Please note:
 
 * Last we checked, there is a version conflict for Oracle version 1.8 (= version 8) for data loading in the Tetrad interface, so for Oracle, we believe you'll need a more recent version (version 9 or later) if you want to run our Tetrad interface. For Corretto, any version works fine. This is a problem since Google and Oracle present version 1.8 as the standard option. (Corretto does not.)
 * In any case, for Tetrad, the best JDK to install is the latest JDK version with long-term support (LTS). This will include all of the most up-to-date fixes.
