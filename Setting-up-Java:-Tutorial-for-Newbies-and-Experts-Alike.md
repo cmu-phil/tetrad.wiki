@@ -63,7 +63,7 @@ Some notes:
 * If you use _brew_ on a Mac, you may install Java through brew
 * If you use _anaconda_ (_conda_) on a Mac, you may install Java through anaconda
 * For Windows, the above methods (Oracle and Corretto) are excellent and have already set all the environment variables for you, so you don't have to worry about it. Still, if you want to refrain from using them, there are articles about how to do it online, so google away! For Oracle, you may need to install a version greater than 1.8; we will check (see above).
-* For Linux, if you're installing Java on Linux and don't want to use the Oracle or Corretto options above, you are already in expert mode, so google a way to do that for your Linux version if you don't know how.
+* For Linux, if you're installing Java on Linux and don't want to use the Oracle or Corretto options above, you are already in ultra-expert mode, so google a way to do that for your Linux version if you don't know how.
 
 Other options are available!
 
