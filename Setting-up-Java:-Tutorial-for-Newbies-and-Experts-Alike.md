@@ -24,7 +24,7 @@ You could install various versions of the Java JDK. We give two options here tha
 
 ## Oracle Java JDK Install
 
-This is the more traditional way to install a Java JDK. To install an Oracle version, go to this website and follow the instructions:
+This is the more traditional way to install a Java JDK. To install an Oracle version, go to this website and follow the instructions for the latest version with long-term support (LTS):
 
 [https://www.oracle.com/java/technologies/downloads/](https://www.oracle.com/java/technologies/downloads/)
 
