@@ -54,6 +54,7 @@ To install a Corretto version for the latest version with the _longest_ long ter
 
 [https://docs.aws.amazon.com/corretto/latest/corretto-17-ug/downloads-list.html](https://docs.aws.amazon.com/corretto/latest/corretto-17-ug/downloads-list.html)
 
+You may need to scroll down in the list to find your platform
 
 ## If you're an expert... 😎
 
