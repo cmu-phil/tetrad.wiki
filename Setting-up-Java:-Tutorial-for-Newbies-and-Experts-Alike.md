@@ -6,7 +6,7 @@ Some notes:
 
 * Last we checked, there is a version conflict for Oracle version 1.8 (= version 8) for data loading in the Tetrad interface, so for Oracle, we believe you'll need a more recent version (version 9 or later) if you want to run our Tetrad interface. For Corretto, any version works fine. This is a problem since Google and Oracle present version 1.8 as the standard option. (Corretto does not.)
 * In any case, the best JDK to install is the latest JDK version with long-term support (LTS). This will include all of the most up-to-date fixes.
-* There was a question about whether installing a JDK instead of a JRE was OK. Installing a JDK is fine; it includes the JRE for any currently published version, even for Windows (which didn't used to be the case, many years ago).
+* There was a question about whether installing a JDK instead of a JRE was OK. Installing a JDK is fine; it includes the JRE for any currently published version, even for Windows (which didn't use to be the case many years ago).
 
 ## Check the version if you already have Java.
 
@@ -39,7 +39,7 @@ To install an Oracle version, go to this website and follow the instructions for
 
 [https://www.oracle.com/java/technologies/downloads/](https://www.oracle.com/java/technologies/downloads/)
 
-Be sure to select your platform first.
+Be sure to select your platform first. Make sure you don't select the "ARM" chip type unless you have an ARM chip in your machine. (You'll have to check your machine specs.)
 
 ## Corretto Java JDK Install 
 
@@ -52,11 +52,11 @@ Some Notes:
 * You must select a JDK matching your platform and chip type
 * The '.pkg' install for Mac or ".mdi" for Windows will give you an install wizard
 
-To install a Corretto version for the latest version with the _longest_ long terms support (LTS), currently version 17, go to this website and follow the instructions:
+To install a Corretto version for the latest version with the _longest_ long terms support (LTS), currently, version 17, go to this website and follow the instructions:
 
 [https://docs.aws.amazon.com/corretto/latest/corretto-17-ug/downloads-list.html](https://docs.aws.amazon.com/corretto/latest/corretto-17-ug/downloads-list.html)
 
-You may need to scroll down in the list to find your platform and chip type
+You may need to scroll down the list to find your platform and chip type. Make sure you don't select the "ARM" chip type unless you have an ARM chip in your machine. (You'll have to check your machine specs.)
 
 ## If you're an expert... 😎
 
