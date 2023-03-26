@@ -43,7 +43,7 @@ This is our preferred JDK; it implements the open and free "OpenJDK." To install
 
 Some Notes:
 
-* You do not need to make an account or agree to a license 😃
+* You do not need to make an account or agree to a license
 * You must select a JDK matching your platform and chip type
 * The 'PKG' install for Mac and ".mdi" for Windows will give you an install wizard
 
