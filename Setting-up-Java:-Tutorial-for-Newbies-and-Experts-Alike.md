@@ -1,9 +1,9 @@
-This tutorial shows how to install a version of Java on your machine that will work with Tetrad. We still need to check this advice on a recent Windows machine, so if you know how to adjust this page to help Windows users better, please [let us know](https://github.com/cmu-phil/tetrad/issues). We will update this page as more information becomes evident--we just made this page 2023//03/26.
+This tutorial shows how to install a version of Java on your machine that will work with Tetrad. We still need to check this advice on a recent Windows machine, so if you know how to adjust this page to help Windows users, please [let us know](https://github.com/cmu-phil/tetrad/issues). We will update this page as more information becomes evident--we just made this page 2023//03/26.
 
 Some notes:
 
-* Last we checked, there was a version conflict for Oracle version 1.8 (= version 8) for data loading in the Tetrad interface, so for Oracle, we believe you'll need a more recent version if you want to run our Tetrad interface. For Corretto, any version from 1.8 on works fine. We will sort this out. This is a problem since Google and Oracle present version 1.8 as the standard option. (Corretto does not.)
-* The best JDK to install in either case is the latest JDK version with long-term support (LTS). This will include all of the most up-to-date fixes.
+* Last we checked, there is a version conflict for Oracle version 1.8 (= version 8) for data loading in the Tetrad interface, so for Oracle, we believe you'll need a more recent version if you want to run our Tetrad interface. For Corretto, any version works fine. We will sort this out. This is a problem since Google and Oracle present version 1.8 as the standard option. (Corretto does not.)
+* In any case, the best JDK to install is the latest JDK version with long-term support (LTS). This will include all of the most up-to-date fixes.
 * There was a question about whether installing a JDK instead of a JRE was OK. Installing a JDK is fine; it includes the JRE for any recent version, even for Windows.
 
 ## Check the version if you already have Java.
