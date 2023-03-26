@@ -33,7 +33,7 @@ Some notes:
 * You must make an account and agree to a license
 * You must select a JDK matching your platform and chip type
 * The 'DMG' install for Mac and ".exe" or ".mdi" for Windows will give you an install wizard
-* We believe that you currently need an Oracle version greater than 1.8 (= version 8) for data loading in the Tetrad interface, though we will check that for the latest 1.8 build soon; perhaps they've fixed this. So please don't click this page's " JRE for Consumers" button.
+* We believe that you currently need an Oracle version greater than 1.8 (= version 8) for data loading in the Tetrad interface, though we will check that for the latest 1.8 build soon; perhaps they've fixed this. So please don't click this page's "JRE for Consumers" button.
 
 ## Corretto Java JDK Install 
 
