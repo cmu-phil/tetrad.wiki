@@ -5,7 +5,7 @@ Date of last edit: 2023/03/26
 Some notes:
 
 * Last we checked, there is a version conflict for Oracle version 1.8 (= version 8) for data loading in the Tetrad interface, so for Oracle, we believe you'll need a more recent version (version 9 or later) if you want to run our Tetrad interface. For Corretto, any version works fine. This is a problem since Google and Oracle present version 1.8 as the standard option. (Corretto does not.)
-* In any case, the best JDK to install is the latest JDK version with long-term support (LTS). This will include all of the most up-to-date fixes.
+* In any case, for Tetrad, the best JDK to install is the latest JDK version with long-term support (LTS). This will include all of the most up-to-date fixes.
 * There was a question about whether installing a JDK instead of a JRE was OK. Installing a JDK is fine; it includes the JRE for any currently published version, even for Windows. (This only used to be the case a few years ago).
 
 ## Check the version if you already have Java.
@@ -52,15 +52,11 @@ Some Notes:
 * You may need to scroll down the list to find your platform (Mac, Windows, Linux) and chip type. 
 * Select the ARM chip type only if your machine has an ARM (AMD, aarch64, Apple M1) chip.
 
-To install a Corretto version for the latest version with long terms support (LTS), currently, version 17, go to this website and follow the instructions:
+To install a Corretto version for the latest version with long terms support (LTS), currently version 17, go to this website and follow the instructions:
 
 [https://docs.aws.amazon.com/corretto/latest/corretto-17-ug/downloads-list.html](https://docs.aws.amazon.com/corretto/latest/corretto-17-ug/downloads-list.html)
 
----
-
----
-
-## ...If you're an expert... 😎
+ ...If you're an expert... 😎
 
 If you're already an expert, there are many options for installing Java JDKs, and the only advice you may need is to install a version greater than 1.8 to get data loading to work in the interface for Oracle.
 
