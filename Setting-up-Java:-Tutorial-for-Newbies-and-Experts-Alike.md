@@ -22,7 +22,7 @@ If Java is installed, this will print out the Java version you are using. If you
 You could install various versions of the Java JDK. We give two options here that work well on Mac, Windows, and Linux.
 
 * Oracle
-* Corretto
+* OpenJDK
 
 ## Oracle Java JDK Install 
 
@@ -40,9 +40,9 @@ To install an Oracle version, go to this website and follow the instructions for
 
 [https://www.oracle.com/java/technologies/downloads/](https://www.oracle.com/java/technologies/downloads/)
 
-## Corretto Java JDK Install 
+## OpenJDK Install 
 
-This is our preferred JDK; it implements the open and free [OpenJDK](https://developers.redhat.com/products/openjdk/overview?sc_cid=7013a0000034drGAAQ&gclid=Cj0KCQjw2v-gBhC1ARIsAOQdKY0sQkvWZL7rjz4kvVU3QEwcaS83_9IgC8Pr296vjbTosKGNG_30gPgaAioYEALw_wcB&gclsrc=aw.ds). :heart: Any version will do for Tetrad.
+[OpenJDK](https://developers.redhat.com/products/openjdk/overview?sc_cid=7013a0000034drGAAQ&gclid=Cj0KCQjw2v-gBhC1ARIsAOQdKY0sQkvWZL7rjz4kvVU3QEwcaS83_9IgC8Pr296vjbTosKGNG_30gPgaAioYEALw_wcB&gclsrc=aw.ds) is our preferred option for a JDK. There are various implementations of this, including Amazon's and Microsoft's.
 
 Please note:
 
@@ -50,9 +50,11 @@ Please note:
 * You may need to scroll down the list to find your platform (Mac, Windows, Linux) and chip type. 
 * Select the ARM chip type only if your machine has an ARM (AMD, aarch64, Apple M1) chip.
 
-To install an Corretto version, go to this website and follow the instructions for the latest version with long-term support (LTS), currently version 17:
+To install Amazon's build of OpenJDK, go to this website and follow the instructions for the latest version with long-term support (LTS), currently version 17:
 
 [https://docs.aws.amazon.com/corretto/latest/corretto-17-ug/downloads-list.html](https://docs.aws.amazon.com/corretto/latest/corretto-17-ug/downloads-list.html)
+
+to install Microsoft's build of OpenJDK, see [this link]([OpenJDK](https://developers.redhat.com/products/openjdk/overview?sc_cid=7013a0000034drGAAQ&gclid=Cj0KCQjw2v-gBhC1ARIsAOQdKY0sQkvWZL7rjz4kvVU3QEwcaS83_9IgC8Pr296vjbTosKGNG_30gPgaAioYEALw_wcB&gclsrc=aw.ds)).
 
 ## ...If you're an expert... 😎
 
