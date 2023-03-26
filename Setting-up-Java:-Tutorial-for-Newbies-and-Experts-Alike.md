@@ -50,7 +50,7 @@ Please note:
 * You may need to scroll down the list to find your platform (Mac, Windows, Linux) and chip type. 
 * Select the ARM chip type only if your machine has an ARM (AMD, aarch64, Apple M1) chip.
 
-To install a Corretto version for the latest version with long terms support (LTS), currently version 17, go to this website and follow the instructions:
+To install an Corretto version, go to this website and follow the instructions for the latest version with long-term support (LTS), currently version 17:
 
 [https://docs.aws.amazon.com/corretto/latest/corretto-17-ug/downloads-list.html](https://docs.aws.amazon.com/corretto/latest/corretto-17-ug/downloads-list.html)
 
