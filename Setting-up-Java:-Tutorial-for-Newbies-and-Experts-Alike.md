@@ -35,7 +35,7 @@ Some notes:
 * The 'DMG' install for Mac and ".exe" or ".mdi" for Windows will give you an install wizard
 * We believe currently that you need an Oracle version greater than 1.8 for data loading in the Tetrad interface, though we will check that for the very latest 1.8 build soon; perhaps they've fixed this
 
-## Corretto Java JDK Install
+## Corretto Java JDK Install :heart:
 
 This is our preferred JDK; it implements the free and open OpenJDK. To install a Corretto version, for the latest version with the _longest_ long terms support (LTS), go to this website and follow the instructions:
 
