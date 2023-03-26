@@ -42,7 +42,7 @@ To install an Oracle version, go to this website and follow the instructions for
 
 ## OpenJDK Install 
 
-[OpenJDK](https://developers.redhat.com/products/openjdk/overview?sc_cid=7013a0000034drGAAQ&gclid=Cj0KCQjw2v-gBhC1ARIsAOQdKY0sQkvWZL7rjz4kvVU3QEwcaS83_9IgC8Pr296vjbTosKGNG_30gPgaAioYEALw_wcB&gclsrc=aw.ds) is our preferred option for a JDK. There are various implementations of this, including Amazon's and Microsoft's.
+[OpenJDK](https://developers.redhat.com/products/openjdk/overview?sc_cid=7013a0000034drGAAQ&gclid=Cj0KCQjw2v-gBhC1ARIsAOQdKY0sQkvWZL7rjz4kvVU3QEwcaS83_9IgC8Pr296vjbTosKGNG_30gPgaAioYEALw_wcB&gclsrc=aw.ds) is our preferred option for a JDK. There are various builds of this; we give Amazon's here.
 
 Please note:
 
@@ -50,7 +50,7 @@ Please note:
 * You may need to scroll down the list to find your platform (Mac, Windows, Linux) and chip type. 
 * Select the ARM chip type only if your machine has an ARM (AMD, aarch64, Apple M1) chip.
 
-To install Amazon's build of OpenJDK, go to this website and follow the instructions for the latest version with long-term support (LTS), currently version 17:
+To install Amazon's Corretto build of OpenJDK, go to this website and follow the instructions for the latest version with long-term support (LTS), currently version 17:
 
 [https://docs.aws.amazon.com/corretto/latest/corretto-17-ug/downloads-list.html](https://docs.aws.amazon.com/corretto/latest/corretto-17-ug/downloads-list.html)
 
