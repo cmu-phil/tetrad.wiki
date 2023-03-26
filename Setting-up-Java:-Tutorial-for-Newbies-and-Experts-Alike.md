@@ -48,7 +48,7 @@ Some Notes:
 * You must select a JDK matching your platform and chip type
 * The '.pkg' install for Mac or ".mdi" for Windows will give you an install wizard
 
-To install a Corretto version for the latest version with the _longest_ long terms support (LTS), go to this website and follow the instructions:
+To install a Corretto version for the latest version with the _longest_ long terms support (LTS), currently version 17, go to this website and follow the instructions:
 
 [https://docs.aws.amazon.com/corretto/latest/corretto-17-ug/downloads-list.html](https://docs.aws.amazon.com/corretto/latest/corretto-17-ug/downloads-list.html)
 
