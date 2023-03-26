@@ -31,9 +31,10 @@ This is the more traditional way to install a Java JDK. To install an Oracle ver
 Some notes:
 
 * You must make an account and agree to a license
+* We believe you need an Oracle version greater than 1.8 (= version 8) for data loading in the Tetrad interface (see above).
 * You must select a JDK matching your platform and chip type
 * The 'DMG' install for Mac and ".exe" or ".mdi" for Windows will give you an install wizard
-* We believe that you currently need an Oracle version greater than 1.8 (= version 8) for data loading in the Tetrad interface, though we will check that for the latest 1.8 build soon; perhaps they've fixed this. So, please don't click this page's "JRE for Consumers" button, at least we've checked this functionality out for the latest build of Oracle version 1.8.
+
 
 ## Corretto Java JDK Install 
 
