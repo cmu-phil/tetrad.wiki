@@ -33,7 +33,7 @@ Some notes:
 * You must select a JDK matching your platform and chip type
 * The 'DMG' install for Mac and ".exe" or ".mdi" for Windows will give you an install wizard
 
-To install an Oracle version, go to this website and follow the instructions for the latest version with long-term support (LTS):
+To install an Oracle version, go to this website and follow the instructions for the latest version with long-term support (LTS), currently version 17:
 
 [https://www.oracle.com/java/technologies/downloads/](https://www.oracle.com/java/technologies/downloads/)
 
