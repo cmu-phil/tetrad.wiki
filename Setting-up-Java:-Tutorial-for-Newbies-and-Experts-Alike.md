@@ -32,7 +32,7 @@ Please note:
 
 * You must make an Oracle account and agree to an Oracle license
 * We believe you need an Oracle version greater than 1.8 (= version 8) for data loading in the Tetrad interface.
-* The 'DMG' install for Mac and ".exe" or ".mdi" for Windows will give you an install wizard
+* The 'DMG' install for Mac and ".exe" or ".mdi" for Windows will give you an install wizard; download the file and double-click on it
 * Select your platform first (Mac, Windows, Linux) on the download website.
 * Select the ARM chip type only if your machine has an ARM (AMD, aarch64, Apple M1) chip.
 
@@ -48,7 +48,7 @@ Please note:
 
 * You do not need to make an account or agree to a license
 * Any version will work.
-* The '.pkg' install for Mac or ".mdi" for Windows will give you an install wizard
+* The '.pkg' install for Mac or ".mdi" for Windows will give you an install wizard; download the file and double-click on it
 * You may need to scroll down the list to find your platform (Mac, Windows, Linux) and chip type. 
 * Select the ARM chip type only if your machine has an ARM (AMD, aarch64, Apple M1) chip.
 
