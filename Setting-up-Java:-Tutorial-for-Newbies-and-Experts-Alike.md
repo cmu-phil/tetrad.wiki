@@ -15,7 +15,7 @@ Open a [Terminal window on Mac](https://support.apple.com/guide/terminal/open-or
 java -version
 ```
 
-If Java is installed, this will print out the Java version you are using. If you have an Oracle install (it will tell you), we believe you will need a version greater than 1.8 (version 9 or higher) for the Tetrad interface, though we still need to check the very latest 1.8 build. (We will.)
+If Java is installed, this will print out the Java version you are using. If you have an Oracle install (it will tell you), we believe you will need a version greater than 1.8 (version 9 or later) for the Tetrad interface, though we still need to check the very latest 1.8 build. (We will.)
 
 ## If you need to install Java, find and install an appropriate version.
 
