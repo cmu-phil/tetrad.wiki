@@ -58,6 +58,8 @@ To install a Corretto version for the latest version with the _longest_ long ter
 
 You may need to scroll down the list to find your platform and chip type. Make sure you select the ARM chip type (AMD, aarch64) only if you have an ARM chip in your machine. (You'll have to check your machine specs.)
 
+---
+
 ## If you're an expert... 😎
 
 If you're already an expert, there are many options for installing Java JDKs, and the only advice you may need is to install a version greater than 1.8 to get data loading to work in the interface for Oracle.
