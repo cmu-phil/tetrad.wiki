@@ -1,4 +1,4 @@
-This tutorial shows how to install a version of Java on your machine that will work with Tetrad. We still need to check this advice on a recent Windows machine, so if you know how to adjust this page to help Windows users better, please [let us know](https://github.com/cmu-phil/tetrad/issues). We will update this page as more information becomes available.
+This tutorial shows how to install a version of Java on your machine that will work with Tetrad. We still need to check this advice on a recent Windows machine, so if you know how to adjust this page to help Windows users better, please [let us know](https://github.com/cmu-phil/tetrad/issues). We will update this page as more information becomes evident--we just made this page 2023//03/26.
 
 Some notes:
 
