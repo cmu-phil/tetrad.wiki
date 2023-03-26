@@ -34,12 +34,13 @@ Some notes:
 * We believe you need an Oracle version greater than 1.8 (= version 8) for data loading in the Tetrad interface.
 * You must select a JDK matching your platform and chip type
 * The 'DMG' install for Mac and ".exe" or ".mdi" for Windows will give you an install wizard
+* Make sure you select the ARM chip type (AMD, aarch64) only if you have an ARM chip in your machine. (You'll have to check your machine specs.)
 
 To install an Oracle version, go to this website and follow the instructions for the latest version with long-term support (LTS), currently version 17:
 
 [https://www.oracle.com/java/technologies/downloads/](https://www.oracle.com/java/technologies/downloads/)
 
-Be sure to select your platform first. Select the ARM chip type only if your machine has an ARM (AMD, aarch64) chip. (You'll have to check your machine specs.)
+Be sure to select your platform first.
 
 ## Corretto Java JDK Install 
 
@@ -51,12 +52,13 @@ Some Notes:
 * Any version will work.
 * You must select a JDK matching your platform and chip type
 * The '.pkg' install for Mac or ".mdi" for Windows will give you an install wizard
+* Make sure you select the ARM chip type (AMD, aarch64) only if you have an ARM chip in your machine. (You'll have to check your machine specs.)
 
 To install a Corretto version for the latest version with the _longest_ long terms support (LTS), currently, version 17, go to this website and follow the instructions:
 
 [https://docs.aws.amazon.com/corretto/latest/corretto-17-ug/downloads-list.html](https://docs.aws.amazon.com/corretto/latest/corretto-17-ug/downloads-list.html)
 
-You may need to scroll down the list to find your platform and chip type. Make sure you select the ARM chip type (AMD, aarch64) only if you have an ARM chip in your machine. (You'll have to check your machine specs.)
+You may need to scroll down the list to find your platform and chip type. 
 
 ---
 
