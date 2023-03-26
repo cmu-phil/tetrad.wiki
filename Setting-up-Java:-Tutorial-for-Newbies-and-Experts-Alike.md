@@ -33,7 +33,7 @@ Some notes:
 * You must make an account and agree to a license
 * You must select a JDK matching your platform and chip type
 * The "DMG" install is probably most straightforward if you install it on a Mac
-* We believe currently that you need an Oracle version greater than 1.8 for data loading in the Tetrad interface, though we will check that for the very latest 1.8 build soon
+* We believe currently that you need an Oracle version greater than 1.8 for data loading in the Tetrad interface, though we will check that for the very latest 1.8 build soon; perhaps they've fixed this
 
 ## Corretto Java JDK Install
 
