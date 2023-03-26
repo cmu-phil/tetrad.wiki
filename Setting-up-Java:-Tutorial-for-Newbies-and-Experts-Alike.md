@@ -32,10 +32,9 @@ Some notes:
 
 * You must make an Oracle account and agree to an Oracle license
 * We believe you need an Oracle version greater than 1.8 (= version 8) for data loading in the Tetrad interface.
-* You must select a JDK matching your platform and chip type
 * The 'DMG' install for Mac and ".exe" or ".mdi" for Windows will give you an install wizard
-* Select the ARM chip type only if your machine has an ARM (AMD, aarch64, Apple M1) chip.
 * Select your platform first (Mac, Windows, Linus) on the download website.
+* Select the ARM chip type only if your machine has an ARM (AMD, aarch64, Apple M1) chip.
 
 To install an Oracle version, go to this website and follow the instructions for the latest version with long-term support (LTS), currently version 17:
 
@@ -49,10 +48,9 @@ Some Notes:
 
 * You do not need to make an account or agree to a license
 * Any version will work.
-* You must select a JDK matching your platform and chip type
 * The '.pkg' install for Mac or ".mdi" for Windows will give you an install wizard
-* Select the ARM chip type only if your machine has an ARM (AMD, aarch64, Apple M1) chip.
 * You may need to scroll down the list to find your platform (Mac, Windows, Linux) and chip type. 
+* Select the ARM chip type only if your machine has an ARM (AMD, aarch64, Apple M1) chip.
 
 To install a Corretto version for the latest version with the _longest_ long terms support (LTS), currently, version 17, go to this website and follow the instructions:
 
