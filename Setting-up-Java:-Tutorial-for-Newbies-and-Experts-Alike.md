@@ -37,7 +37,7 @@ Some notes:
 
 ## Corretto Java JDK Install
 
-This is our preferred JDK; it implements the free and open OpenJDK. To install a Corretto version, go to this website and follow the instructions: 
+This is our preferred JDK; it implements the free and open OpenJDK. To install the latest version with long-term support (LTS), with the latest end-of-support date, go to this website and follow the instructions for install the JDK:
 
 [https://docs.aws.amazon.com/corretto/latest/corretto-17-ug/downloads-list.html](https://docs.aws.amazon.com/corretto/latest/corretto-17-ug/downloads-list.html)
 
