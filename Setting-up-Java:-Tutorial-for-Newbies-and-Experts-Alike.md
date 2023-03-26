@@ -34,7 +34,7 @@ Some notes:
 * Downloading and installing a JDK instead of a JRE is fine; the JDK includes the JRE so that the program will run fine with it
 * You must select a JDK matching your platform and chip type
 * The "DMG" install is probably most straightforward if you install it on a Mac
-* We believe currently that you need an Oracle version _greater than 1.8_ for data loading in the Tetrad interface, though we will check that for the very latest 1.8 build soon
+* We believe currently that you need an Oracle version greater than 1.8 for data loading in the Tetrad interface, though we will check that for the very latest 1.8 build soon
 
 ## Corretto Java JDK Install
 
