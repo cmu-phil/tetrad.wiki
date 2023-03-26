@@ -39,6 +39,8 @@ To install an Oracle version, go to this website and follow the instructions for
 
 [https://www.oracle.com/java/technologies/downloads/](https://www.oracle.com/java/technologies/downloads/)
 
+Be sure to select your platform first.
+
 ## Corretto Java JDK Install 
 
 This is our preferred JDK; it implements the awesome open and free [OpenJDK](https://developers.redhat.com/products/openjdk/overview?sc_cid=7013a0000034drGAAQ&gclid=Cj0KCQjw2v-gBhC1ARIsAOQdKY0sQkvWZL7rjz4kvVU3QEwcaS83_9IgC8Pr296vjbTosKGNG_30gPgaAioYEALw_wcB&gclsrc=aw.ds). :heart: 
@@ -54,7 +56,7 @@ To install a Corretto version for the latest version with the _longest_ long ter
 
 [https://docs.aws.amazon.com/corretto/latest/corretto-17-ug/downloads-list.html](https://docs.aws.amazon.com/corretto/latest/corretto-17-ug/downloads-list.html)
 
-You may need to scroll down in the list to find your platform
+You may need to scroll down in the list to find your platform and chip type
 
 ## If you're an expert... 😎
 
