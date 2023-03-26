@@ -48,9 +48,9 @@ Some Notes:
 * There are many options, but the 'PKG' install for Mac (or .mdi for Windows) generally does the trick--these should give you the usual install wizard, so they should make for easy installs
 * JDK 1.8 appears to work for Corretto for data loading in the Tetrad interface, though we will double-check that on a Windows machine soon
 
-## If you're an expert...
+## If you're an expert 😎 ...
 
-If you're already an expert 😎, there are many options for installing Java JDKs, and the only advice you may need is to install a version greater than 1.8 to get data loading to work in the interface for Oracle.
+If you're already an expert, there are many options for installing Java JDKs, and the only advice you may need is to install a version greater than 1.8 to get data loading to work in the interface for Oracle.
 
 Some notes:
 
