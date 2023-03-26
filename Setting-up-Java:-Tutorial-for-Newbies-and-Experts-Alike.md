@@ -28,7 +28,7 @@ You could install various versions of the Java JDK. We give two options here tha
 
 This is the more traditional way to install a Java JDK. 
 
-Some notes:
+Please note:
 
 * You must make an Oracle account and agree to an Oracle license
 * We believe you need an Oracle version greater than 1.8 (= version 8) for data loading in the Tetrad interface.
@@ -44,7 +44,7 @@ To install an Oracle version, go to this website and follow the instructions for
 
 This is our preferred JDK; it implements the awesome open and free [OpenJDK](https://developers.redhat.com/products/openjdk/overview?sc_cid=7013a0000034drGAAQ&gclid=Cj0KCQjw2v-gBhC1ARIsAOQdKY0sQkvWZL7rjz4kvVU3QEwcaS83_9IgC8Pr296vjbTosKGNG_30gPgaAioYEALw_wcB&gclsrc=aw.ds). :heart: 
 
-Some Notes:
+Please note:
 
 * You do not need to make an account or agree to a license
 * Any version will work.
