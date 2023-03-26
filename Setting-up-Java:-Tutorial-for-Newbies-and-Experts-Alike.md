@@ -46,7 +46,6 @@ Some Notes:
 * You do not need to make an account or agree to a license
 * You must select a JDK matching your platform and chip type
 * There are many options, but the 'PKG' install for Mac (or .mdi for Windows) generally does the trick--these should give you the usual install wizard, so they should make for easy installs
-* JDK 1.8 appears to work for Corretto for data loading in the Tetrad interface, though we will double-check that on a Windows machine soon
 
 ## If you're an expert 😎 ...
 
