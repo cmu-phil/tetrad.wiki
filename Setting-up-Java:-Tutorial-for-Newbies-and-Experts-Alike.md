@@ -46,8 +46,6 @@ This is our preferred JDK; it implements the open and free [OpenJDK](https://dev
 
 Please note:
 
-* You do not need to make an account or agree to a license
-* Any version will work.
 * The '.pkg' install for Mac or ".mdi" for Windows will give you an install wizard; download the file and double-click on it
 * You may need to scroll down the list to find your platform (Mac, Windows, Linux) and chip type. 
 * Select the ARM chip type only if your machine has an ARM (AMD, aarch64, Apple M1) chip.
