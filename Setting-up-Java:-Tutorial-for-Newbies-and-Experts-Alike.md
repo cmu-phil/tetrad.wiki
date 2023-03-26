@@ -41,7 +41,7 @@ To install an Oracle version, go to this website and follow the instructions for
 
 ## Corretto Java JDK Install 
 
-This is our preferred JDK; it implements the awesome open and free [OpenJDK](https://developers.redhat.com/products/openjdk/overview?sc_cid=7013a0000034drGAAQ&gclid=Cj0KCQjw2v-gBhC1ARIsAOQdKY0sQkvWZL7rjz4kvVU3QEwcaS83_9IgC8Pr296vjbTosKGNG_30gPgaAioYEALw_wcB&gclsrc=aw.ds). :grinning: 
+This is our preferred JDK; it implements the awesome open and free [OpenJDK](https://developers.redhat.com/products/openjdk/overview?sc_cid=7013a0000034drGAAQ&gclid=Cj0KCQjw2v-gBhC1ARIsAOQdKY0sQkvWZL7rjz4kvVU3QEwcaS83_9IgC8Pr296vjbTosKGNG_30gPgaAioYEALw_wcB&gclsrc=aw.ds). :heart: 
 
 Some Notes:
 
