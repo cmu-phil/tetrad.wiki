@@ -46,7 +46,7 @@ Some Notes:
 * You do not need to make an account or agree to a license
 * Any version will work.
 * You must select a JDK matching your platform and chip type
-* The 'PKG' install for Mac and ".mdi" for Windows will give you an install wizard
+* The '.pkg' install for Mac or ".mdi" for Windows will give you an install wizard
 
 To install a Corretto version for the latest version with the _longest_ long terms support (LTS), go to this website and follow the instructions:
 
