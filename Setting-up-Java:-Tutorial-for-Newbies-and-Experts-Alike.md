@@ -17,7 +17,7 @@ If Java is installed, this will print out the Java version you are using. If you
 
 ## If you need to install Java, find and install an appropriate version.
 
-You could install various versions of the Java JDK; for the Tetrad interface. We give two options here that work well on Mac, Windows, and Linux.
+You could install various versions of the Java JDK. We give two options here that work well on Mac, Windows, and Linux.
 
 * Oracle
 * Corretto
