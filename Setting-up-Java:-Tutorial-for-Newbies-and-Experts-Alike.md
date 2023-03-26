@@ -24,9 +24,7 @@ You could install various versions of the Java JDK. We give two options here tha
 
 ## Oracle Java JDK Install 
 
-This is the more traditional way to install a Java JDK. To install an Oracle version, go to this website and follow the instructions for the latest version with long-term support (LTS):
-
-[https://www.oracle.com/java/technologies/downloads/](https://www.oracle.com/java/technologies/downloads/)
+This is the more traditional way to install a Java JDK. 
 
 Some notes:
 
@@ -35,18 +33,24 @@ Some notes:
 * You must select a JDK matching your platform and chip type
 * The 'DMG' install for Mac and ".exe" or ".mdi" for Windows will give you an install wizard
 
+To install an Oracle version, go to this website and follow the instructions for the latest version with long-term support (LTS):
+
+[https://www.oracle.com/java/technologies/downloads/](https://www.oracle.com/java/technologies/downloads/)
 
 ## Corretto Java JDK Install 
 
-This is our preferred JDK; it implements the open and free "OpenJDK." Any version should work, but to install a Corretto version for the latest version with the _longest_ long terms support (LTS), go to this website and follow the instructions:
-
-[https://docs.aws.amazon.com/corretto/latest/corretto-17-ug/downloads-list.html](https://docs.aws.amazon.com/corretto/latest/corretto-17-ug/downloads-list.html)
+This is our preferred JDK; it implements the open and free "OpenJDK." 
 
 Some Notes:
 
 * You do not need to make an account or agree to a license
 * You must select a JDK matching your platform and chip type
 * The 'PKG' install for Mac and ".mdi" for Windows will give you an install wizard
+
+Any version should work, but to install a Corretto version for the latest version with the _longest_ long terms support (LTS), go to this website and follow the instructions:
+
+[https://docs.aws.amazon.com/corretto/latest/corretto-17-ug/downloads-list.html](https://docs.aws.amazon.com/corretto/latest/corretto-17-ug/downloads-list.html)
+
 
 ## If you're an expert... 😎
 
