@@ -4,7 +4,7 @@ Last we checked, there was a version conflict for Oracle version 1.8 for data lo
 
 The best JDK to install in either case is the latest JDK version with long-term support (LTS). This will include all of the most up-to-date fixes.
 
-There was a question as to whether installing a JDK instead of a JRE was OK. Installing a JDK is fine; it includes the JRE for any recent version, even for Windows.
+There was a question about whether installing a JDK instead of a JRE was OK. Installing a JDK is fine; it includes the JRE for any recent version, even for Windows.
 
 ## Check the version if you already have Java.
 
@@ -13,7 +13,7 @@ Open a [Terminal window on Mac](https://support.apple.com/guide/terminal/open-or
 java -version
 ```
 
-If Java is installed, this will print out the Java version you are using. If you have an Oracle install (it will tell you), you will need a version greater than 1.8 (version 8) for the Tetrad interface, especially on Windows. But we still need to check the very latest 1.8 build. (We will.)
+If Java is installed, this will print out the Java version you are using. If you have an Oracle install (it will tell you), we believe you will need a version greater than 1.8 (version 8) for the Tetrad interface, though we still need to check the very latest 1.8 build. (We will.)
 
 ## If you need to install Java, find and install an appropriate version.
 
