@@ -6,7 +6,7 @@ Please note:
 
 * Last we checked, there is a version conflict for Java version 1.8 (= version 8) for data loading in the Tetrad interface, so for Tetrad, a later version of Java will need to be installed, 9 or higher. 
 * On the Oracle page, there is a  button, "Java for Consumers." This is the wrong button to click on; this installs Java _for Java Applets_, and Tetrad is not a Java applet. 
-* Oracle in fact no longer offers JDK 1.8 on their download page, though Corretto, e.g., does; in any case, it needs to be avoided for Tetrad, as data loading will not work. (There is a possibility that data loading will be revised in Tetrad so that it also works under 1.8.) 
+* Oracle no longer offers JDK 1.8 on their download page, though Corretto, e.g., does; in any case, it needs to be avoided for Tetrad, as data loading will not work. (There is a possibility that data loading will be revised in Tetrad so that it also works under 1.8.) 
 * There was a question about whether installing a JDK instead of a JRE was OK. Installing a JDK is fine; it includes the JRE for any currently published version, even for Windows. (This was not the case several years ago).
 
 So...
@@ -18,7 +18,7 @@ Open a [Terminal window on Mac](https://support.apple.com/guide/terminal/open-or
 java -version
 ```
 
-If Java is installed, this will print out the Java version you are using. If you have version 1.8, you will need to install a newer version to run Tetrad (version 9 or later). In any case, you should install the latest available version with long term support (LTS) to get all of the most recent updates, no matter which version you use.
+If Java is installed, this will print out the Java version you are using. If you have version 1.8, you must install a newer version to run Tetrad (version 9 or later). You should install the latest version with long-term support (LTS) to get the most recent updates, no matter which version you use.
 
 ## If you need to install Java, find and install an appropriate version.
 
@@ -44,7 +44,7 @@ To install an Oracle version, go to this website and follow the instructions for
 
 ## Corretto Install 
 
-Corretto is [Amazon's build of OpenJDK](https://aws.amazon.com/corretto/?filtered-posts.sort-by=item.additionalFields.createdDate&filtered-posts.sort-order=desc); it adds some functionality to OpenJDK, so if you want the no-frills OpenJDK, [Microsoft's](https://learn.microsoft.com/en-us/java/openjdk/download) build for example is better. We show Corretto's install because the install page is very simple and works well.
+Corretto is [Amazon's build of OpenJDK](https://aws.amazon.com/corretto/?filtered-posts.sort-by=item.additionalFields.createdDate&filtered-posts.sort-order=desc); it adds some functionality to OpenJDK, so if you want the no-frills OpenJDK, [Microsoft's](https://learn.microsoft.com/en-us/java/openjdk/download) build for example is better. We show Corretto's install because the install page is straightforward, and we've tested it cross-platform.
 
 Please note:
 
@@ -59,14 +59,14 @@ To install Corretto go to this website and follow the instructions for the lates
 
 ## ...If you're an expert... 😎
 
-If you're already an expert, there are many options for installing Java JDKs, and the only advice you may need is to install a version greater than 1.8 (version 9 or higher) to get the Tetrad data loader to work for Oracle.
+If you're already an expert, many options exist for installing Java JDKs. So that you know, the only advice you may need is to install a version greater than 1.8 (version 9 or higher) to get the Tetrad data loader to work for Oracle.
 
 Some notes:
 
 * You may prefer some other build of OpenJDK, such as [Microsoft's](https://learn.microsoft.com/en-us/java/openjdk/download) or [Redhat's](https://developers.redhat.com/products/openjdk/overview?sc_cid=7013a0000034drGAAQ&gclid=Cj0KCQjw2v-gBhC1ARIsAOQdKY0sQkvWZL7rjz4kvVU3QEwcaS83_9IgC8Pr296vjbTosKGNG_30gPgaAioYEALw_wcB&gclsrc=aw.ds) or [IBM's](https://developer.ibm.com/components/open-jdk/).
 * If you use [_brew_](https://brew.sh/) on a Mac, you may install Java through brew
 * If you use [_anaconda_](https://www.anaconda.com/) (_conda_) on a Mac, you may install Java through anaconda
-* For Windows, the above methods (Oracle and Corretto) are excellent and have already set all the environment variables for you, so you don't have to worry about it. Still, if you want to refrain from using them, there are articles about how to do it online, so google away! For Oracle, you may need to install a version greater than 1.8; we will check (see above).
+* For Windows, the above methods (Oracle and Corretto) are excellent and have already set all the environment variables for you, so you don't have to worry about it. Still, if you want to refrain from using them, there are articles about how to do it online, so google away! For Oracle, you may need to install a version over 1.8; we will check (see above).
 * For Linux, if you're installing Java on Linux and don't want to use the Oracle or Corretto options above, you are already in ultra-expert mode, so google a way to do that for your Linux version if you don't know how.
 
 Other options are available!
