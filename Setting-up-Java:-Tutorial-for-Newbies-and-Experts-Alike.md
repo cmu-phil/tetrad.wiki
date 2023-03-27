@@ -39,7 +39,7 @@ To install an Oracle version, go to this website and follow the instructions for
 
 ## ...If you're an expert... 😎
 
-If you're already an expert, many options exist for installing Java JDKs. The only advice you may need is to install a version greater than 1.8 (version 9 or higher) to get the Tetrad data loader to work.
+If you're already an expert, myriad options exist for installing Java JDKs. The only advice you may need is to install a version greater than 1.8 (version 9 or higher) to get the Tetrad data loader to work.
 
 Some notes:
 
