@@ -42,7 +42,7 @@ If you're already an expert, many options exist for installing Java JDKs. The on
 
 Some notes:
 
-* If you're _building_ Tetrad jars, it helps to conform to OpenJDK standards. [Microsoft's OpenJDK build](https://learn.microsoft.com/en-us/java/openjdk) enforces this. Their website may be difficult for novices but easily accessible to those more experienced with installations.
+* If you're _building_ Tetrad jars for other people to use, it helps to conform to OpenJDK standards. [Microsoft's OpenJDK build](https://learn.microsoft.com/en-us/java/openjdk) enforces this. Their website may be difficult for novices but easily accessible to those more experienced with installations.
 * You may prefer some other build of OpenJDK, such as [Redhat's](https://developers.redhat.com/products/openjdk/overview?
 sc_cid=7013a0000034drGAAQ&gclid=Cj0KCQjw2v-gBhC1ARIsAOQdKY0sQkvWZL7rjz4kvVU3QEwcaS83_9IgC8Pr296vjbTosKGNG_30gPgaAioYEALw_wcB&gclsrc=aw.ds) or [IBM's](https://developer.ibm.com/components/open-jdk/), or [Amazon's build of OpenJDK, Corretto](https://aws.amazon.com/corretto/?filtered-posts.sort-by=item.additionalFields.createdDate&filtered-posts.sort-order=desc), which is somewhat augmented OpenJDK.
 * If you use [_brew_](https://brew.sh/) on a Mac, you may install Java through brew
