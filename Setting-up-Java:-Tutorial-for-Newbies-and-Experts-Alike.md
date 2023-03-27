@@ -45,7 +45,7 @@ To install an Oracle version, go to this website and follow the instructions for
 
 ## Corretto Install 
 
-Corretto is [Amazon's build of OpenJDK](https://aws.amazon.com/corretto/?filtered-posts.sort-by=item.additionalFields.createdDate&filtered-posts.sort-order=desc); it actually adds some functionality to OpenJDK, so if you want the no-frills OpenJDK, probably [Microsoft's](https://learn.microsoft.com/en-us/java/openjdk/download) build is better. We show Corretto's install because the install page is very simple, and it works well.
+Corretto is [Amazon's build of OpenJDK](https://aws.amazon.com/corretto/?filtered-posts.sort-by=item.additionalFields.createdDate&filtered-posts.sort-order=desc); it adds some functionality to OpenJDK, so if you want the no-frills OpenJDK, [Microsoft's](https://learn.microsoft.com/en-us/java/openjdk/download) build for example is better. We show Corretto's install because the install page is very simple and works well.
 
 Please note:
 
