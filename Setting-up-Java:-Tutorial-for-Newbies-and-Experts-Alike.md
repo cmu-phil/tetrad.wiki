@@ -4,11 +4,12 @@ Date of last edit: 2023/03/27
 
 Please note:
 
-* Last we checked, there is a version conflict for Oracle version 1.8 (= version 8) for data loading in the Tetrad interface, so for Oracle, we believe you'll need a more recent version (version 9 or later) if you want to run our Tetrad interface. In fact, version 1.8 is no longer _available_ on the Oracle download page, though there is a button that says "Java for Consumers." This is the wrong button to click on; this installs Java _for Java Applets_, and Tetrad is not a Java applet. One should download and install one of the JDKs _on their download page_, which is currently either version 17 or 20. 
-
-* For Corretto, any version works fine. This is a problem since Google and Oracle present version 1.8 (version 8) as the standard option. (Corretto does not.)
-* In any case, for Tetrad, the best JDK to install is the latest JDK version with long-term support (LTS). This will include all of the most up-to-date fixes.
+* Last we checked, there is a version conflict for Java version 1.8 (= version 8) for data loading in the Tetrad interface, so for Tetrad, a later version of Java will need to be installed, 9 or higher. 
+* On the Oracle page, there is a  button, "Java for Consumers." This is the wrong button to click on; this installs Java _for Java Applets_, and Tetrad is not a Java applet. 
+* Oracle in fact no longer offers JDK 1.8 on their download page, though Corretto, e.g., does; in any case, it needs to be avoided for Tetrad, as data loading will not work. (There is a possibility that data loading will be revised in Tetrad so that it also works under 1.8.) 
 * There was a question about whether installing a JDK instead of a JRE was OK. Installing a JDK is fine; it includes the JRE for any currently published version, even for Windows. (This was not the case several years ago).
+
+So...
 
 ## Check the version if you already have Java.
 
@@ -17,14 +18,14 @@ Open a [Terminal window on Mac](https://support.apple.com/guide/terminal/open-or
 java -version
 ```
 
-If Java is installed, this will print out the Java version you are using. If you have an Oracle install (it will tell you), we believe you will need a version greater than 1.8 (version 9 or later) for the Tetrad interface, though we still need to check the very latest 1.8 build. (We will.)
+If Java is installed, this will print out the Java version you are using. If you have version 1.8, you will need to install a newer version to run Tetrad (version 9 or later). In any case, you should install the latest available version with long term support (LTS) to get all of the most recent updates, no matter which version you use.
 
 ## If you need to install Java, find and install an appropriate version.
 
 You could install various versions of the Java JDK. We give two options here that work well on Mac, Windows, and Linux.
 
 * Oracle
-* OpenJDK
+* Corretto
 
 ## Oracle Java JDK Install 
 
@@ -33,18 +34,18 @@ This is the more traditional way to install a Java JDK.
 Please note:
 
 * You must make an Oracle account and agree to an Oracle license
-* We believe you need an Oracle version greater than 1.8 (version 9 or later) for data loading in the Tetrad interface.
+* You need an Oracle version greater than 1.8 (version 9 or later) for data loading in the Tetrad interface.
 * The 'DMG' install for Mac and ".exe" or ".mdi" for Windows will give you an install wizard; download the file and double-click on it
 * Select your platform first (Mac, Windows, Linux) on the download website.
 * Select the ARM chip type only if your machine has an ARM (AMD, aarch64, Apple M1) chip.
 
-To install an Oracle version, go to this website and follow the instructions for the latest version with long-term support (LTS), currently version 17:
+To install an Oracle version, go to this website and follow the instructions for the latest version with long-term support (LTS), currently version 17 or version 20; ignore the "Java for Consumers" button:
 
 [https://www.oracle.com/java/technologies/downloads/](https://www.oracle.com/java/technologies/downloads/)
 
-## OpenJDK Install 
+## Corretto Install 
 
-OpenJDK is our preferred option for a JDK. We give a link to Amazon's Corretto JDK for ease of installation.
+Corretto is [Amazon's build of OpenJDK](https://aws.amazon.com/corretto/?filtered-posts.sort-by=item.additionalFields.createdDate&filtered-posts.sort-order=desc); it actually adds some functionality to OpenJDK, so if you want the no-frills OpenJDK, probably [Microsoft's](https://learn.microsoft.com/en-us/java/openjdk/download) build is better. We show Corretto's install because the install page is very simple, and it works well.
 
 Please note:
 
@@ -52,7 +53,7 @@ Please note:
 * You may need to scroll down the list to find your platform (Mac, Windows, Linux) and chip type. 
 * Select the ARM chip type only if your machine has an ARM (AMD, aarch64, Apple M1) chip.
 
-To install [Amazon's Corretto build of OpenJDK](https://aws.amazon.com/corretto/?filtered-posts.sort-by=item.additionalFields.createdDate&filtered-posts.sort-order=desc), go to this website and follow the instructions for the latest version with long-term support (LTS), currently version 17:
+To install Corretto go to this website and follow the instructions for the latest version with long-term support (LTS), currently version 17:
 
 [https://docs.aws.amazon.com/corretto/latest/corretto-17-ug/downloads-list.html](https://docs.aws.amazon.com/corretto/latest/corretto-17-ug/downloads-list.html)
 
@@ -72,4 +73,4 @@ Other options are available!
 
 * For instance, there are high-performance options like [GraalVM](https://www.graalvm.org/) or [Zulu](https://www.azul.com/downloads/?package=jdk#zulu) that you may like
 * If you have an AMD chip, pick a JDK option for AMD ("aarch64"); this is unnecessary, but you will immediately get a performance boost
-* If you're a Java programmer setting Tetrad up in IntelliJ IDEA, it can download and install various JDKs from a dropdown menu
+* If you're a Java programmer setting Tetrad up in IntelliJ IDEA, it can download and install various JDKs from a dropdown menu.
