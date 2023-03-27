@@ -23,11 +23,10 @@ If Java is installed, this will print out the Java version you are using. If you
 
 ## If you need to install Java, find and install an appropriate version.
 
-You could install various versions of the Java JDK. We give three options here that work well on Mac, Windows, and Linux.
+You could install various versions of the Java JDK. We give two options here that work well on Mac, Windows, and Linux.
 
 * Oracle
 * Corretto
-* Microsoft
 
 ## Oracle Java JDK Install 
 
@@ -59,20 +58,17 @@ To install Corretto go to this website and follow the instructions for the lates
 
 [https://docs.aws.amazon.com/corretto/latest/corretto-17-ug/downloads-list.html](https://docs.aws.amazon.com/corretto/latest/corretto-17-ug/downloads-list.html)
 
-## Microsoft Install
-
-Microsoft's OpenJDK build is "pure" and preferable if one wants to guarantee that the built code will conform to OpenJDK standards. Here is their [web page](https://learn.microsoft.com/en-us/java/openjdk), which is a bit more difficult to navigate for novices but easily accessible to those more experienced with command-line installations.
-
 ## ...If you're an expert... 😎
 
 If you're already an expert, many options exist for installing Java JDKs. The only advice you may need is to install a version greater than 1.8 (version 9 or higher) to get the Tetrad data loader to work.
 
 Some notes:
 
-* You may prefer some other build of OpenJDK, such as [Microsoft's](https://learn.microsoft.com/en-us/java/openjdk/download) or [Redhat's](https://developers.redhat.com/products/openjdk/overview?sc_cid=7013a0000034drGAAQ&gclid=Cj0KCQjw2v-gBhC1ARIsAOQdKY0sQkvWZL7rjz4kvVU3QEwcaS83_9IgC8Pr296vjbTosKGNG_30gPgaAioYEALw_wcB&gclsrc=aw.ds) or [IBM's](https://developer.ibm.com/components/open-jdk/).
+* [Microsoft's](https://learn.microsoft.com/en-us/java/openjdk) build is "pure" and preferable if one wants to guarantee that the built code will conform to OpenJDK standards. Their website is a bit more difficult for novices but easily accessible to those more experienced with command-line installations.
+* You may prefer some other build of OpenJDK, such as [Redhat's](https://developers.redhat.com/products/openjdk/overview?sc_cid=7013a0000034drGAAQ&gclid=Cj0KCQjw2v-gBhC1ARIsAOQdKY0sQkvWZL7rjz4kvVU3QEwcaS83_9IgC8Pr296vjbTosKGNG_30gPgaAioYEALw_wcB&gclsrc=aw.ds) or [IBM's](https://developer.ibm.com/components/open-jdk/).
 * If you use [_brew_](https://brew.sh/) on a Mac, you may install Java through brew
 * If you use [_anaconda_](https://www.anaconda.com/) (_conda_) on a Mac, you may install Java through anaconda
-* For Windows, the above methods (Oracle and Corretto) are excellent and have already set all the environment variables for you, so you don't have to worry about it. Still, if you want to refrain from using them, there are articles about how to do it online, so google away! You need to install a version over 1.8; we will check (see above).
+* For Windows, the above methods (Oracle and Corretto) are excellent and have already set all the environment variables for you, so you don't have to worry about it. Still, if you want to refrain from using them, there are articles about how to do it online, so google away! You must install a version over 1.8; we will check (see above).
 * For Linux, if you're installing Java on Linux and don't want to use the Oracle or Corretto options above, you are already in ultra-expert mode, so google a way to do that for your Linux version if you don't know how.
 
 Many other options are available!
