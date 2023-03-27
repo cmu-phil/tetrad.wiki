@@ -4,7 +4,9 @@ Date of last edit: 2023/03/27
 
 Please note:
 
-* Last we checked, there is a version conflict for Oracle version 1.8 (= version 8) for data loading in the Tetrad interface, so for Oracle, we believe you'll need a more recent version (version 9 or later) if you want to run our Tetrad interface. Actually, version 1.8 is no longer _available_ on the Oracle download page, though there is a button that says "Java for Consumers." This is the wrong button to click on; this installs Java _only for Java Applets_. One should download and install one of the JDKs _on their download page_, which is currently either version 17 or 20. For Corretto, any version works fine. This is a problem since Google and Oracle present version 1.8 (version 8) as the standard option. (Corretto does not.)
+* Last we checked, there is a version conflict for Oracle version 1.8 (= version 8) for data loading in the Tetrad interface, so for Oracle, we believe you'll need a more recent version (version 9 or later) if you want to run our Tetrad interface. In fact, version 1.8 is no longer _available_ on the Oracle download page, though there is a button that says "Java for Consumers." This is the wrong button to click on; this installs Java _for Java Applets_, and Tetrad is not a Java applet. One should download and install one of the JDKs _on their download page_, which is currently either version 17 or 20. 
+
+* For Corretto, any version works fine. This is a problem since Google and Oracle present version 1.8 (version 8) as the standard option. (Corretto does not.)
 * In any case, for Tetrad, the best JDK to install is the latest JDK version with long-term support (LTS). This will include all of the most up-to-date fixes.
 * There was a question about whether installing a JDK instead of a JRE was OK. Installing a JDK is fine; it includes the JRE for any currently published version, even for Windows. (This was not the case several years ago).
 
