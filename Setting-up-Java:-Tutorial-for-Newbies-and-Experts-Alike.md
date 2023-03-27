@@ -39,7 +39,7 @@ To install an Oracle version, go to this website and follow the instructions for
 
 ## ...If you're an expert... 😎
 
-If you're already an expert, myriad options exist for installing Java JDKs with various characteristics. The only advice you may need is to install version 9 or higher to get the Tetrad data loader to work.
+If you're already an expert, myriad options exist for installing Java JDKs with various characteristics. The only advice you may need is to install version 9 or higher to get the Tetrad data loader to work. If you don't like this advice, send us [better, succinct advice](https://github.com/cmu-phil/tetrad/issues), and we'll include it on this page!
 
 Some notes:
 
@@ -48,7 +48,7 @@ Some notes:
 * If you use [_brew_](https://brew.sh/) on a Mac, you may install Java through brew
 * If you use [_anaconda_](https://www.anaconda.com/) (_conda_) on a Mac, you may install Java through anaconda
 * For Windows, [Microsoft's](https://learn.microsoft.com/en-us/java/openjdk), [Oracle's](https://www.oracle.com/java/technologies/downloads) and [Amazon's](https://aws.amazon.com/corretto/?filtered-posts.sort-by=item.additionalFields.createdDate&filtered-posts.sort-order=desc) are options that we've tested with Tetrad. The installers for them already set all the environment variables for you, so you don't have to worry about it. Still, if you want to refrain from using those installers, there are articles about how to do it online, so google away! You must install version 9 or higher.
-* For Linux, if you're installing Java on Linux and don't want to use the Oracle or Corretto options above, you are already in ultra-expert mode, so google for a way to do that for your Linux distro if you don't know how. If you like, give us succinct advice, and we'll include it on this page!
+* For Linux, if you're installing Java on Linux and don't want to use the Oracle or Corretto options above, you are already in ultra-expert mode, so google for a way to do that for your Linux distro if you don't know how.
 
 Many other options are available!
 
