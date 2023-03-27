@@ -61,7 +61,7 @@ To install Corretto go to this website and follow the instructions for the lates
 
 ## Microsoft
 
-Microsoft's OpenJDK build is "pure" and preferable if one wants to guarantee that the built code will conform to OpenJDK standards. Here is their [web page](https://learn.microsoft.com/en-us/java/openjdk/download), which is a bit more difficult to navigate for novices but easily accessible to those more experienced with command-line installations.
+Microsoft's OpenJDK build is "pure" and preferable if one wants to guarantee that the built code will conform to OpenJDK standards. Here is their [web page](https://learn.microsoft.com/en-us/java/openjdk), which is a bit more difficult to navigate for novices but easily accessible to those more experienced with command-line installations.
 
 ## ...If you're an expert... 😎
 
