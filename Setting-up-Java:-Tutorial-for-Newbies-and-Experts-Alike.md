@@ -23,10 +23,11 @@ If Java is installed, this will print out the Java version you are using. If you
 
 ## If you need to install Java, find and install an appropriate version.
 
-You could install various versions of the Java JDK. We give two options here that work well on Mac, Windows, and Linux.
+You could install various versions of the Java JDK. We give three options here that work well on Mac, Windows, and Linux.
 
 * Oracle
 * Corretto
+* Microsoft
 
 ## Oracle Java JDK Install 
 
@@ -45,7 +46,7 @@ To install an Oracle version, go to this website and follow the instructions for
 
 ## Corretto Install 
 
-Corretto is [Amazon's build of OpenJDK](https://aws.amazon.com/corretto/?filtered-posts.sort-by=item.additionalFields.createdDate&filtered-posts.sort-order=desc); it adds some functionality to OpenJDK, so if you want the no-frills OpenJDK, [Microsoft's](https://learn.microsoft.com/en-us/java/openjdk/download) build for example is better. We show Corretto's install because the install page is straightforward, and we've tested it cross-platform.
+Corretto is [Amazon's build of OpenJDK](https://aws.amazon.com/corretto/?filtered-posts.sort-by=item.additionalFields.createdDate&filtered-posts.sort-order=desc).
 
 Please note:
 
@@ -57,6 +58,10 @@ Please note:
 To install Corretto go to this website and follow the instructions for the latest version with long-term support (LTS), currently version 17:
 
 [https://docs.aws.amazon.com/corretto/latest/corretto-17-ug/downloads-list.html](https://docs.aws.amazon.com/corretto/latest/corretto-17-ug/downloads-list.html)
+
+## Microsoft
+
+Microsoft's OpenJDK build is "pure" and preferable if one wants to guarantee that the built code will conform to OpenJDK standards. Here is their [web page](https://learn.microsoft.com/en-us/java/openjdk/download), which is a bit more difficult to navigate for novices but easily accessible to those more experienced with command-line installations.
 
 ## ...If you're an expert... 😎
 
