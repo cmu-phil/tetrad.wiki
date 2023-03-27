@@ -5,9 +5,10 @@ Date of last edit: 2023/03/27
 Please note:
 
 * Last we checked, there is a version conflict for Java version 1.8 (= version 8) for data loading in the Tetrad interface, so for Tetrad, a later version of Java will need to be installed, 9 or higher. 
-* On the Oracle page, there is a  button, "Java for Consumers." This is the wrong button to click on; this installs Java _for Java Applets_, and Tetrad is not a Java applet. 
-* Oracle no longer offers JDK 1.8 on their download page, though Corretto, e.g., does; in any case, it needs to be avoided for Tetrad, as data loading will not work. (There is a possibility that data loading will be revised in Tetrad so that it also works under 1.8.) 
+* On the Oracle page, there is a button, "Java for Consumers." This is the wrong button to click on; this installs Java _for Java Applets_, and Tetrad is not a Java applet. 
+* Oracle no longer offers JDK 1.8 on their download page, though Corretto, e.g., does; in any case, it needs to be avoided for Tetrad, as data loading will not work. (It is possible that data loading will be revised in Tetrad to work under 1.8, preventing this issue.) 
 * There was a question about whether installing a JDK instead of a JRE was OK. Installing a JDK is fine; it includes the JRE for any currently published version, even for Windows. (This was not the case several years ago).
+* Java will automatically use the version installed with the highest version number, so if you install a later version than you already have, Java will use it.
 
 So...
 
@@ -59,7 +60,7 @@ To install Corretto go to this website and follow the instructions for the lates
 
 ## ...If you're an expert... 😎
 
-If you're already an expert, many options exist for installing Java JDKs. So that you know, the only advice you may need is to install a version greater than 1.8 (version 9 or higher) to get the Tetrad data loader to work for Oracle.
+If you're already an expert, many options exist for installing Java JDKs. The only advice you may need is to install a version greater than 1.8 (version 9 or higher) to get the Tetrad data loader to work for Oracle.
 
 Some notes:
 
