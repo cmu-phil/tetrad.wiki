@@ -26,8 +26,8 @@ If you need to install a Java JDK and haven't done this before, we recommend an 
 
 Please note:
 
-* Please don't click the "Java for Consumers" button--this will install Java 1.8 for Java Applets, and Tetrad is not a Java Applet.
-* Please don't click on the "Early Access" button--this will install unstable versions of the Java JDK.
+* Don't click the "Java for Consumers" button--this will install Java 1.8 for Java Applets, and Tetrad is not a Java Applet.
+* Don't click on the "Early Access" button--this will install unstable versions of the Java JDK.
 * Choose the latest version with long-term support (LTS).
 * The 'DMG' install for Mac and ".exe" or ".mdi" for Windows will give you an install wizard; download the file and double-click on it
 * Select your platform first (Mac, Windows, Linux) on the download website.
@@ -53,4 +53,4 @@ Some notes:
 Many other options are available!
 
 * For instance, there are high-performance options like [GraalVM](https://www.graalvm.org/) or [Zulu](https://www.azul.com/downloads/?package=jdk#zulu) that you may like
-* If you're a Java programmer setting Tetrad up in IntelliJ IDEA, it can download and install various JDKs from a dropdown menu, including many options other than the ones listed here. However, as above, we recommend the Microsoft OpenJDK build for most purposes for building jars that everyone can use, regardless of which build of OpenJDK they use, so long as the version number exceeds 9.
+* If you're a Java programmer setting Tetrad up in IntelliJ IDEA, it can download and install various JDKs from a dropdown menu, including many options other than the ones listed here. However, as above, we recommend the Microsoft OpenJDK build for most purposes for jars that everyone can use, regardless of which build of OpenJDK they use, so long as the version number exceeds 9.
