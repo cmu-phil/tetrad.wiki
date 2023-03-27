@@ -31,7 +31,7 @@ Please note:
 * Choose the latest version with Long-Term Support (LTS).
 * The 'DMG' install for Mac and ".exe" or ".mdi" for Windows will give you an install wizard; download the file and double-click on it
 * Select your platform first (Mac, Windows, Linux) on the download website.
-* Select the ARM chip type only if your machine has an ARM (AMD, aarch64, Apple M1) chip.
+* Select the ARM chip type only if your machine has an ARM (AMD, aarch64, Apple M1) chip. You'll need to check your machine specs for this.
 
 To install an Oracle version, go to this website and follow the instructions for the latest version with long-term support (LTS), currently version 17 or version 20; ignore the "Java for Consumers" button:
 
