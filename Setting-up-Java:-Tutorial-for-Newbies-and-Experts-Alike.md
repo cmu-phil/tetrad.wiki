@@ -42,7 +42,7 @@ To install an Oracle version, go to this website and follow the instructions for
 
 ## OpenJDK Install 
 
-OpenJDK is our preferred option for a JDK. There are various builds of this; we give Amazon's here.
+OpenJDK is our preferred option for a JDK. There are various builds of this; we give Amazon's Corretto here. (Corretto is a bit of an elaboration of OpenJDK; purists can use the Microsoft option, e.g., below in the "expert" section):
 
 Please note:
 
