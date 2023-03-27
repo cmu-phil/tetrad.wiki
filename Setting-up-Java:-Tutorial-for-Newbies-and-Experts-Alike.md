@@ -23,12 +23,12 @@ If Java is installed, this will print out the Java version you are using. If you
 
 ## Oracle Java JDK Install 
 
-If you need to install a Java JDK and haven't done this before, we recommend an Oracle build with the latest recommended version number.
+If you need to install a Java JDK and haven't done this before, we recommend an Oracle build with the latest recommended version number for long-term support (LTS).
 
 Please note:
 
 * Please don't click the "Java for Consumers" button--this will install Java 1.8 for Java Applets, and Tetrad is not a Java Applet.
-* Choose the latest version with Long-Term Support (LTS).
+* Choose the latest version with long-term support (LTS).
 * The 'DMG' install for Mac and ".exe" or ".mdi" for Windows will give you an install wizard; download the file and double-click on it
 * Select your platform first (Mac, Windows, Linux) on the download website.
 * Select the ARM chip type only if your machine has an ARM (AMD, aarch64, Apple M1) chip. You'll need to check your machine specs for this.
