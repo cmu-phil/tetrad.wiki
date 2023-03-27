@@ -64,7 +64,7 @@ If you're already an expert, many options exist for installing Java JDKs. The on
 
 Some notes:
 
-* [Microsoft's](https://learn.microsoft.com/en-us/java/openjdk) build is "pure" and preferable if one wants to guarantee that the built code will conform to OpenJDK standards. Their website is a bit more difficult for novices but easily accessible to those more experienced with command-line installations.
+* [Microsoft's OpenJDK](https://learn.microsoft.com/en-us/java/openjdk)is "pure" and preferable if one wants to guarantee that the built code will conform to OpenJDK standards. Their website is a bit more difficult for novices but easily accessible to those more experienced with command-line installations.
 * You may prefer some other build of OpenJDK, such as [Redhat's](https://developers.redhat.com/products/openjdk/overview?sc_cid=7013a0000034drGAAQ&gclid=Cj0KCQjw2v-gBhC1ARIsAOQdKY0sQkvWZL7rjz4kvVU3QEwcaS83_9IgC8Pr296vjbTosKGNG_30gPgaAioYEALw_wcB&gclsrc=aw.ds) or [IBM's](https://developer.ibm.com/components/open-jdk/).
 * If you use [_brew_](https://brew.sh/) on a Mac, you may install Java through brew
 * If you use [_anaconda_](https://www.anaconda.com/) (_conda_) on a Mac, you may install Java through anaconda
