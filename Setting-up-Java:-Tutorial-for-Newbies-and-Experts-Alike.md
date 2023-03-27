@@ -26,8 +26,7 @@ If you need to install a Java JDK and haven't done this before, we recommend an 
 
 Please note:
 
-* Don't click the "Java for Consumers" button--this will install Java 1.8 for Java Applets, and Tetrad is not a Java Applet.
-* Don't click the "Early Access" button--this will install unstable versions of the Java JDK.
+* Please don't click the "Java for Consumers" or "Early Access" buttons.
 * Choose the latest version with long-term support (LTS).
 * The 'DMG' install for Mac and ".exe" or ".mdi" for Windows will give you an install wizard; download the file and double-click on it
 * Select your platform first (Mac, Windows, Linux) on the download website.
