@@ -5,7 +5,7 @@ Date of last edit: 2023/03/27
 Please note:
 
 * There is a version conflict for Java version 1.8 (= version 8) for data loading in the Tetrad interface, so for Tetrad, a later version of Java will need to be installed, 9 or higher. 
-* On the Oracle page, there is a button, "Java for Consumers." This is the wrong button to click on; this installs Java _for Java Applets_, and Tetrad is not a Java applet. 
+* On the Oracle page, a button, "Java for Consumers." This is the wrong button to click on; this installs Java _for Java Applets_, and Tetrad is not a Java applet. 
 * Oracle no longer offers JDK 1.8 on their download page, though Corretto, e.g., does; in any case, it needs to be avoided for Tetrad, as data loading will not work. (It is possible that data loading will be revised in Tetrad to work under 1.8, preventing this issue.) 
 * There was a question about whether installing a JDK instead of a JRE was OK. Installing a JDK is fine; it includes the JRE for any currently published version, even for Windows. (This was not the case several years ago).
 * Java will automatically use the version installed with the highest version number, so if you install a later version than you already have, Java will use it.
@@ -23,7 +23,7 @@ If Java is installed, this will print out the Java version you are using. If you
 
 ## If you need to install Java, find and install an appropriate version.
 
-You could install various versions of the Java JDK. We give two options that work well on Mac, Windows, and Linux and are fairly easy to install:
+You could install various versions of the Java JDK. We give two options that work well on Mac, Windows, and Linux and are relatively easy to install:
 
 * Oracle
 * Corretto
@@ -45,7 +45,7 @@ To install an Oracle version, go to this website and follow the instructions for
 
 ## Corretto Install 
 
-Corretto is [Amazon's build of OpenJDK](https://aws.amazon.com/corretto/?filtered-posts.sort-by=item.additionalFields.createdDate&filtered-posts.sort-order=desc).
+Corretto is [Amazon's build of OpenJDK](https://aws.amazon.com/corretto/?filtered-posts.sort-by=item.additionalFields.createdDate&filtered-posts.sort-order=desc). Like Oracle's, Amazon's build includes some extra functionality; if you're building Tetrad and want to make sure you're compatible with the OpenJDK standards, try the Microsoft version, below.
 
 Please note:
 
