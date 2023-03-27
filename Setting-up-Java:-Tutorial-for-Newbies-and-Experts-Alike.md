@@ -4,7 +4,7 @@ Date of last edit: 2023/03/27
 
 Please note:
 
-* There is a version conflict for Java version 1.8 (= version 8) for data loading in the Tetrad interface, so for Tetrad, so a later version of Java will need to be installed, 9 or higher. 
+* There is a version conflict for Java version 1.8 (= version 8) for data loading in the Tetrad interface, so for Tetrad, a later version of Java will need to be installed, 9 or higher. 
 * On the Oracle page, there is a button, "Java for Consumers." This is the wrong button to click on; this installs Java _for Java Applets_, and Tetrad is not a Java applet. 
 * Oracle no longer offers JDK 1.8 on their download page, though Corretto, e.g., does; in any case, it needs to be avoided for Tetrad, as data loading will not work. (It is possible that data loading will be revised in Tetrad to work under 1.8, preventing this issue.) 
 * There was a question about whether installing a JDK instead of a JRE was OK. Installing a JDK is fine; it includes the JRE for any currently published version, even for Windows. (This was not the case several years ago).
@@ -30,7 +30,7 @@ You could install various versions of the Java JDK. We give two options here tha
 
 ## Oracle Java JDK Install 
 
-This is the more traditional way to install a Java JDK. 
+This is the more traditional way to install a Java JDK. The Oracle build for versions 9+ is OpenJDK with some extra functionality added and robust support if you are willing to pay.
 
 Please note:
 
