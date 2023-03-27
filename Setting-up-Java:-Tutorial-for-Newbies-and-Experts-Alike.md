@@ -4,10 +4,10 @@ Date of last edit: 2023/03/27
 
 Please note:
 
-* There is a version conflict for Java version 1.8 (= version 8) for data loading in the Tetrad interface, so for Tetrad, a later version of Java will need to be installed, 9 or higher.
+* There is a version conflict for Java version 1.8 (= version 8) for data loading in the Tetrad interface, so for Tetrad, a higher version of Java will need to be installed, 9 or higher.
 * On the Oracle page, a button, "Java for Consumers." This is the wrong button to click on; this installs Java _for Java Applets_, and Tetrad is not a Java applet. 
 * There was a question about whether installing a JDK instead of a JRE was OK. Installing a JDK is fine; it includes the JRE for any currently published version, even for Windows. (This was not the case several years ago).
-* Java will automatically use the version installed with the highest version number, so if you install a later version than you already have, Java will use it. If you want to use an earlier version, you will need to google for your platform how to set the JAVA_HOME environment variable for it, or else google how on your platform to delete old versions of the JDK.
+* Java will automatically use the version installed with the highest version number, so if you install a higher version than you already have, Java will use it. If you want to use an earlier version, you will need to google for your platform how to set the JAVA_HOME environment variable for it, or else google how on your platform to delete old versions of the JDK.
 
 So...
 
@@ -18,7 +18,7 @@ Open a [Terminal window on Mac](https://support.apple.com/guide/terminal/open-or
 java -version
 ```
 
-If Java is installed, this will print out the Java version you are using. If you have version 1.8, you must install a newer version to run Tetrad (version 9 or later). You should install the latest version with long-term support (LTS) to get the most recent updates, no matter which version you use.
+If Java is installed, this will print out the Java version you are using. If you have version 1.8, you must install a newer version to run Tetrad (version 9 or higher). You should install the latest version with long-term support (LTS) to get the most recent updates, no matter which version you use.
 
 ## If you're a newbie, do an Oracle Java JDK install 
 
