@@ -4,7 +4,7 @@ Date of last edit: 2023/03/27
 
 Please note:
 
-* There is a version conflict for Java version 1.8 (= version 8) for data loading in the Tetrad interface, so for Tetrad, a later version of Java will need to be installed, 9 or higher. 
+* There is a version conflict for Java version 1.8 (= version 8) for data loading in the Tetrad interface, so for Tetrad, a later version of Java will need to be installed, 9 or higher.
 * On the Oracle page, a button, "Java for Consumers." This is the wrong button to click on; this installs Java _for Java Applets_, and Tetrad is not a Java applet. 
 * Oracle no longer offers JDK 1.8 on their download page, though Corretto, e.g., does; in any case, it needs to be avoided for Tetrad, as data loading will not work. (It is possible that data loading will be revised in Tetrad to work under 1.8, preventing this issue.) 
 * There was a question about whether installing a JDK instead of a JRE was OK. Installing a JDK is fine; it includes the JRE for any currently published version, even for Windows. (This was not the case several years ago).
@@ -27,7 +27,7 @@ If you need to install a Java JDK and haven't done this before, we recommend an 
 
 Please note:
 
-* You need a version greater than 1.8 (version 9 or later) for data loading in the Tetrad interface.
+* Please don't click the "Java for Consumers" button--this will install Java 1.8 for Java Applets, and Tetrad is not a Java Applet.
 * The 'DMG' install for Mac and ".exe" or ".mdi" for Windows will give you an install wizard; download the file and double-click on it
 * Select your platform first (Mac, Windows, Linux) on the download website.
 * Select the ARM chip type only if your machine has an ARM (AMD, aarch64, Apple M1) chip.
@@ -42,7 +42,7 @@ If you're already an expert, many options exist for installing Java JDKs. The on
 
 Some notes:
 
-* If you're _building_ Tetrad jars, it helps to conform to OpenJDK standards. [Microsoft's OpenJDK build](https://learn.microsoft.com/en-us/java/openjdk) lets you do this. Their website may be difficult for novices but easily accessible to those who are more experienced with installations.
+* If you're _building_ Tetrad jars, it helps to conform to OpenJDK standards. [Microsoft's OpenJDK build](https://learn.microsoft.com/en-us/java/openjdk) lets you do this. Their website may be difficult for novices but easily accessible to those more experienced with installations.
 * You may prefer some other build of OpenJDK, such as [Redhat's](https://developers.redhat.com/products/openjdk/overview?
 sc_cid=7013a0000034drGAAQ&gclid=Cj0KCQjw2v-gBhC1ARIsAOQdKY0sQkvWZL7rjz4kvVU3QEwcaS83_9IgC8Pr296vjbTosKGNG_30gPgaAioYEALw_wcB&gclsrc=aw.ds) or [IBM's](https://developer.ibm.com/components/open-jdk/), or [Amazon's build of OpenJDK, Corretto](https://aws.amazon.com/corretto/?filtered-posts.sort-by=item.additionalFields.createdDate&filtered-posts.sort-order=desc), which is somewhat augmented OpenJDK.
 * If you use [_brew_](https://brew.sh/) on a Mac, you may install Java through brew
