@@ -67,7 +67,7 @@ Some notes:
 * You may prefer some other build of OpenJDK, such as [Microsoft's](https://learn.microsoft.com/en-us/java/openjdk/download) or [Redhat's](https://developers.redhat.com/products/openjdk/overview?sc_cid=7013a0000034drGAAQ&gclid=Cj0KCQjw2v-gBhC1ARIsAOQdKY0sQkvWZL7rjz4kvVU3QEwcaS83_9IgC8Pr296vjbTosKGNG_30gPgaAioYEALw_wcB&gclsrc=aw.ds) or [IBM's](https://developer.ibm.com/components/open-jdk/).
 * If you use [_brew_](https://brew.sh/) on a Mac, you may install Java through brew
 * If you use [_anaconda_](https://www.anaconda.com/) (_conda_) on a Mac, you may install Java through anaconda
-* For Windows, the above methods (Oracle and Corretto) are excellent and have already set all the environment variables for you, so you don't have to worry about it. Still, if you want to refrain from using them, there are articles about how to do it online, so google away! For Oracle, you may need to install a version over 1.8; we will check (see above).
+* For Windows, the above methods (Oracle and Corretto) are excellent and have already set all the environment variables for you, so you don't have to worry about it. Still, if you want to refrain from using them, there are articles about how to do it online, so google away! You need to install a version over 1.8; we will check (see above).
 * For Linux, if you're installing Java on Linux and don't want to use the Oracle or Corretto options above, you are already in ultra-expert mode, so google a way to do that for your Linux version if you don't know how.
 
 Many other options are available!
