@@ -44,7 +44,7 @@ If you're already an expert, many options exist for installing Java JDKs. The on
 Some notes:
 
 * If you're _building Tetrad jars for other people to use_, it helps to conform to OpenJDK standards. [Microsoft's OpenJDK build](https://learn.microsoft.com/en-us/java/openjdk) enforces this. Their website may be difficult for newbies, but it is easily accessible to those more experienced with installations.
-* You may prefer some other build of OpenJDK, such as [Redhat's](https://developers.redhat.com/products/openjdk/downloads) or [IBM's](https://developer.ibm.com/components/open-jdk/), or [Amazon's](https://aws.amazon.com/corretto/?filtered-posts.sort-by=item.additionalFields.createdDate&filtered-posts.sort-order=desc), which is somewhat augmented OpenJDK.
+* You may prefer some other build of OpenJDK, such as [Redhat's](https://developers.redhat.com/products/openjdk/downloads) or [IBM's](https://developer.ibm.com/components/open-jdk/), or [Amazon's](https://aws.amazon.com/corretto/?filtered-posts.sort-by=item.additionalFields.createdDate&filtered-posts.sort-order=desc).
 * If you use [_brew_](https://brew.sh/) on a Mac, you may install Java through brew
 * If you use [_anaconda_](https://www.anaconda.com/) (_conda_) on a Mac, you may install Java through anaconda
 * The Oracle, Microsoft, and Corretto options are excellent for Windows. The installers for them already set all the environment variables for you, so you don't have to worry about it. Still, if you want to refrain from using those installers, there are articles about how to do it online, so google away! You must install a version over 1.8; we will check (see above).
