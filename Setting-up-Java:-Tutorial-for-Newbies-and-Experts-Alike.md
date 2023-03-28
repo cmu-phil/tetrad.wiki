@@ -31,7 +31,7 @@ On the Java Downloads page (link below), remember to follow these instructions:
 * Select your platform first (Mac, Windows, Linux). 
 * Then,
     * For Mac, the 'DMG' option will give you an install wizard; download that file and double-click on it
-    * For Windows, the ".exe" will give you an install wizard; download that file and double-click on it
+    * For Windows, the ".exe" option will give you an install wizard; download that file and double-click on it
     * For Linux, pick an installation method that matches your distro
 * Select the ARM chip type only if your machine has an ARM (AMD, aarch64, Apple M1) chip
 
