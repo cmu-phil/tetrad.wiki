@@ -7,7 +7,7 @@ Some considerations:
 * There is a version conflict for Java version 1.8 (= version 8) for data loading in the Tetrad interface, so for Tetrad, a higher version of Java will need to be installed, 9 or higher.
 * On the Oracle page, a button, "Java for Consumers." This is the wrong button to click on; this installs Java _for Java Applets_, and Tetrad is not a Java applet. 
 * There was a question about whether installing a JDK instead of a JRE was OK. Installing a JDK is fine; it includes the JRE for any currently published version, even for Windows. (This was not the case several years ago).
-* Java in a Mac will automatically use the version installed with the highest version number, so if you install a higher version than you already have, Java will use it. If you want to use an earlier version, you will need to google for your platform how to set the JAVA_HOME environment variable for it, or else google how on your platform to delete old versions of the JDK.
+* Java on a Mac will automatically use the version installed with the highest version number, so if you install a higher version than you already have, Java will use it. If you want to use an earlier version, you will need to google for your platform how to set the JAVA_HOME environment variable for it, or else google how on your platform to delete old versions of the JDK.
 
 So...
 
