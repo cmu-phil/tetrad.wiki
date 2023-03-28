@@ -26,7 +26,7 @@ We recommend an Oracle build with the latest recommended version number for long
 
 Please note:
 
-* Please don't click the "Java for Consumers" or "Early Access" buttons.
+* Don't click the "Java for Consumers" or "Early Access" buttons.
 * Choose the latest version with long-term support (LTS).
 * The 'DMG' install for Mac and ".exe" or ".mdi" for Windows will give you an install wizard; download the file and double-click on it
 * Select your platform first (Mac, Windows, Linux) on the download website.
