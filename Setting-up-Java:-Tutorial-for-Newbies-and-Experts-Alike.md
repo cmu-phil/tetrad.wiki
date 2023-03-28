@@ -27,8 +27,8 @@ We recommend an Oracle JDK installation with the latest version number with long
 On the Java Downloads page (link below), remember to follow these instructions:
 
 * _Do not_ click the "Java for Consumers" or "Early Access" buttons
-* First, choose JDK 17.
-* Second, choose your platform (Mac, Windows, Linux)
+* First, click on the Java 17 option
+* Second, click on your platform (Mac, Windows, Linux)
 * Third,
     * For Mac, choose the 'DMG' option. This will give you an install wizard; download that file and double-click on it
     * For Windows, choose the ".exe" option. This gives you an install wizard; download that file and double-click on it
