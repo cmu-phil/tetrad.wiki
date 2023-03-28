@@ -28,8 +28,8 @@ On the Java Downloads page (link below), remember to follow these instructions:
 
 * _Do not_ click the "Java for Consumers" or "Early Access" buttons
 * First, choose JDK 17.
-* Next, choose your platform (Mac, Windows, Linux)
-* Then,
+* Second, choose your platform (Mac, Windows, Linux)
+* Third,
     * For Mac, choose the 'DMG' option. This will give you an install wizard; download that file and double-click on it
     * For Windows, choose the ".exe" option. This gives you an install wizard; download that file and double-click on it
     * For Linux, pick an installation method that matches your distro
