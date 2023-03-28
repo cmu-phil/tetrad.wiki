@@ -2,7 +2,7 @@ This tutorial shows how to install a version of Java on your machine that will w
 
 Date of last edit: 2023/03/28
 
-Please note:
+Some considerations:
 
 * There is a version conflict for Java version 1.8 (= version 8) for data loading in the Tetrad interface, so for Tetrad, a higher version of Java will need to be installed, 9 or higher.
 * On the Oracle page, a button, "Java for Consumers." This is the wrong button to click on; this installs Java _for Java Applets_, and Tetrad is not a Java applet. 
