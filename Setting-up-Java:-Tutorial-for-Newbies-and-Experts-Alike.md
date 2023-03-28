@@ -33,7 +33,7 @@ Please note:
     * For Windows, the ".exe" will give you an install wizard; download the file and double-click on it
 * Select the ARM chip type only if your machine has an ARM (AMD, aarch64, Apple M1) chip.
 
-Go to this website and follow the instructions for the latest version with long-term support (LTS), currently version 17 or version 20:
+Click on the link below and follow the instructions for the latest version with long-term support (LTS), currently version 17 or version 20:
 
 [https://www.oracle.com/java/technologies/downloads/](https://www.oracle.com/java/technologies/downloads/)
 
