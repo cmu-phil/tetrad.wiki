@@ -28,7 +28,7 @@ On the Java Downloads page (link below), remember to follow these instructions:
 
 * _Do not_ click the "Java for Consumers" or "Early Access" buttons
 * First, click on the Java 17 option
-* Second, click on your platform (Mac, Windows, Linux)
+* Second, click on your platform (Linux, Mac, Windows)
 * Select the ARM chip type only if your machine has an ARM (AMD, aarch64, Apple M1) chip
     * This is not necessary, but if you have an ARM chip, this will give a performance boost
 * Finally,
