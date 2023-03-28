@@ -30,8 +30,8 @@ On the Java Downloads page (link below), remember to follow these instructions:
 * First, click on the Java 17 option
 * Second, click on your platform (Mac, Windows, Linux)
 * Third,
-    * For Mac, click on the 'DMG' link. This will give you an install wizard; download that file and double-click on it
-    * For Windows, click on the ".exe" option. This gives you an install wizard; download that file and double-click on it
+    * For Mac, click on the file with the name ending in ".dmg" to download it. Then double-click on it
+    * For Windows, click on the file with the name ending in ".exe" to download it. Then double-click on it
     * For Linux, pick an installation method that matches your distro
 * Select the ARM chip type only if your machine has an ARM (AMD, aarch64, Apple M1) chip
     * This is not necessary, but if you have an ARM chip, this will give a performance boost
