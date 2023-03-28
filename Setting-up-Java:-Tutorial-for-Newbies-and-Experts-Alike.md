@@ -30,13 +30,13 @@ On the Java Downloads page (link below), remember to follow these instructions:
 * First, choose JDK 17.
 * Next, choose your platform (Mac, Windows, Linux)
 * Then,
-    * For Mac, the 'DMG' option will give you an install wizard; download that file and double-click on it
-    * For Windows, the ".exe" option will give you an install wizard; download that file and double-click on it
+    * For Mac, choose the 'DMG' option. This will give you an install wizard; download that file and double-click on it
+    * For Windows, choose the ".exe" option. This gives you an install wizard; download that file and double-click on it
     * For Linux, pick an installation method that matches your distro
 * Select the ARM chip type only if your machine has an ARM (AMD, aarch64, Apple M1) chip
     * This is not necessary, but if you have an ARM chip, this will give a performance boost
 
-Now, click on this link to go to the Java Downloads page and remember to follow the above instructions:
+Now, click on this link to go to the Java Downloads page, and remember to follow the above instructions:
 
 * [https://www.oracle.com/java/technologies/downloads/](https://www.oracle.com/java/technologies/downloads/)
 
