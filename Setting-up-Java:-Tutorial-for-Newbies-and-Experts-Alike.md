@@ -33,7 +33,7 @@ On the Java Downloads page (link below):
     * For Windows, the ".exe" will give you an install wizard; download the file and double-click on it
 * Select the ARM chip type only if your machine has an ARM (AMD, aarch64, Apple M1) chip
 
-Click on the link below and follow the above instructions:
+Click on the link below (this will take you to the Java Downloads page):
 
 [https://www.oracle.com/java/technologies/downloads/](https://www.oracle.com/java/technologies/downloads/)
 
