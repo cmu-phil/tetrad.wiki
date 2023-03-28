@@ -24,11 +24,11 @@ If Java is installed, this will print out the Java version you are using. If you
 
 We recommend an Oracle build with the latest recommended version number for long-term support (LTS). Any version starting with version 9 is built on top of OpenJDK code.
 
-Please note:
+On the Install page (link below):
 
-* Don't click the "Java for Consumers" or "Early Access" buttons on the Install page.
+* Don't click the "Java for Consumers" or "Early Access" buttons.
 * Choose the latest version with long-term support (LTS).
-* Select your platform first (Mac, Windows, Linux) on the download website.
+* Select your platform first (Mac, Windows, Linux). Then,
     * For mac, the 'DMG' option will give you an install wizard; download the file and double-click on it
     * For Windows, the ".exe" will give you an install wizard; download the file and double-click on it
 * Select the ARM chip type only if your machine has an ARM (AMD, aarch64, Apple M1) chip.
