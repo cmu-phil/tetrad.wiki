@@ -38,7 +38,7 @@ On the Java Downloads page (link below), remember to follow these instructions:
         * Double-click on it and follow the instructions
     * For Linux, pick an installation method that matches your distro
 
-Now, remember to follow the above instructions, and click on this link to go to the Java Downloads page:
+Click on this link to go to the Java Downloads page:
 
 * [https://www.oracle.com/java/technologies/downloads/](https://www.oracle.com/java/technologies/downloads/)
 
