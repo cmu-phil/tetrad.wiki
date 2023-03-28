@@ -39,7 +39,7 @@ Click on the link below (this will take you to the Java Downloads page):
 
 ## ...If you're an expert... 😎
 
-If you're already an expert, myriad options exist for installing Java JDKs with various characteristics. We trust you. The only advice you may need is to install version 9 or higher to get the Tetrad data loader to work. If you don't like the advice below, send us [better, succinct advice](https://github.com/cmu-phil/tetrad/issues), and we'll include it on this page!
+_If you're already an expert_, myriad options exist for installing Java JDKs with various characteristics. We trust you. The only advice you may need is to install version 9 or higher to get the Tetrad data loader to work. If you don't like the advice below, send us [better, succinct advice](https://github.com/cmu-phil/tetrad/issues), and we'll include it on this page!
 
 Some notes:
 
