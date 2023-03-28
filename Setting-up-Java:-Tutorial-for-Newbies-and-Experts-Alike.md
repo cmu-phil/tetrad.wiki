@@ -22,7 +22,7 @@ If Java is installed, this will print out the Java version you are using. If you
 
 ## If you've not installed Java before, do an Oracle Java JDK installation
 
-We recommend an Oracle JDK installation with the _latest version number for long-term support (LTS)_.
+We recommend an Oracle JDK installation with the _latest version number with long-term support (LTS)_.
 
 On the Java Downloads page (link below), remember to follow these instructions:
 
