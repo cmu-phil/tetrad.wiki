@@ -35,7 +35,7 @@ On the Java Downloads page (link below), remember to follow these instructions:
     * For Linux, pick an installation method that matches your distro
 * Select the ARM chip type only if your machine has an ARM (AMD, aarch64, Apple M1) chip
 
-Click on the link below to go to the Java Downloads page:
+Click on this link to go to the Java Downloads page:
 
 * [https://www.oracle.com/java/technologies/downloads/](https://www.oracle.com/java/technologies/downloads/)
 
