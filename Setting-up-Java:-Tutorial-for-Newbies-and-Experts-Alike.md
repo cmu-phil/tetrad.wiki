@@ -24,7 +24,7 @@ If Java is installed, this will print out the Java version you are using. If you
 
 We recommend an Oracle JDK installation with the latest version number for long-term support (LTS).
 
-On the Java Downloads page (link below):
+On the Java Downloads page (link below), follow these instructions:
 
 * Don't click the "Java for Consumers" or "Early Access" buttons.
 * Choose the latest version with long-term support (LTS), currently version 17 or version 20
