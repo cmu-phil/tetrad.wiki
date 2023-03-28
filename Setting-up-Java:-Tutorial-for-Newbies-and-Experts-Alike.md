@@ -34,6 +34,7 @@ On the Java Downloads page (link below), remember to follow these instructions:
     * For Windows, the ".exe" option will give you an install wizard; download that file and double-click on it
     * For Linux, pick an installation method that matches your distro
 * Select the ARM chip type only if your machine has an ARM (AMD, aarch64, Apple M1) chip
+    * This is not necessary, but if you have an ARM chip, this will give a performance boost
 
 Now, click on this link to go to the Java Downloads page and follow the above instructions:
 
