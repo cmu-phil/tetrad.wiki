@@ -29,7 +29,7 @@ On the Java Downloads page (link below):
 * Don't click the "Java for Consumers" or "Early Access" buttons.
 * Choose the latest version with long-term support (LTS), currently version 17 or version 20
 * Select your platform first (Mac, Windows, Linux). Then,
-    * For mac, the 'DMG' option will give you an install wizard; download the file and double-click on it
+    * For Mac, the 'DMG' option will give you an install wizard; download the file and double-click on it
     * For Windows, the ".exe" will give you an install wizard; download the file and double-click on it
 * Select the ARM chip type only if your machine has an ARM (AMD, aarch64, Apple M1) chip
 
