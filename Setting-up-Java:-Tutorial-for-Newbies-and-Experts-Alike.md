@@ -24,7 +24,7 @@ If Java is installed, this will print out the Java version you are using. If you
 
 We recommend an Oracle JDK installation with the latest version number with long-term support (LTS).
 
-On the Java Downloads page (link below), remember to follow these instructions:
+On the Oracle Java Downloads page (link below), remember to follow these instructions:
 
 * _Do not_ click the "Java for Consumers" or "Early Access" buttons
 * First, click on the Java 17 option
@@ -38,7 +38,7 @@ On the Java Downloads page (link below), remember to follow these instructions:
         * Double-click on it and follow the instructions
     * For Linux, pick an installation method that matches your distro
 
-Click on this link to go to the Java Downloads page:
+Click on this link to go to the Oracle Java Downloads page:
 
 * [https://www.oracle.com/java/technologies/downloads/](https://www.oracle.com/java/technologies/downloads/)
 
