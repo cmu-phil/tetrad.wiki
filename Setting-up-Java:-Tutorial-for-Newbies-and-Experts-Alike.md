@@ -20,9 +20,9 @@ java -version
 
 If Java is installed, this will print out the Java version you are using. If you have version 1.8 (= version 8), you must install a newer version to run Tetrad (version 9 or higher) to get Tetrad data loading to work. (If you don't care about data loading, it doesn't matter. Also, we may fix this issue.) You should install the latest version with long-term support (LTS) to get the most recent updates, no matter which version you use.
 
-## If you've not installed Java before, do an Oracle Java JDK install 
+## If you've not installed Java before, do an Oracle Java JDK installation
 
-We recommend an Oracle JDK install with the latest version number for long-term support (LTS).
+We recommend an Oracle JDK installation with the latest version number for long-term support (LTS).
 
 On the Java Downloads page (link below):
 
