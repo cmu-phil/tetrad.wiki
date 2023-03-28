@@ -36,7 +36,7 @@ On the Java Downloads page (link below), remember to follow these instructions:
 * Select the ARM chip type only if your machine has an ARM (AMD, aarch64, Apple M1) chip
     * This is not necessary, but if you have an ARM chip, this will give a performance boost
 
-Now, click on this link to go to the Java Downloads page, and remember to follow the above instructions:
+Now, remember to follow the above instructions, and click on this link to go to the Java Downloads page:
 
 * [https://www.oracle.com/java/technologies/downloads/](https://www.oracle.com/java/technologies/downloads/)
 
