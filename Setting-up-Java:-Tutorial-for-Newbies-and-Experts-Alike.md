@@ -36,7 +36,7 @@ On the Java Downloads page (link below), follow these instructions:
 
 Click on the link below (this will take you to the Java Downloads page):
 
-    [https://www.oracle.com/java/technologies/downloads/](https://www.oracle.com/java/technologies/downloads/)
+* [https://www.oracle.com/java/technologies/downloads/](https://www.oracle.com/java/technologies/downloads/)
 
 ## ...If you're an expert... 😎
 
