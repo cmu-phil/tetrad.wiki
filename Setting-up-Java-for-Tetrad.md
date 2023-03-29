@@ -9,15 +9,16 @@ For this page, we will assume you're new to it.
 Some considerations:
 
 * The abbreviation "JDK" stands for "Java Development Kit" and includes a JRE ("Java Runtime Environment"). Installing a JDK ("Java Development Kit") will install Java on your machine.
-* Versions for Java range from version 8 (also called "1.8") up. The current version is typically 17, though more recent versions are also available. Version numbers may include different integers separated by periods, indicating subversions--e.g., 9.1, 9.1.2, etc.
-* There is a software conflict for Java version 1.8 (= version 8) for data loading in the Tetrad, so to load data in Tetrad (in the interface, say), a higher version of Java will need to be installed-9 or higher.
+* Version number for Java may include different integers separated by periods, indicating subversions--e.g., 9.1, 9.1.2, etc.; the "major version" is the first number in this period-separated list--for these examples, "9".
+* Major versions for Java range from 8 (also called "1.8") up. The current major version is typically 17, though more recent major versions are also available. 
+* There is a software conflict for Java version 1.8 (= major version 8) for data loading in Tetrad, so to load data in Tetrad (in the interface, say), a higher major version of Java will need to be installed--major version 9 or higher.
 * Java JDKs are offered by various companies--Oracle, Amazon ("Corretto"), Eclipse ("Tumerin"), etc. For more options, see [see the expert tips](https://github.com/cmu-phil/tetrad/wiki/Setting-up-Java-for-Tetrad--For-Experts). You may already have a JDK installed on your machine from one of these companies of version 9 or higher. If not, you can install a version from the Oracle company; we will give instructions.
 * You may have a Mac computer, a Windows computer, or a Linux computer, and the installation instructions will depend on which type of machine you have.
 * If you're installing Java on a recent Mac, it will automatically use the JDK with the highest version number on your machine unless instructed to use a different version by [setting JAVA_HOME](https://www.baeldung.com/java-home-on-windows-7-8-10-mac-os-x-linux#:~:text=On%20the%20Desktop%2C%20right%2Dclick,Variable%20value%20and%20click%20OK.) to the JDK "home" directory for a different path.
 
 So...
 
-## Check the version to see if you already have Java with a version greater than or equal to 9
+## First, check the version to see if you already have Java with a version greater than or equal to 9
 
 Open a [Terminal window on Mac](https://support.apple.com/guide/terminal/open-or-quit-terminal-apd5265185d-f365-44cb-8b09-71a064a42125/mac#:~:text=Terminal%20for%20me-,Open%20Terminal,%2C%20then%20double%2Dclick%20Terminal.) or [Linux](https://www.makeuseof.com/how-to-open-terminal-in-linux/#:~:text=Use%20Keyboard%20Shortcuts%20to%20Open,use%20on%20your%20Linux%20desktop.) or a [Command prompt on Windows](https://www.howtogeek.com/235101/10-ways-to-open-the-command-prompt-in-windows-10/) and type:
 ```
