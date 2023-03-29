@@ -33,7 +33,7 @@ If you already have a version with a version number greater than or equal to 9 (
 
 You may close the terminal window using the usual method for closing windows on your machine.
 
-## If not, and if this is your first time doing this, we suggest installing a JDK from Oracle.
+## If not, or if this is your first time doing this, we suggest installing a JDK from Oracle.
 
 We recommend an Oracle JDK installation with the latest version number with long-term support (LTS).
 
