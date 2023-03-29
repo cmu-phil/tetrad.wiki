@@ -4,7 +4,7 @@ If you're not an expert, see our [page for non-experts](https://github.com/cmu-p
 
 Some notes:
 
-* You may prefer some build of OpenJDK, such as [Microsoft's](https://learn.microsoft.com/en-us/java/openjdk), or [Redhat's](https://developers.redhat.com/products/openjdk/download), or [IBM's](https://developer.ibm.com/components/open-jdk/), or [Oracle's](https://www.oracle.com/java/technologies/downloads/), or [Amazon's Corretto](https://aws.amazon.com/corretto/?filtered-posts.sort-by=item.additionalFields.createdDate&filtered-posts.sort-order=desc), or [Eclipse's Temurin](https://adoptium.net/temurin/releases/)
+* You may prefer some build of OpenJDK, such as [Microsoft's](https://learn.microsoft.com/en-us/java/openjdk), or [Redhat's](https://developers.redhat.com/products/openjdk/download), or [IBM's](https://developer.ibm.com/components/open-jdk/), or [Oracle's](https://www.oracle.com/java/technologies/downloads/), or [Amazon's Corretto](https://aws.amazon.com/corretto/?filtered-posts.sort-by=item.additionalFields.createdDate&filtered-posts.sort-order=desc), or [Adoptium's Eclipse Temurin](https://adoptium.net/temurin/releases/)
 * You may prefer a build that _enforces OpenJDK standards with nothing extra_. [Microsoft's](https://learn.microsoft.com/en-us/java/openjdk) build, for instance, does this.
 * If you use [_brew_](https://brew.sh/) on a Mac, you may install Java through brew
 * If you use [_anaconda_](https://www.anaconda.com/) (_conda_) on a Mac, you may install Java through anaconda
