@@ -53,7 +53,7 @@ Instead, do the following.
 
 First, find where it says "Java 17" and "Java 20"; select one of these (it doesn't matter--17 is more usual).
 
-Second, find where it gives the three machine types--Linus, Mac, and Windows. Select your machine type. (Important!)
+Second, find where it gives the three machine types--Linux, Mac, and Windows. Select your machine type. (Important!)
 
 Now the instructions depend on which machine type you have. You need to select which install file to download.
 
