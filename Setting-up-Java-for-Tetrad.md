@@ -1,6 +1,6 @@
 First, click [here if you're already an **expert** at installing Java and want some tips](https://github.com/cmu-phil/tetrad/wiki/Setting-up-Java-for-Tetrad--For-Experts).
 
-If you are a **non-expert**, continue reading this page; we will explain how to install Java (if you need to!).
+If you are a **non-expert**, continue reading this page; we will explain how to install Java for Tetrad (if you need to!).
 
 Some interesting background that might help you understand:
 
