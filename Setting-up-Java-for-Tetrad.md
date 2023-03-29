@@ -19,7 +19,7 @@ You may want the latest Java, for instance.
 
 So...
 
-## First, check the version to see if you already have Java with a version greater than or equal to 9
+### First, check the version to see if you already have Java with a version greater than or equal to 9
 
 Open a [Terminal window on Mac](https://support.apple.com/guide/terminal/open-or-quit-terminal-apd5265185d-f365-44cb-8b09-71a064a42125/mac#:~:text=Terminal%20for%20me-,Open%20Terminal,%2C%20then%20double%2Dclick%20Terminal.) or [Linux](https://www.makeuseof.com/how-to-open-terminal-in-linux/#:~:text=Use%20Keyboard%20Shortcuts%20to%20Open,use%20on%20your%20Linux%20desktop.) or a [Command prompt on Windows](https://www.howtogeek.com/235101/10-ways-to-open-the-command-prompt-in-windows-10/).
 
@@ -29,7 +29,7 @@ Once you have a Terminal open, type the following:
 ```
 java -version
 ```
-If a Java JDK is installed, this will print (among other things) the version number of the JDK (for example, "1.8", "8.2", "10.5.3", etc.). You'll have to look for the version number in the text that's printed out. If no version number is printed, you don't have Java installed, so you'll have to install it.
+If a Java JDK is installed, this will print (among other things) the version number of the JDK (for example, "1.8", "8.2", "10.5.3", etc.). You'll have to look for the version number in the printed text. If no version number is printed, you don't have Java installed, so you'll have to install it.
 
 You may close the terminal window using the usual method for closing windows on your machine.
 
@@ -61,7 +61,7 @@ Now the instructions depend on which machine type you have. You need to select w
 
 ### For Mac, select the "x64 DMG Installer" option.
 
-* If you have an ARM processor, you may select the "Arm 64 DMG Installer" option instead, but don't do this **unless you know you ahve an ARM chip**. (You'd have to check your machine specs; if they don't **say** you have an ARM chip (it might say "AMD" or "aarch64" or "Apple M1"), then you don't have one.
+* If you have an ARM processor, you may select the "Arm 64 DMG Installer" option instead but don't do this **unless you know you have an ARM chip**. (You'd have to check your machine specs; if they don't **say** you have an ARM chip (it might say "AMD" or "aarch64" or "Apple M1"), then you don't have one.
 * Click on the corresponding file name to the right to download the installer.
 * After downloading, double-click on the file (where you've downloaded it to) and follow the instructions in the window that comes up
 
