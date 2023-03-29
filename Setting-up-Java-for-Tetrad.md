@@ -33,9 +33,9 @@ You may close the terminal window using the usual method for closing windows on 
 
 ## If you already have a version with major version number 9 or higher (e.g., 9.2, 11.5, 17.32), you do not need to install a new version of Java. 
 
-## If the major version number is 8 (i.e., version 1.8), you must install a newer version to run Tetrad (major version 9 or higher)
-
 You can if you like, but you won't have to unless you're worried that Java's latest issues have been fixed.
+
+## If the major version number is 8 (i.e., version 1.8), you must install a newer version to run Tetrad (major version 9 or higher)
 
 ## If you need (or want) to install a newer version of Java, we suggest installing a Java JDK from Oracle.
 
