@@ -1,6 +1,6 @@
 First, click [here if you're already an **expert** at installing Java and want some tips](https://github.com/cmu-phil/tetrad/wiki/Setting-up-Java-for-Tetrad--For-Experts).
 
-If you are a **non-expert**, this page will explain how to install Java for Tetrad (if you need to).
+If you are a non-expert, this page will explain how to install Java for Tetrad (if you need to).
 
 Some interesting background that might help you understand:
 
@@ -61,7 +61,7 @@ Now the instructions depend on which machine type you have. You need to select w
 
 ### For Mac, select the "x64 DMG Installer" option.
 
-* If you have an ARM processor, you may select the "Arm 64 DMG Installer" option instead but don't do this **unless you know you have an ARM chip**. (You'd have to check your machine specs; if they don't **say** you have an ARM chip, then you don't have one. it might say "AMD" or "aarch64" or "Apple M1" instead of "ARM".
+* If you have an ARM processor, you may select the "Arm 64 DMG Installer" option instead but don't do this **unless you know you have an ARM chip**. (You'd have to check your machine specs; if they don't **say** you have an ARM chip, then you don't have one. It might say "AMD" or "aarch64" or "Apple M1" instead of "ARM."
 * Click on the corresponding file name to the right to download the installer.
 * After downloading, double-click on the file (where you've downloaded it to) and follow the instructions in the window that comes up
 
