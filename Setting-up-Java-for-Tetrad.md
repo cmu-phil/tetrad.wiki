@@ -43,9 +43,9 @@ You can if you like, but you won't have to unless you're worried that Java's lat
 
 We recommend an Oracle JDK installation with the latest version number and long-term support (LTS).
 
-You must go to the Java Downloads page for Oracle to install Java:
+### You must go to the Java Downloads page for Oracle to install Java:
 
-[https://www.oracle.com/java/technologies/downloads/](https://www.oracle.com/java/technologies/downloads/)
+#### [https://www.oracle.com/java/technologies/downloads/](https://www.oracle.com/java/technologies/downloads/)
 
 Here are some tips to follow when downloading--you must make certain choices. Please read!
 
