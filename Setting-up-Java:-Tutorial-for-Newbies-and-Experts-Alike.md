@@ -34,6 +34,8 @@ On the Oracle Java Downloads page (link below), remember to follow these instruc
 * Second, click on your platform (Linux, Mac, Windows)
 * Select the ARM chip type only if your machine has an ARM (AMD, aarch64, Apple M1) chip
     * This is not necessary, but if you have an ARM chip, this will give a performance boost
+    * You will need to check your machine specs for this if you don't already know
+    * If you choose the ARM option and you don't have an ARM chip on your machine, Java will not work
 * Finally,
     * For Mac, click on a file with the name ending in ".dmg" to download it. 
         * Double-click on it and follow the instructions
