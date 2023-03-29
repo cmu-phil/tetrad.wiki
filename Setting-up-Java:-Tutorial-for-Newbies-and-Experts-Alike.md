@@ -23,7 +23,7 @@ If a Java JDK is installed, this will print out the company whose JDK it is, say
 
 You may close the terminal window using the usual method for closing windows on your machine.
 
-## If you've not installed Java before, we suggest an Oracle Java JDK installation
+## We suggest installing a JDK from Oracle if you've not installed Java before.
 
 We recommend an Oracle JDK installation with the latest version number with long-term support (LTS).
 
