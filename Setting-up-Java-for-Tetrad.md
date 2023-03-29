@@ -13,7 +13,7 @@ Some interesting background that might help you understand:
 
 You must have (or install) a major version 9 or higher for Tetrad.
 
-**You may already have a JDK installed on your machine from one of these companies with a major version of 9 or higher, in which case you only need to do a further installation if you want to update your Java anyway.** 
+### You may already have a JDK installed on your machine from one of these companies with a major version of 9 or higher, in which case you only need to do a further installation if you want to update your Java anyway.
 
 You may want the latest Java, for instance.
 
