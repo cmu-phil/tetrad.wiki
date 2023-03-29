@@ -23,7 +23,7 @@ Open a [Terminal window on Mac](https://support.apple.com/guide/terminal/open-or
 ```
 java -version
 ```
-If a Java JDK is installed, this will print out possibly the company whose JDK it is (e.g., "Redhat", "Windows", "Amazon", "Eclipse", etc.), or the name of the JDK type if that's available (for instance, "Corretto" or "Tumerin", possibly "OpenJDK"), and print the version number of the JDK (for instance, "1.8", "8.2", "10.5.3", etc.).
+If a Java JDK is installed, this will print out possibly the company whose JDK it is (e.g., "Redhat," "Windows," "Amazon," "Eclipse," etc.) or the name of the JDK type if that's available (for instance, "Corretto" or "Tumerin," possibly "OpenJDK"), and print the version number of the JDK (for example, "1.8", "8.2", "10.5.3", etc.).
 
 If you have version 1.8 (= version 8), you must install a newer version to run Tetrad (version 9 or higher) to get Tetrad data loading to work. (If you don't care about data loading, it doesn't matter.) You can install the latest version with long-term support (LTS) to get the most recent updates, no matter which version you use.
 
@@ -31,13 +31,13 @@ If you already have a version with a version number greater than or equal to 9 (
 
 You may close the terminal window using the usual method for closing windows on your machine.
 
-## We suggest installing a JDK from Oracle if you need to and haven't done this before.
+## If not, and if this is your first time doing this, we suggest installing a JDK from Oracle.
 
 We recommend an Oracle JDK installation with the latest version number with long-term support (LTS).
 
-Just so you know, you should select the ARM chip type only if your machine has an ARM (AMD, aarch64, Apple M1) chip. This is unnecessary, but if you have an ARM chip, this will give a performance boost. You must check your machine specs for this if you still need to learn. If you choose the ARM option and you don't have an ARM chip on your machine, Java will not work
+You should only select the ARM chip type if your machine has an ARM (AMD, aarch64, Apple M1) chip. This is unnecessary, but if you have an ARM chip, this will give a performance boost. You must check your machine specs for this if you still need to learn. If you choose the ARM option and you don't have an ARM chip on your machine, Java will not work.
 
-When you click to the Oracle Java Downloads page (link below), remember to follow these instructions:
+When you click on the Oracle Java Downloads page (link below), remember to follow these instructions:
 
 * _Do not_ click the "Java for Consumers" or "Early Access" buttons
 * First, click on the Java 17 option
