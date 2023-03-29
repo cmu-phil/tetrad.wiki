@@ -17,8 +17,6 @@ There is currently a software conflict for major version 8 (= 1.8) for data load
 
 You may already have a JDK installed on your machine from one of these companies with a major version of 9 or higher, in which case you only need to do a further installation if you want to update your Java.
 
-Note that If you're installing Java on a recent Mac, it will automatically use the JDK with the highest version number on your machine unless instructed to use a different version by [setting JAVA_HOME](https://www.baeldung.com/java-home-on-windows-7-8-10-mac-os-x-linux#:~:text=On%20the%20Desktop%2C%20right%2Dclick,Variable%20value%20and%20click%20OK.) to the JDK "home" directory for a different path.
-
 So...
 
 ## First, check the version to see if you already have Java with a version greater than or equal to 9
