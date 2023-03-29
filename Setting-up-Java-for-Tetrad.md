@@ -36,7 +36,7 @@ On the Oracle Java Downloads page (link below), remember to follow these instruc
 * _Do not_ click the "Java for Consumers" or "Early Access" buttons
 * First, click on the Java 17 option
 * Second, click on your platform (Linux, Mac, Windows)
-* Select the ARM chip type only if your machine has an ARM (AMD, aarch64, Apple M1) chip
+* Just so you know, you should select the ARM chip type only if your machine has an ARM (AMD, aarch64, Apple M1) chip
     * This is not necessary, but if you have an ARM chip, this will give a performance boost
     * You will need to check your machine specs for this if you don't already know
     * If you choose the ARM option and you don't have an ARM chip on your machine, Java will not work
