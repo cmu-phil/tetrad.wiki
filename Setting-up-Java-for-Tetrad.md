@@ -37,7 +37,7 @@ You may close the terminal window using the usual method for closing windows on 
 
 You can if you like, but you won't have to unless you're worried that Java's latest issues have been fixed.
 
-### If the major version number is 8 (i.e., version 1.8), you must install a newer version to run Tetrad (major version 9 or higher)
+### If the major version number is 8 (i.e., version 1.8), you must install a newer version to run Tetrad (major version 9 or higher).
 
 ### If you need (or want) to install a newer version of Java, we suggest installing a Java JDK from Oracle.
 
