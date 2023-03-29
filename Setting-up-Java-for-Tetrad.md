@@ -49,7 +49,7 @@ You must go to the Java Downloads page for Oracle to do the Java installation. W
         * If you have an ARM processor, you may optionally select the "Arm 64 DMG Installer" option instead.
         * Click on the corresponding file name to download it.
         * After downloading, double-click on the file (where you've downloaded it to) and follow the instructions in the window that comes up
-    * For Windows, select the "x64 Installer" or "x64 MSI Installer" depending on whether you prefer to install using the ".exe" or the ".msi" method. 
+    * For Windows, select the "x64 Installer" or "x64 MSI Installer" depending on whether you prefer to install using ".exe" or ".msi" files. 
         * Both should work.
         * Click on the corresponding file name to download it.
         * After downloading, double-click on the file (where you've downloaded it to) and follow the instructions in the window that comes up
