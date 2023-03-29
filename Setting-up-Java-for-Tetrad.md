@@ -1,6 +1,6 @@
-We show here how to install a version of Java on your machine that will work for running [Tetrad](https://github.com/cmu-phil/tetrad).
+First, click [here if you're already an **expert** at installing Java and want some tips](https://github.com/cmu-phil/tetrad/wiki/Setting-up-Java-for-Tetrad--For-Experts).
 
-Date of last edit: 2023/03/29
+If you've got to this sentence, we'll assume you are **not an expert**!
 
 If you're already an expert at setting up Java, [see some tips here](https://github.com/cmu-phil/tetrad/wiki/Setting-up-Java-for-Tetrad--For-Experts). 
 
