@@ -49,7 +49,7 @@ We recommend an Oracle JDK installation with the latest version number and long-
 
 Here are some tips to follow when downloading--you must make certain choices.
 
-First, **do not click on the button "Java for Consumers"; this is irrelevant to Tetrad.**
+### Do not click on the button "Java for Consumers"; this is irrelevant to Tetrad.
 
 Instead, do the following.
 
