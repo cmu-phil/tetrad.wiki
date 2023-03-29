@@ -59,14 +59,16 @@ Second, find where it gives the three machine types--Linux, Mac, and Windows. Se
 
 Now the instructions depend on which machine type you have. You need to select which install file to download.
 
-* For Mac, select the "x64 DMG Installer" option.
-    * If you have an ARM processor, you may select the "Arm 64 DMG Installer" option instead, but don't do this **unless you know you ahve an ARM chip**. (You'd have to check your machine specs; if they don't **say** you have an ARM chip (it might say "AMD" or "aarch64" or "Apple M1"), then you don't have one.
-    * Click on the corresponding file name to the right to download the installer.
-    * After downloading, double-click on the file (where you've downloaded it to) and follow the instructions in the window that comes up
+## For Mac, select the "x64 DMG Installer" option.
 
-* For Windows, select the "x64 MSI Installer" option. 
-    * You may optionally prefer the "x64 Installer" option if you prefer installing using ".exe" files; both should work
-    * Click on the corresponding file name to download it
+* If you have an ARM processor, you may select the "Arm 64 DMG Installer" option instead, but don't do this **unless you know you ahve an ARM chip**. (You'd have to check your machine specs; if they don't **say** you have an ARM chip (it might say "AMD" or "aarch64" or "Apple M1"), then you don't have one.
+* Click on the corresponding file name to the right to download the installer.
+* After downloading, double-click on the file (where you've downloaded it to) and follow the instructions in the window that comes up
+
+## For Windows, select the "x64 MSI Installer" option. 
+
+* You may optionally prefer the "x64 Installer" option if you prefer installing using ".exe" files; both should work
+* Click on the corresponding file name to download it
         * After downloading, double-click on the file (where you've downloaded it to) and follow the instructions in the window that comes up
 
-* If you're installing on Linux, we will assume you know how to do this installation.
+## If you're installing on Linux, we will assume you know how to do this installation.
