@@ -59,7 +59,7 @@ Instead, do the following.
 
 Now the instructions depend on which machine type you have. You need to select which install file to download.
 
-# For Mac, select the "x64 DMG Installer" option.
+### For Mac, select the "x64 DMG Installer" option.
 
 * If you have an ARM processor, you may select the "Arm 64 DMG Installer" option instead, but don't do this **unless you know you ahve an ARM chip**. (You'd have to check your machine specs; if they don't **say** you have an ARM chip (it might say "AMD" or "aarch64" or "Apple M1"), then you don't have one.
 * Click on the corresponding file name to the right to download the installer.
