@@ -47,7 +47,7 @@ When you click on the Oracle Java Downloads page (link below), remember to follo
         * Make sure the file name contains the word "ARM" only if you have an ARM chip type
         * Click on this file name to download it.
         * After downloading, double-click on the file and follow the instructions
-    * For Windows, click on a file with the name ending in ".exe" to download it. 
+    * For Windows, select an install file with the name ending in ".exe" to download it. 
         * Click on this file name to download it.
         * After downloading, double-click on the file and follow the instructions
     * For Linux, pick an installation method that matches your Linux distribution
