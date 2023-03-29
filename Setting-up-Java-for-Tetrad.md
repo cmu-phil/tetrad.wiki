@@ -2,9 +2,7 @@ We show here how to install a version of Java on your machine that will work for
 
 Date of last edit: 2023/03/29
 
-If you're already an expert at setting up Java, [see some tips here](https://github.com/cmu-phil/tetrad/wiki/Setting-up-Java-for-Tetrad--For-Experts).
-
-For this page, we will assume you're new to it.
+If you're already an expert at setting up Java, [see some tips here](https://github.com/cmu-phil/tetrad/wiki/Setting-up-Java-for-Tetrad--For-Experts). For this page, we will assume you're new to it.
 
 Some considerations:
 
