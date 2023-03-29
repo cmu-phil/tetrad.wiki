@@ -19,7 +19,9 @@ Open a [Terminal window on Mac](https://support.apple.com/guide/terminal/open-or
 ```
 java -version
 ```
-If a Java JDK is installed, this will print out the company whose JDK it is, say what type of JDK it is (e.g., OpenJDK), and print the version number of the JDK.  If you have version 1.8 (= version 8), you must install a newer version to run Tetrad (version 9 or higher) to get Tetrad data loading to work. (If you don't care about data loading, it doesn't matter.) You can install the latest version with long-term support (LTS) to get the most recent updates, no matter which version you use.
+If a Java JDK is installed, this will print out possibly the company whose JDK it is (e.g., "Redhat", "Windows", "Amazon", "Eclipse", etc.), or the name of the JDK type if that's available (for instance, "Corretto" or "Tumerin", possibly "OpenJDK"), and print the version number of the JDK.  
+
+If you have version 1.8 (= version 8), you must install a newer version to run Tetrad (version 9 or higher) to get Tetrad data loading to work. (If you don't care about data loading, it doesn't matter.) You can install the latest version with long-term support (LTS) to get the most recent updates, no matter which version you use.
 
 You may close the terminal window using the usual method for closing windows on your machine.
 
