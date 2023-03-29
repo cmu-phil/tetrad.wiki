@@ -2,7 +2,9 @@ We show here how to install a version of Java on your machine that will work for
 
 Date of last edit: 2023/03/29
 
-If you're already an expert at setting up Java, [see some tips here](https://github.com/cmu-phil/tetrad/wiki/Setting-up-Java-for-Tetrad--For-Experts). For this page, we will assume you're new to it.
+If you're already an expert at setting up Java, [see some tips here](https://github.com/cmu-phil/tetrad/wiki/Setting-up-Java-for-Tetrad--For-Experts). 
+
+For this page, we will assume you're new to it.
 
 Some considerations:
 
@@ -35,12 +37,13 @@ We recommend an Oracle JDK installation with the latest version number with long
 
 You should only select the ARM chip type if your machine has an ARM (AMD, aarch64, Apple M1) chip. This is unnecessary, but if you have an ARM chip, this will give a performance boost. You must check your machine specs for this. If you choose the ARM option and you don't have an ARM chip on your machine, Java will not work.
 
-When you click on the Oracle Java Downloads page (link below), remember to follow these instructions:
+Also, please do not click the "Java for Consumers" or "Early Access" buttons for other purposes, and they do not pertain to setting up Java for Tetrad.
 
-* _Do not_ click the "Java for Consumers" or "Early Access" buttons
-* Click on the Java 17 option
-* Click on the name of your machine type (Linux, Mac, Windows)
-* Finally,
+You must go to the Java Downloads page for Oracle to do the Java installation. When you go there, remember to follow these instructions:
+
+1. Click on the Java 17 option
+1. Click on the name of your machine type (Linux, Mac, Windows)
+1. Finally,
     * For Mac, select an install file with the name ending in ".dmg" to download it. 
         * Make sure the file name contains the word "ARM" only if you have an ARM chip type
         * Click on this file name to download it.
@@ -51,6 +54,6 @@ When you click on the Oracle Java Downloads page (link below), remember to follo
     * For Linux, pick an installation method that matches your Linux distribution
         * Make sure the file name contains the word "ARM" only if you have an ARM chip type
 
-Now, click on this link to go to the Oracle Java Downloads page and follow the instructions there:
+Now that you know the instructions click on this link to go to the Oracle Java Downloads page and follow the procedure there:
 
 * [https://www.oracle.com/java/technologies/downloads/](https://www.oracle.com/java/technologies/downloads/)
