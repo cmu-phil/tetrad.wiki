@@ -33,13 +33,13 @@ If a Java JDK is installed, this will print (among other things) the version num
 
 You may close the terminal window using the usual method for closing windows on your machine.
 
-## If you already have a version with major version number 9 or higher (e.g., 9.2, 11.5, 17.32), you do not need to install a new version of Java. 
+### If you already have a version with major version number 9 or higher (e.g., 9.2, 11.5, 17.32), you do not need to install a new version of Java. 
 
 You can if you like, but you won't have to unless you're worried that Java's latest issues have been fixed.
 
-## If the major version number is 8 (i.e., version 1.8), you must install a newer version to run Tetrad (major version 9 or higher)
+### If the major version number is 8 (i.e., version 1.8), you must install a newer version to run Tetrad (major version 9 or higher)
 
-## If you need (or want) to install a newer version of Java, we suggest installing a Java JDK from Oracle.
+### If you need (or want) to install a newer version of Java, we suggest installing a Java JDK from Oracle.
 
 We recommend an Oracle JDK installation with the latest version number and long-term support (LTS).
 
@@ -53,9 +53,9 @@ First, **do not click on the button "Java for Consumers"; this is irrelevant to 
 
 Instead, do the following.
 
-# First, find where it says "Java 17" and "Java 20"; select one of these (it doesn't matter--17 is more usual).
+### First, find where it says "Java 17" and "Java 20"; select one of these (it doesn't matter--17 is more usual).
 
-# Second, find where it gives the three machine types--Linux, Mac, and Windows. Select your machine type. (Important!)
+### Second, find where it gives the three machine types--Linux, Mac, and Windows. Select your machine type. (Important!)
 
 Now the instructions depend on which machine type you have. You need to select which install file to download.
 
@@ -65,10 +65,10 @@ Now the instructions depend on which machine type you have. You need to select w
 * Click on the corresponding file name to the right to download the installer.
 * After downloading, double-click on the file (where you've downloaded it to) and follow the instructions in the window that comes up
 
-# For Windows, select the "x64 MSI Installer" option. 
+### For Windows, select the "x64 MSI Installer" option. 
 
 * You may optionally prefer the "x64 Installer" option if you prefer installing using ".exe" files; both should work
 * Click on the corresponding file name to download it
         * After downloading, double-click on the file (where you've downloaded it to) and follow the instructions in the window that comes up
 
-# If you're installing on Linux, we will assume you know how to do this installation.
+### If you're installing on Linux, we will assume you know how to do this installation.
