@@ -69,6 +69,6 @@ Now the instructions depend on which machine type you have. You need to select w
 
 * You may optionally prefer the "x64 Installer" option if you prefer installing using ".exe" files; both should work
 * Click on the corresponding file name to download it
-        * After downloading, double-click on the file (where you've downloaded it to) and follow the instructions in the window that comes up
+* After downloading, double-click on the file (where you've downloaded it to) and follow the instructions in the window that comes up
 
 ### If you're installing on Linux, we will assume you know how to do this installation.
