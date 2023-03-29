@@ -39,10 +39,9 @@ We recommend an Oracle JDK installation with the latest version number with long
 
 You should only select the ARM chip type if your machine has an ARM (AMD, aarch64, Apple M1) chip. This is unnecessary, but if you have an ARM chip, this will give a performance boost. You must check your machine specs for this. If you choose the ARM option and you don't have an ARM chip on your machine, Java will not work.
 
-Please do not click the "Java for Consumers" or "Early Access" buttons, as they do not pertain to setting up Java for Tetrad.
-
 You must go to the Java Downloads page for Oracle to do the Java installation. When you go there, remember to follow these instructions:
 
+1. Please do not click the "Java for Consumers" or "Early Access" buttons, as they do not pertain to setting up Java for Tetrad.
 1. Click on the major version of the JDK you'd like to download ("Java 20" or "Java 17", for example)
 1. Click on the name of your operating system type (Linux, Mac, Windows)
 1. Finally,
