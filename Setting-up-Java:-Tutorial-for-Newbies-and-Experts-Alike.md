@@ -6,7 +6,7 @@ Some considerations:
 
 * The abbreviation "JDK" stands for "Java Development Kit" and includes a JRE ("Java Runtime Environment"). Installing a JDK ("Java Development Kit") will install Java on your machine.
 * Versions for Java range from version 8 (also called "1.8") up. The current version is typically 17, though more recent versions are also available. Version numbers may include additional integers separated by periods, indicating subversions--e.g., 9.1, 9.1.2, etc.
-* There is a version conflict for Java version 1.8 (= version 8) for data loading in the Tetrad, so to load data in Tetrad (in the interface, say), a higher version of Java will need to be installed-9 or higher.
+* There is a software conflict for Java version 1.8 (= version 8) for data loading in the Tetrad, so to load data in Tetrad (in the interface, say), a higher version of Java will need to be installed-9 or higher.
 * On the Oracle "Download Java" page, there is a button, "Java for Consumers." This is the wrong button to click to install Java for Tetrad; this installs Java _for Java Applets_, and Tetrad is not a Java applet.
 * Java on a Mac will automatically use the version installed with the highest version number unless instructed to use a different version by [setting JAVA_HOME](https://www.baeldung.com/java-home-on-windows-7-8-10-mac-os-x-linux#:~:text=On%20the%20Desktop%2C%20right%2Dclick,Variable%20value%20and%20click%20OK.) to a different path.
 
