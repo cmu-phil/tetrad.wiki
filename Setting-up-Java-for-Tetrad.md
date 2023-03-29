@@ -62,7 +62,7 @@ Now the instructions depend on which machine type you have. You need to select w
 ### For Mac, select the "x64 DMG Installer" option.
 
 * If you have an ARM processor, you may select the "Arm 64 DMG Installer" option instead but don't do this **unless you know you have an ARM chip**. (You'd have to check your machine specs; if they don't **say** you have an ARM chip, then you don't have one. It might say "AMD" or "aarch64" or "Apple M1" instead of "ARM.")
-* Click on the corresponding file name to the right to download the installer.
+* Click on the corresponding file name to the right to download the installer
 * After downloading, double-click on the file (where you've downloaded it to) and follow the instructions in the window that comes up
 
 ### For Windows, select the "x64 MSI Installer" option. 
