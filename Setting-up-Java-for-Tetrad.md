@@ -14,7 +14,7 @@ Some considerations:
 * There is currently a software conflict for major version 8 (= 1.8) for data loading in Tetrad, so to load data in Tetrad (in the interface, say), a higher major version of Java will need to be installed--major version 9 or higher.
 * Java JDKs are offered by various companies--Oracle, Amazon ("Corretto"), Eclipse ("Tumerin"), etc. For more options, see [see the expert tips](https://github.com/cmu-phil/tetrad/wiki/Setting-up-Java-for-Tetrad--For-Experts). 
 * You may already have a JDK installed on your machine from one of these companies with a major version of 9 or higher, in which case you only _need_ to do a further installation if you want to update your Java.
-* You could have a Mac computer, a Windows computer, or a Linux computer, and the installation instructions will depend on which type of machine you have.
+* You could have a Mac operating system, a Windows operating system, or a Linux operating system; the installation instructions will depend on which operating system you have.
 * If you're installing Java on a recent Mac, it will automatically use the JDK with the highest version number on your machine unless instructed to use a different version by [setting JAVA_HOME](https://www.baeldung.com/java-home-on-windows-7-8-10-mac-os-x-linux#:~:text=On%20the%20Desktop%2C%20right%2Dclick,Variable%20value%20and%20click%20OK.) to the JDK "home" directory for a different path.
 
 So...
