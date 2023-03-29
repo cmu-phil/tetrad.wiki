@@ -11,7 +11,7 @@ Some background:
 * The abbreviation "JDK" stands for "Java Development Kit" and includes a JRE ("Java Runtime Environment"). Installing a JDK ("Java Development Kit") will install Java on your machine.
 * Java JDKs are offered by various companies--Oracle, Amazon ("Corretto"), Eclipse ("Tumerin"), etc. For more options, see [see the expert tips](https://github.com/cmu-phil/tetrad/wiki/Setting-up-Java-for-Tetrad--For-Experts). 
 * Version number for Java may include different integers separated by periods, indicating subversions--e.g., 9.1, 9.1.2, etc.; the "major version" is the first number in this period-separated list--for these examples, "9".
-* Major versions for Java range from 8 (also called "1.8") up. The current major version is typically 17, though more recent major versions are also available. 
+* Major versions for Java range from 8 (also called "1.8") up. The current major version is 17 for most companies, though more recent major versions are also available. 
 * You could have a Mac operating system, a Windows operating system, or a Linux operating system; the installation instructions will depend on your operating system.
 
 There is currently a software conflict for major version 8 (= 1.8) for data loading in Tetrad, so to load data in Tetrad (in the interface, say), a higher major version of Java will need to be installed--major version 9 or higher.
