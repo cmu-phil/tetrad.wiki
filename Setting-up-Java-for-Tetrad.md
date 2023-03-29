@@ -43,12 +43,14 @@ When you click on the Oracle Java Downloads page (link below), remember to follo
 * First, click on the Java 17 option
 * Second, click on your platform (Linux, Mac, Windows)
 * Finally,
-    * For Mac, click on a file with the name ending in ".dmg" to download it. 
+    * For Mac, select an install file with the name ending in ".dmg" to download it. 
         * Make sure the file name contains the word "ARM" only if you have an ARM chip type
-        * Double-click on it and follow the instructions
+        * Click on this file name to download it.
+        * After downloading, double-click on the file and follow the instructions
     * For Windows, click on a file with the name ending in ".exe" to download it. 
-        * Double-click on it and follow the instructions
-    * For Linux, pick an installation method that matches your distro
+        * Click on this file name to download it.
+        * After downloading, double-click on the file and follow the instructions
+    * For Linux, pick an installation method that matches your Linux distribution
         * Make sure the file name contains the word "ARM" only if you have an ARM chip type
 
 Now, click on this link to go to the Oracle Java Downloads page and follow the instructions there:
