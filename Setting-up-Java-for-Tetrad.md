@@ -49,11 +49,11 @@ You must go to the Java Downloads page for Oracle to do the Java installation. W
     * For Mac, select the "x64 DMG Installer" option.
         * If you have an ARM processor, you may optionally select the "Arm 64 DMG Installer" option instead.
         * Click on the corresponding file name to download it.
-        * After downloading, double-click on the "x64 Installer" option.
+        * After downloading, double-click on the file (where you've downloaded it to) and follow the instructions
     * For Windows, select an install file with the name ending in ".exe" to download it. 
         * If you know how to install using ".msi" files, you may optionally select the "x64 MSI Installer" option instead.
         * Click on the corresponding file name to download it.
-        * After downloading, double-click on the file and follow the instructions
+        * After downloading, double-click on the file (where you've downloaded it to) and follow the instructions
     * For Linux, pick an installation method that matches your Linux distribution
         * Make sure the file name contains the word "ARM" only if you have an ARM chip type
         * We assume you know how to do installations like this if you're using Linux. 😄 
