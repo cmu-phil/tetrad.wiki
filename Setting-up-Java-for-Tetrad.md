@@ -31,23 +31,23 @@ You may close the terminal window using the usual method for closing windows on 
 
 We recommend an Oracle JDK installation with the latest version number with long-term support (LTS).
 
-On the Oracle Java Downloads page (link below), remember to follow these instructions:
+Just so you know, you should select the ARM chip type only if your machine has an ARM (AMD, aarch64, Apple M1) chip. This is unnecessary, but if you have an ARM chip, this will give a performance boost. You must check your machine specs for this if you still need to learn. If you choose the ARM option and you don't have an ARM chip on your machine, Java will not work
+
+When you click to the Oracle Java Downloads page (link below), remember to follow these instructions:
 
 * _Do not_ click the "Java for Consumers" or "Early Access" buttons
 * First, click on the Java 17 option
 * Second, click on your platform (Linux, Mac, Windows)
-* Just so you know, you should select the ARM chip type only if your machine has an ARM (AMD, aarch64, Apple M1) chip
-    * This is not necessary, but if you have an ARM chip, this will give a performance boost
-    * You will need to check your machine specs for this if you don't already know
-    * If you choose the ARM option and you don't have an ARM chip on your machine, Java will not work
 * Finally,
     * For Mac, click on a file with the name ending in ".dmg" to download it. 
+        * Make sure the file name contains the word "ARM" only if you have an ARM chip type
         * Double-click on it and follow the instructions
     * For Windows, click on a file with the name ending in ".exe" to download it. 
         * Double-click on it and follow the instructions
     * For Linux, pick an installation method that matches your distro
+        * Make sure the file name contains the word "ARM" only if you have an ARM chip type
 
-Click on this link to go to the Oracle Java Downloads page and follow the instructions there:
+Now, click on this link to go to the Oracle Java Downloads page and follow the instructions there:
 
 * [https://www.oracle.com/java/technologies/downloads/](https://www.oracle.com/java/technologies/downloads/)
 
