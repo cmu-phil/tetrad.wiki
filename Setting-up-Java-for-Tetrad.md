@@ -53,4 +53,4 @@ When you click on the Oracle Java Downloads page (link below), remember to follo
 
 Now, click on this link to go to the Oracle Java Downloads page and follow the instructions there:
 
-* [https://www.oracle.com/java/technologies/downloads/](https://www.oracle.com/java/technologies/downloads/)
+* [https://www.oracle.com/java/technologies/downloads/](https://external.ink?to=www.oracle.com/java/technologies/downloads/)
