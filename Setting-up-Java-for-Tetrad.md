@@ -9,11 +9,10 @@ For this page, we will assume you're new to it.
 Some considerations:
 
 * The abbreviation "JDK" stands for "Java Development Kit" and includes a JRE ("Java Runtime Environment"). Installing a JDK ("Java Development Kit") will install Java on your machine.
-* Version number for Java may include different integers separated by periods, indicating subversions--e.g., 9.1, 9.1.2, etc.; the "major version" is the first number in this period-separated list--for these examples, "9".
+* Java JDKs are offered by various companies--Oracle, Amazon ("Corretto"), Eclipse ("Tumerin"), etc. For more options, see [see the expert tips](https://github.com/cmu-phil/tetrad/wiki/Setting-up-Java-for-Tetrad--For-Experts). * Version number for Java may include different integers separated by periods, indicating subversions--e.g., 9.1, 9.1.2, etc.; the "major version" is the first number in this period-separated list--for these examples, "9".
 * Major versions for Java range from 8 (also called "1.8") up. The current major version is typically 17, though more recent major versions are also available. 
 * There is currently a software conflict for major version 8 (= 1.8) for data loading in Tetrad, so to load data in Tetrad (in the interface, say), a higher major version of Java will need to be installed--major version 9 or higher.
-* Java JDKs are offered by various companies--Oracle, Amazon ("Corretto"), Eclipse ("Tumerin"), etc. For more options, see [see the expert tips](https://github.com/cmu-phil/tetrad/wiki/Setting-up-Java-for-Tetrad--For-Experts). 
-* You may already have a JDK installed on your machine from one of these companies with a major version of 9 or higher, in which case you do not need to do a further installation unless you want to update your Java.
+* You may already have a JDK installed on your machine from one of these companies with a major version of 9 or higher, in which case you only need to do a further installation if you want to update your Java.
 * You could have a Mac operating system, a Windows operating system, or a Linux operating system; the installation instructions will depend on your operating system.
 * If you're installing Java on a recent Mac, it will automatically use the JDK with the highest version number on your machine unless instructed to use a different version by [setting JAVA_HOME](https://www.baeldung.com/java-home-on-windows-7-8-10-mac-os-x-linux#:~:text=On%20the%20Desktop%2C%20right%2Dclick,Variable%20value%20and%20click%20OK.) to the JDK "home" directory for a different path.
 
