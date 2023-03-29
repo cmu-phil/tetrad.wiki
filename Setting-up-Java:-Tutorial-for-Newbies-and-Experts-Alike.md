@@ -5,10 +5,11 @@ Date of last edit: 2023/03/28
 Some considerations:
 
 * The abbreviation "JDK" stands for "Java Development Kit" and includes a JRE ("Java Runtime Environment"). Installing a JDK ("Java Development Kit") will install Java on your machine.
-* Versions for Java range from version 8 (also called "1.8") up. The current version is typically 17, though more recent versions are also available. Version numbers may include additional integers separated by periods, indicating subversions--e.g., 9.1, 9.1.2, etc.
+* Versions for Java range from version 8 (also called "1.8") up. The current version is typically 17, though more recent versions are also available. Version numbers may include different integers separated by periods, indicating subversions--e.g., 9.1, 9.1.2, etc.
 * There is a software conflict for Java version 1.8 (= version 8) for data loading in the Tetrad, so to load data in Tetrad (in the interface, say), a higher version of Java will need to be installed-9 or higher.
-* On the Oracle "Download Java" page, there is a button, "Java for Consumers." This is the wrong button to click to install Java for Tetrad; this installs Java _for Java Applets_, and Tetrad is not a Java applet.
-* Java on a Mac will automatically use the version installed with the highest version number unless instructed to use a different version by [setting JAVA_HOME](https://www.baeldung.com/java-home-on-windows-7-8-10-mac-os-x-linux#:~:text=On%20the%20Desktop%2C%20right%2Dclick,Variable%20value%20and%20click%20OK.) to a different path.
+* Java JDKs are offered by various companies--Oracle, Amazon ("Corretto"), Eclipse ("Tumerin"), etc. For a variety of options, see the "Expert" section below. You may already have a JDK installed on your machine from one of these companies of version 9 or higher. If not, you can install a version from the Oracle company; we will give instructions.
+* You may have a Mac computer, a Windows computer, or a Linux computer, and the installation instructions will depend on which type of machine you have.
+* If you're installing Java on a recent Mac, it will automatically use the JDK with the highest version number on your machine unless instructed to use a different version by [setting JAVA_HOME](https://www.baeldung.com/java-home-on-windows-7-8-10-mac-os-x-linux#:~:text=On%20the%20Desktop%2C%20right%2Dclick,Variable%20value%20and%20click%20OK.) to the JDK "home" directory for a different path.
 
 So...
 
@@ -18,12 +19,13 @@ Open a [Terminal window on Mac](https://support.apple.com/guide/terminal/open-or
 ```
 java -version
 ```
+If a Java JDK is installed, this will print out the company whose JDK it is, say what type of JDK it is (e.g., OpenJDK), and print the version number of the JDK.  If you have version 1.8 (= version 8), you must install a newer version to run Tetrad (version 9 or higher) to get Tetrad data loading to work. (If you don't care about data loading, it doesn't matter.) You can install the latest version with long-term support (LTS) to get the most recent updates, no matter which version you use.
 
-If Java is installed, this will print out the Java version you are using, as above.  If you have version 1.8 (= version 8), you must install a newer version to run Tetrad (version 9 or higher) to get Tetrad data loading to work. (If you don't care about data loading, it doesn't matter. Also, we may fix this issue.) You should install the latest version with long-term support (LTS) to get the most recent updates, no matter which version you use.
+You may close the terminal window using the usual method for closing windows on your machine.
 
 ## If you've not installed Java before, we suggest an Oracle Java JDK installation
 
-We recommend an Oracle JDK installation with the latest version number with long-term support (LTS), because the installation procedure is straightforward.
+We recommend an Oracle JDK installation with the latest version number with long-term support (LTS).
 
 On the Oracle Java Downloads page (link below), remember to follow these instructions:
 
@@ -45,7 +47,7 @@ Click on this link to go to the Oracle Java Downloads page:
 
 ## ...If you're an expert... 😎
 
-_If you're already an expert_, myriad options exist for installing Java JDKs with various characteristics. Your group may already be using a particular one, so maybe ask. The only advice you may need is to install version 9 or higher if you want the Tetrad data loader to work. If you don't like the advice below, send us [better, succinct advice](https://github.com/cmu-phil/tetrad/issues), and we'll include it on this page!
+_If you're already an expert_, myriad options exist for installing Java JDKs with various characteristics. Your group may already be using a particular one, so ask. The only advice you may need is to install version 9 or higher if you want the Tetrad data loader to work. If you don't like the advice below, send us [better, succinct advice](https://github.com/cmu-phil/tetrad/issues), and we'll include it on this page!
 
 Some notes:
 
