@@ -35,7 +35,7 @@ You may close the terminal window using the usual method for closing windows on 
 
 We recommend an Oracle JDK installation with the latest version number with long-term support (LTS).
 
-You should only select the ARM chip type if your machine has an ARM (AMD, aarch64, Apple M1) chip. This is unnecessary, but if you have an ARM chip, this will give a performance boost. You must check your machine specs for this if you still need to learn. If you choose the ARM option and you don't have an ARM chip on your machine, Java will not work.
+You should only select the ARM chip type if your machine has an ARM (AMD, aarch64, Apple M1) chip. This is unnecessary, but if you have an ARM chip, this will give a performance boost. You must check your machine specs for this. If you choose the ARM option and you don't have an ARM chip on your machine, Java will not work.
 
 When you click on the Oracle Java Downloads page (link below), remember to follow these instructions:
 
