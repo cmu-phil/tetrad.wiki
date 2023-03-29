@@ -11,7 +11,7 @@ Some interesting background that might help you understand:
 * Major versions for Java range start at 8 (also called "1.8") and go up to 17 or 20. Earlier versions of Java are no longer available.
 * You might have Mac, Windows machine, or a Linux machine; the installation instructions will differ depending on your operating system.
 
-A problem for Tetrad is that there is currently a software conflict for major version 8 (= 1.8), so a higher major version of Java will need to be installed--major version 9 or higher.
+You must have (or install) a major version 9 or higher for Tetrad.
 
 **You may already have a JDK installed on your machine from one of these companies with a major version of 9 or higher, in which case you only need to do a further installation if you want to update your Java anyway.** You may want the latest Java, for instance.
 
