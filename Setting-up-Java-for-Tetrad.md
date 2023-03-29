@@ -6,7 +6,7 @@ Some interesting background that might help you understand:
 
 * The abbreviation "JDK" stands for "Java Development Kit" and includes a JRE ("Java Runtime Environment"). 
 * Installing a JDK ("Java Development Kit") will install Java on your machine.
-* Java JDKs are offered by various companies--Oracle, Amazon ("Corretto"), Eclipse ("Tumerin"), Microsoft, etc.
+* Java JDKs are offered by various companies--Oracle, Amazon ("Corretto"), Adoptium ["Eclipse Tumerin"), Microsoft, etc.
 * Version number for Java may include different integers separated by periods, indicating subversions--e.g., 9.1, 9.1.2, etc.; the "major version" is the first number in this period-separated list--for these examples, "9". For 11.3.2, the major version would be "11".
 * Major versions for Java range start at 8 (also called "1.8") and go up to 17 or 20. Earlier versions of Java are no longer available.
 * You might have Mac, Windows machine, or a Linux machine; the installation instructions will differ depending on your operating system.
