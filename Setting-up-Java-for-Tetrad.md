@@ -29,7 +29,7 @@ If a Java JDK is installed, this will print out possibly the company whose JDK i
 
 If you have version 1.8 (= version 8), you must install a newer version to run Tetrad (version 9 or higher) to get Tetrad data loading to work. (If you don't care about data loading, it doesn't matter.) You can install the latest version with long-term support (LTS) to get the most recent updates, no matter which version you use.
 
-If you already have a version with a version number greater than or equal to 9 (e.g., 9.2, 11.5, 17.32), you do not need to install a new version of Java, though you can if you like.
+If you already have a version with a version number greater than or equal to 9 (e.g., 9.2, 11.5, 17.32), you do not need to install a new version of Java, though you can if you like. If you're worried that the latest bug fixes have been done, you can install the latest version with long-term support.
 
 You may close the terminal window using the usual method for closing windows on your machine.
 
