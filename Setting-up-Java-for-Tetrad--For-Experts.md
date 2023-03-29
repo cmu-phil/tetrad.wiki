@@ -3,7 +3,7 @@ If you're already an expert at setting up software using wizards or command-line
 Some notes:
 
 * You may prefer some build of OpenJDK, such as [Microsoft's](https://learn.microsoft.com/en-us/java/openjdk), [Redhat's](https://developers.redhat.com/products/openjdk/download) or [IBM's](https://developer.ibm.com/components/open-jdk/), or [Oracle's](https://www.oracle.com/java/technologies/downloads/), or [Amazon's Corretto](https://aws.amazon.com/corretto/?filtered-posts.sort-by=item.additionalFields.createdDate&filtered-posts.sort-order=desc), or [Eclipse's Temurin](https://adoptium.net/temurin/releases/)
-* You may prefer a build that _enforces OpenJDK standards with nothing extra_. [Microsoft's OpenJDK build](https://learn.microsoft.com/en-us/java/openjdk), for instance, does this.
+* You may prefer a build that _enforces OpenJDK standards with nothing extra_. [Microsoft's](https://learn.microsoft.com/en-us/java/openjdk) build, for instance, does this.
 * If you use [_brew_](https://brew.sh/) on a Mac, you may install Java through brew
 * If you use [_anaconda_](https://www.anaconda.com/) (_conda_) on a Mac, you may install Java through anaconda
 * For Windows, [Microsoft's](https://learn.microsoft.com/en-us/java/openjdk), [Oracle's](https://www.oracle.com/java/technologies/downloads) and [Amazon's](https://aws.amazon.com/corretto/?filtered-posts.sort-by=item.additionalFields.createdDate&filtered-posts.sort-order=desc) are options that we've tested with Tetrad. The installers for them already set all the environment variables for you, so you don't have to worry about it. Still, if you want to refrain from using those installers, there are articles about how to do it online, so google away!
