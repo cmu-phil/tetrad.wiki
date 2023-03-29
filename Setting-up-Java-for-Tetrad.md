@@ -43,7 +43,7 @@ Please do not click the "Java for Consumers" or "Early Access" buttons, as they 
 
 You must go to the Java Downloads page for Oracle to do the Java installation. When you go there, remember to follow these instructions:
 
-1. Click on the Java 17 option
+1. Click on the major version of the JDK you'd like to download ("Java 20" or "Java 17", for example)
 1. Click on the name of your machine type (Linux, Mac, Windows)
 1. Finally,
     * For Mac, select the "x64 DMG Installer" option.
