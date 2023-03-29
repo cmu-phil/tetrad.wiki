@@ -44,11 +44,12 @@ You must go to the Java Downloads page for Oracle to do the Java installation. W
 1. Click on the Java 17 option
 1. Click on the name of your machine type (Linux, Mac, Windows)
 1. Finally,
-    * For Mac, select an install file with the name ending in ".dmg" to download it. 
-        * Make sure the file name contains the word "ARM" only if you have an ARM chip type
+    * For Mac, select the "x64 DMG Installer" option.
+        * If you have an ARM processor, you may optionally select the "Arm 64 DMG Installer" option instead.
         * Click on this file name to download it.
-        * After downloading, double-click on the file and follow the instructions
+        * After downloading, double-click on the "x64 Installer" option.
     * For Windows, select an install file with the name ending in ".exe" to download it. 
+        * If you know how to install using ".msi" files, you may optionally select the "x64 MSI Installer" option instead.
         * Click on this file name to download it.
         * After downloading, double-click on the file and follow the instructions
     * For Linux, pick an installation method that matches your Linux distribution
