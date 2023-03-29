@@ -1,5 +1,7 @@
 If you're already an expert at setting up software using wizards and command-line options, myriad options exist for installing Java JDKs with various characteristics. Your group may already be using a particular one. The only advice you may need is to install version 9 or higher if you want the Tetrad data loader to work. If you don't like the advice below, send us [better, succinct advice](https://github.com/cmu-phil/tetrad/issues), and we'll include it on this page!
 
+If you're not an expert, see our [page for non-experts](https://github.com/cmu-phil/tetrad/wiki/Setting-up-Java-for-Tetrad).
+
 Some notes:
 
 * You may prefer some build of OpenJDK, such as [Microsoft's](https://learn.microsoft.com/en-us/java/openjdk), or [Redhat's](https://developers.redhat.com/products/openjdk/download), or [IBM's](https://developer.ibm.com/components/open-jdk/), or [Oracle's](https://www.oracle.com/java/technologies/downloads/), or [Amazon's Corretto](https://aws.amazon.com/corretto/?filtered-posts.sort-by=item.additionalFields.createdDate&filtered-posts.sort-order=desc), or [Eclipse's Temurin](https://adoptium.net/temurin/releases/)
