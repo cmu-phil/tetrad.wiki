@@ -45,9 +45,9 @@ We recommend an Oracle JDK installation with the latest version number and long-
 
 ### You must go to the Java Downloads page for Oracle to install Java:
 
-#### [https://www.oracle.com/java/technologies/downloads/](https://www.oracle.com/java/technologies/downloads/)
+### [https://www.oracle.com/java/technologies/downloads/](https://www.oracle.com/java/technologies/downloads/)
 
-Here are some tips to follow when downloading--you must make certain choices. Please read!
+Here are some tips to follow when downloading--you must make certain choices.
 
 First, **do not click on the button "Java for Consumers"; this is irrelevant to Tetrad.**
 
