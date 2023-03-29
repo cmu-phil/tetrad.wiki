@@ -55,6 +55,6 @@ You must go to the Java Downloads page for Oracle to do the Java installation. W
         * After downloading, double-click on the file (where you've downloaded it to) and follow the instructions in the window that comes up
     * For Linux--if you're installing on Linux, we recommend that you look at our [expert installation page](https://github.com/cmu-phil/tetrad/wiki/Setting-up-Java-for-Tetrad--For-Experts)
 
-Now that you know the instructions click on this link to go to the Oracle Java Downloads page and follow the procedure there:
+To go to the Oracle Java Downloads site, click this link:
 
 * [https://www.oracle.com/java/technologies/downloads/](https://www.oracle.com/java/technologies/downloads/)
