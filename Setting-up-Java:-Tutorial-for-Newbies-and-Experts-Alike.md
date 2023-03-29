@@ -43,7 +43,7 @@ On the Oracle Java Downloads page (link below), remember to follow these instruc
         * Double-click on it and follow the instructions
     * For Linux, pick an installation method that matches your distro
 
-Click on this link to go to the Oracle Java Downloads page:
+Click on this link to go to the Oracle Java Downloads page and follow the instructions there:
 
 * [https://www.oracle.com/java/technologies/downloads/](https://www.oracle.com/java/technologies/downloads/)
 
