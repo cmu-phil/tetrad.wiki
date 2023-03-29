@@ -40,8 +40,8 @@ You should only select the ARM chip type if your machine has an ARM (AMD, aarch6
 When you click on the Oracle Java Downloads page (link below), remember to follow these instructions:
 
 * _Do not_ click the "Java for Consumers" or "Early Access" buttons
-* First, click on the Java 17 option
-* Second, click on your platform (Linux, Mac, Windows)
+* Click on the Java 17 option
+* Click on the name of your machine type (Linux, Mac, Windows)
 * Finally,
     * For Mac, select an install file with the name ending in ".dmg" to download it. 
         * Make sure the file name contains the word "ARM" only if you have an ARM chip type
