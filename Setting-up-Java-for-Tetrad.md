@@ -54,6 +54,7 @@ You must go to the Java Downloads page for Oracle to do the Java installation. W
         * After downloading, double-click on the file and follow the instructions
     * For Linux, pick an installation method that matches your Linux distribution
         * Make sure the file name contains the word "ARM" only if you have an ARM chip type
+        * We assume you know how to do installations like this if you're using Linux. 😄 
 
 Now that you know the instructions click on this link to go to the Oracle Java Downloads page and follow the procedure there:
 
