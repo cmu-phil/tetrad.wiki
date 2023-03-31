@@ -45,7 +45,7 @@ We recommend an Oracle JDK installation with the latest version number and long-
 
 ### You must go to the Java Downloads page for Oracle to install Java:
 
-### <a href="https://www.oracle.com/java/technologies/downloads/" target="_blank">https://www.oracle.com/java/technologies/downloads/</a>
+<a href="https://www.oracle.com/java/technologies/downloads/" target="_blank">https://www.oracle.com/java/technologies/downloads/</a>
 
 ### [https://www.oracle.com/java/technologies/downloads/](https://www.oracle.com/java/technologies/downloads/)
 
