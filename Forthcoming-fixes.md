@@ -6,3 +6,4 @@ Forthcoming new features and bug fixes.
 1. Added a method to save graphs in lavaan (https://lavaan.ugent.be/tutorial/) format in R.
 1. Capitalized all algcomparison algorithm wrapper names.
 1. Deleted unused algcomparison algorithm wrappers.
+1. In py-tetrad, insisting all of the algorithm, score wrappers deal in Java objects and that datasets, graphs be translated to Python objects outside of the methods.
