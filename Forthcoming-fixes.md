@@ -11,4 +11,4 @@ Forthcoming new features and bug fixes.
 1. Fixed a knowledge bug for BOSS, where some acyclic graphs were triggering a cyclic exception.
 1. Re-added the CCD algorithm to the interface and py-tetrad per user request.
 1. Added a method to run Tetrad algorithms through py-tetrad in R. Here are the [instructions](https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/R/).
-1. Fixed some knowledge issues with PC, CPC, and PC-Max.
+1. Fixed interface knowledge issues with PC, CPC, and PC-Max.
