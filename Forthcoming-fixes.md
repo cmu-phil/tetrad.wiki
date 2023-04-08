@@ -12,3 +12,4 @@ Forthcoming new features and bug fixes.
 1. Re-added the CCD algorithm to the interface and py-tetrad per user request.
 1. Added a method to run Tetrad algorithms through py-tetrad in R. Here are the [instructions](https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/R/).
 1. Fixed issues with PC, CPC, and PC-Max with knowledge not passed in through their algcomparison wrappers. This affected the 7.3.0 interface.
+1. Added a unit test to make sure knowledge is passed into algcomparison wrappers, for interface and algcomparison stability.
