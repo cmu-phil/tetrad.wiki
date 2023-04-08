@@ -1,6 +1,6 @@
 Forthcoming new features and bug fixes.
 
-1. Fixed a problem with DiscreteBIC (setting structure prior to 0 didn't work).
+1. Fixed a problem with DiscreteBIC (setting structure-prior to 0 didn't work).
 1. Re-set up BOSS and SP for bootstrapping.
 1. Added citation block to the README.
 1. Added a method to save graphs in lavaan (https://lavaan.ugent.be/tutorial/) format in R.
@@ -11,4 +11,4 @@ Forthcoming new features and bug fixes.
 1. Fixed a knowledge bug for BOSS, where some acyclic graphs were triggering a cyclic exception.
 1. Re-added the CCD algorithm to the interface and py-tetrad per user request.
 1. Added a method to run Tetrad algorithms through py-tetrad in R. Here are the [instructions](https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/R/).
-1. Fixed issues with PC, CPC, and PC-Max with knowledge not being passed in through their algcomparison wrappers. This affected the 7.3.0 interface.
+1. Fixed issues with PC, CPC, and PC-Max with knowledge not passed in through their algcomparison wrappers. This affected the 7.3.0 interface.
