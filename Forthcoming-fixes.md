@@ -14,3 +14,4 @@ Forthcoming new features and bug fixes.
 1. Fixed issues with PC, CPC, and PC-Max with knowledge not passed in through their algcomparison wrappers. This affected the 7.3.0 interface.
 1. Added a unit test to ensure knowledge is passed into algcomparison wrappers for interface and algcomparison stability.
 1. Fixed a couple of issues with the graph to DOT method so that Graphviz will correctly display current bootstrap graphs.
+1. Fixed a problem with GRaSP-FCI and some other searches where the wrong knowledge was passed into the bootstrapping API, so bootstrap ensemble graphs wouldn't follow knowledge.
