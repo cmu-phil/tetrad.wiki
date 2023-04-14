@@ -1,1 +1,1 @@
-There are no new fixes to report at this point since version 7.3.5.
+There are no new fixes to report at this point since version 7.3.4.
