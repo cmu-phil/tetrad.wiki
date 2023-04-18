@@ -1,1 +1,3 @@
-There are no new fixes to report at this point since version 7.3.4.
+Fixes since 7.3.4
+
+1. Degenerate Gaussian Score was repaired so that it runs faster.
