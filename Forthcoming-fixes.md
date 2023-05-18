@@ -1,8 +1,3 @@
-Fixes since 7.3.4
+Fixed since 7.4.0
 
-1. Refactored the Degenerate Gaussian BIC score so that it wraps SEM BIC. (Faster.)
-1. Added new implementations of ICA-LiNGAM and ICA-LiNG-D.
-1. Reorganized and fixed Javadoc documentation for the search package in Tetrad. This involved general code cleanup, removing unused classes, fleshing out documentation, and repackaging. All scores are now in the edu.cmu.tetrad.search.score package and all tests are now in the edu.cmu.tetrad.search.test package. All utility classes for search are now in the edu.cmu.tetrad.search.utils package. Classes not ready for publication are in the "work_in_progress" package. All documentation for public-facing classes has been updated and is currently at this location:  https://www.phil.cmu.edu/tetrad-javadocs/7.4.0/edu/cmu/tetrad/search/package-summary.html.
-1. The Python and R wrappers ([py-tetrad](https://github.com/cmu-phil/py-tetrad), [rpy-tetrad](https://github.com/cmu-phil/py-tetrad/tree/main/pytetrad/R)) have been updated with the above revisions.
-1. Updated and greatly optimized GRaSP, BOSS, and SP versions are now in the development branch. Knowledge of forbidden and required knowledge is implemented for all of these. For BOSS and SP, processing by knowledge tier is available to increase the number of variables then can be processed for, say, time series data.
-1. Fixed saving and loading for graphs using the JSON format.
+--NONE SO FAR--
