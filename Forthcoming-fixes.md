@@ -1,3 +1,3 @@
 Fixed since 7.4.0
 
---NONE SO FAR--
+1. Added a parameter to BOSS to allow optional inclusion of the BES step.
