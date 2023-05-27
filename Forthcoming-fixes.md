@@ -4,5 +4,11 @@ Fixed since 7.4.0
 1. Added a method in Paths to calculate the maximal cliques in a graph using the Brom-Kerbosch algorithm.
 1. Cleaned up PC, CPC, FAS, PcCommon, and other related classes in the search and algcomparison packages. Their parameters are slightly different now, so please pay attention to the new ones when using them.
 1. Removed PcMax and added a parameter in PC to use the Max-P heuristic for orient colliders.
-1. For PC, setting 'maxP' as defaulting to false, 'stable' to false, and 'prevent cycles' to false.
+1. Adjusted hyperparameters for PC, CPC, FAS, and their defaults. Please see the code and interfaces.
 1. Changed 'aggressively prevent cycles' to 'meekPreventCycles' throughout the code.
+1. Coded up a new IOD pooled independence test and an FCI-IOD wrapper for it that takes a list of datasets with overlapping variables and generates an FCI graph for them that pools independence tests for X _||_ Y | Z for all datasets containing the variables X, Y and all of Z, using the Fisher p-value pooling method.
+1. Moved the IOD independence test from the work_in_progress to the search package.
+1. Linked to the search Javadocs from the Java interface manual.
+1. Coded up a new method for running processes with a popup "Stop" button that doesn't call the deprecated Thread.stop(). This was broken on Windows but is now working on all platforms.
+1. Added a graph tool to strip null edges from graphs that have been included in graphs by the bootstrapping API. This is to allow bootstrapping graphs to be estimated.
+
