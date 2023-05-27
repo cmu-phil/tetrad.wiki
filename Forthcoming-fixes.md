@@ -12,4 +12,5 @@ Fixed since 7.4.0
 1. Coded up a new method for running processes with a popup "Stop" button that doesn't call the deprecated Thread.stop(). This was broken on Windows but is now working on all platforms.
 1. Added a graph tool to strip null edges from graphs that have been included in graphs by the bootstrapping API. This is to allow bootstrapping graphs to be estimated.
 1. Added 'copy coefficient matrix' and 'copy error covariance matrix' menu items to SEM IM editor and SEM Estimator Editor.
+1. Changed the sets of "should be independent" (Markov check) and "should be dependent" (Faithfulness check) facts in the Markov Checker. For the Markov check X _||_ Y | parents(X) is listed for dsep(X, Y | parents(X)), and for the Faithfulness check X ~_||_ Y | parents(X) is listed for dconn(X, Y | parents(X).
 
