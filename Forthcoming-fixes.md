@@ -11,4 +11,5 @@ Fixed since 7.4.0
 1. Linked to the search Javadocs from the Java interface manual.
 1. Coded up a new method for running processes with a popup "Stop" button that doesn't call the deprecated Thread.stop(). This was broken on Windows but is now working on all platforms.
 1. Added a graph tool to strip null edges from graphs that have been included in graphs by the bootstrapping API. This is to allow bootstrapping graphs to be estimated.
+1. Added 'copy coefficient matrix' and 'copy error covariance matrix' menu items to SEM IM editor and SEM Estimator Editor.
 
