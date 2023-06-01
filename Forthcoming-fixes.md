@@ -9,7 +9,7 @@ Updates since 7.4.0
 1. Coded up a new IOD pooled independence test and an FCI-IOD wrapper for it that takes a list of datasets with overlapping variables and generates an FCI graph for them that pools independence tests for X _||_ Y | Z for all datasets containing the variables X, Y and all of Z, using the Fisher p-value pooling method.
 1. Moved the IOD independence test from the work_in_progress to the search package.
 1. Linked to the search Javadocs from the Java interface manual.
-1. Coded up a new method for running processes with a popup "Stop" button that doesn't call the deprecated Thread.stop(). This was broken on Windows but is now working on all platforms.
+1. Coded up a new method for running processes with a popup "Stop" button that doesn't call the deprecated Thread.stop(). The "Stop" button was broken on Windows but now works on all platforms.
 1. Added a graph tool to strip null edges from graphs included in graphs by the bootstrapping API. This is to allow bootstrapping graphs to be estimated.
 1. Added 'copy coefficient matrix' and 'copy error covariance matrix' menu items to SEM IM editor and SEM Estimator Editor.
 1. Changed the sets of "should be independent" (Markov check) and "should be dependent" (Faithfulness check) facts in the Markov Checker. For the Markov check X _||_ Y | parents(X) is listed for dsep(X, Y | parents(X)), and for the Faithfulness check X ~_||_ Y | parents(X) is listed for dconn(X, Y | parents(X).
