@@ -6,7 +6,7 @@ Updates since 7.4.0
 1. Removed PcMax and added a parameter in PC to use the Max-P heuristic for orient colliders.
 1. Adjusted hyperparameters for PC, CPC, FAS, and their defaults. Please see the code and interfaces.
 1. Changed 'aggressively prevent cycles' to 'meekPreventCycles' throughout the code.
-1. Coded up a new IOD pooled independence test and an FCI-IOD wrapper for it that takes a list of datasets with overlapping variables and generates an FCI graph for them that pools independence tests for X _||_ Y | Z for all datasets containing the variables X, Y and all of Z, using the Fisher p-value pooling method.
+1. Coded up a new Integration of Overlapping Datasets (IOD) pooled independence test and an FCI-IOD wrapper for it that takes a list of datasets with overlapping variables and generates an FCI graph for them that pools independence tests for X _||_ Y | Z for all datasets containing the variables X, Y and all of Z, using the Fisher p-value pooling method.
 1. Moved the IOD independence test from the work_in_progress to the search package.
 1. Linked to the search Javadocs from the Java interface manual.
 1. Coded up a new method for running processes with a popup "Stop" button that doesn't call the deprecated Thread.stop(). The "Stop" button was broken on Windows but now works on all platforms.
