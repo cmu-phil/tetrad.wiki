@@ -2,7 +2,7 @@ Fixed since 7.4.0
 
 1. Added a parameter to BOSS to permit optional inclusion of the BES step.
 1. Added a method in Paths to calculate the maximal cliques in a graph using the Brom-Kerbosch algorithm.
-1. Cleaned up PC, CPC, FAS, PcCommon, and other related classes in the search and algcomparison packages. Their parameters are slightly different now, so please pay attention to the new ones when using them.
+1. Cleaned up PC, CPC, FAS, PcCommon, and other related classes in the search and algcomparison packages. Their parameters are slightly different now, so please consider the new ones when using them.
 1. Removed PcMax and added a parameter in PC to use the Max-P heuristic for orient colliders.
 1. Adjusted hyperparameters for PC, CPC, FAS, and their defaults. Please see the code and interfaces.
 1. Changed 'aggressively prevent cycles' to 'meekPreventCycles' throughout the code.
@@ -10,7 +10,8 @@ Fixed since 7.4.0
 1. Moved the IOD independence test from the work_in_progress to the search package.
 1. Linked to the search Javadocs from the Java interface manual.
 1. Coded up a new method for running processes with a popup "Stop" button that doesn't call the deprecated Thread.stop(). This was broken on Windows but is now working on all platforms.
-1. Added a graph tool to strip null edges from graphs that have been included in graphs by the bootstrapping API. This is to allow bootstrapping graphs to be estimated.
+1. Added a graph tool to strip null edges from graphs included in graphs by the bootstrapping API. This is to allow bootstrapping graphs to be estimated.
 1. Added 'copy coefficient matrix' and 'copy error covariance matrix' menu items to SEM IM editor and SEM Estimator Editor.
 1. Changed the sets of "should be independent" (Markov check) and "should be dependent" (Faithfulness check) facts in the Markov Checker. For the Markov check X _||_ Y | parents(X) is listed for dsep(X, Y | parents(X)), and for the Faithfulness check X ~_||_ Y | parents(X) is listed for dconn(X, Y | parents(X).
+1. Changed "d-separation" and "d-connection" to "m-separation" and "m-connection" throughout the codebase to emphasize the fact that d-separation is m-separation restricted to the case of DAGs.
 
