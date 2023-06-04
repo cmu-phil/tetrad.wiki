@@ -7,19 +7,19 @@ Some interesting background that might help you understand:
 * The abbreviation "JDK" stands for "Java Development Kit" and includes a JRE ("Java Runtime Environment"). 
 * Installing a JDK ("Java Development Kit") will install Java on your machine.
 * Java JDKs are offered by various companies--Oracle, Amazon ("Corretto"), Adoptium ["Eclipse Tumerin"), Microsoft, IBM, Redhat, etc.
-* Version number for Java may include different integers separated by periods, indicating subversions--e.g., 9.1, 9.1.2, etc.; the "major version" is the first number in this period-separated list--for these examples, "9". For 11.3.2, the major version would be "11".
+* Version number for Java may include different integers separated by periods, indicating subversions--e.g., 9.1, 9.1.2, etc.; the "major version" is the first number in this period-separated list--for these examples, "11". For 11.3.2, the major version would be "11".
 * Major versions for Java range start at 8 (also called "1.8") and go up to 17 or 20. Earlier versions of Java are no longer available.
 * You might have Mac, Windows machine, or a Linux machine; the installation instructions will differ depending on your operating system.
 
-### You must have (or install) a major version 9 or higher for Tetrad.
+### You must have (or install) a major version 11 or higher for Tetrad.
 
-### You may already have a JDK installed on your machine from one of these companies with a major version of 9 or higher, in which case you only need to do a further installation if you want to update your Java anyway.
+### You may already have a JDK installed on your machine from one of these companies with a major version of 11 or higher; in this case, you only need to do a further installation if you want to update your Java.
 
-For instance, you may want the latest Java to make sure the latest issues have been fixed.
+For instance, you may want the latest Java to ensure the latest issues are fixed.
 
 So...
 
-### First, check the version to see if you already have Java with a major version greater than or equal to 9
+### First, check the version to see if you already have Java with a major version greater than or equal to 11
 
 Open a [Terminal window on Mac](https://support.apple.com/guide/terminal/open-or-quit-terminal-apd5265185d-f365-44cb-8b09-71a064a42125/mac#:~:text=Terminal%20for%20me-,Open%20Terminal,%2C%20then%20double%2Dclick%20Terminal.) or [Linux](https://www.makeuseof.com/how-to-open-terminal-in-linux/#:~:text=Use%20Keyboard%20Shortcuts%20to%20Open,use%20on%20your%20Linux%20desktop.) or a [Command prompt on Windows](https://www.howtogeek.com/235101/10-ways-to-open-the-command-prompt-in-windows-10/).
 
