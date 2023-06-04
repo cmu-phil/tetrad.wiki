@@ -18,4 +18,5 @@ Updates since 7.4.0
 1. Changed "d-separation" and "d-connection" to "m-separation" and "m-connection" throughout the codebase to emphasize the fact that d-separation is m-separation restricted to the case of DAGs.
 1. Fixed problem preventing GRaSP-FCI from using m-separation to analyze an input graph. (The sample size method was being accessed, though not used.)
 1. Put the legal PAG check in the interface inside of a watch block so that it can be canceled for large graphs.
+1. Added BES option to BFCI.
 
