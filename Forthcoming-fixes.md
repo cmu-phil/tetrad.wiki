@@ -1,6 +1,7 @@
 Updates since 7.4.0
 
 1. Added a parameter to BOSS to permit optional inclusion of the BES step.
+1. Added BES option to BFCI.
 1. Added a method in Paths to calculate the maximal cliques in a graph using the Brom-Kerbosch algorithm.
 1. Cleaned up PC, CPC, FAS, PcCommon, and other related classes in the search and algcomparison packages. Their parameters are slightly different now, so please consider the new ones when using them.
 1. Removed PcMax and added a parameter in PC to use the Max-P heuristic for orient colliders.
@@ -18,5 +19,5 @@ Updates since 7.4.0
 1. Changed "d-separation" and "d-connection" to "m-separation" and "m-connection" throughout the codebase to emphasize the fact that d-separation is m-separation restricted to the case of DAGs.
 1. Fixed problem preventing GRaSP-FCI from using m-separation to analyze an input graph. (The sample size method was being accessed, though not used.)
 1. Put the legal PAG check in the interface inside of a watch block so that it can be canceled for large graphs.
-1. Added BES option to BFCI.
+
 
