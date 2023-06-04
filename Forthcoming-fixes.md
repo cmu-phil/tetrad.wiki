@@ -1,5 +1,6 @@
 Updates since 7.4.0
 
+1. Increased the minimum version of the Java JDK needed for Tetrad to 11, based on features and end-of-life specifications.
 1. Added a parameter to BOSS to permit optional inclusion of the BES step.
 1. Added BES option to BFCI.
 1. Added a method in Paths to calculate the maximal cliques in a graph using the Brom-Kerbosch algorithm.
@@ -13,8 +14,8 @@ Updates since 7.4.0
 1. Coded up a new method for running processes with a popup "Stop" button that doesn't call the deprecated Thread.stop(). The "Stop" button was broken on Windows but now works on all platforms.
 1. Added a graph tool to strip null edges from graphs included in graphs by the bootstrapping API. This is to allow bootstrapping graphs to be estimated.
 1. Added 'copy coefficient matrix' and 'copy error covariance matrix' menu items to SEM IM editor and SEM Estimator Editor.
-1. Changed the sets of "should be independent" (Markov check) and "should be dependent" (Faithfulness check) facts in the Markov Checker. For the Markov check X _||_ Y | parents(X) is listed for dsep(X, Y | parents(X)), and for the Faithfulness check X ~_||_ Y | parents(X) is listed for dconn(X, Y | parents(X).
-1. Relabeled tabs in Markov check to "Check Local Markov" and "Check Local Faithfulness".
+1. Changed the sets of "should be independent" (Markov check) and "should be dependent" (Faithfulness check) facts in the Markov Checker. For the Markov check X _||_ Y | parents(X) is listed for dsep(X, Y | parents(X)), and for the Faithfulness check, X ~_||_ Y | parents(X) is listed for dconn(X, Y | parents(X).
+1. Relabeled tabs in Markov check to "Check Local Markov" and "Check Local Faithfulness."
 1. Added a Kolmogorov-Smirnov check of uniformity for p-values in the Markov checker. For the "Check Local Markov" tab, if the test yields p-values, this should register as Uniform (p > alpha) for good results.
 1. Changed "d-separation" and "d-connection" to "m-separation" and "m-connection" throughout the codebase to emphasize the fact that d-separation is m-separation restricted to the case of DAGs.
 1. Fixed problem preventing GRaSP-FCI from using m-separation to analyze an input graph. (The sample size method was being accessed, though not used.)
