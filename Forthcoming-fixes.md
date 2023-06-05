@@ -2,6 +2,7 @@ Updates since 7.4.0
 
 1. Increased the minimum version of the Java JDK needed for Tetrad to 11, based on features and end-of-life specifications.
 1. Added a parameter to BOSS to permit optional inclusion of the BES step.
+1. Fixed some unit tests for the data loader that were failing on Windows; now, all tests pass on all platforms.
 1. Added BES option to BFCI.
 1. Added a method in Paths to calculate the maximal cliques in a graph using the Brom-Kerbosch algorithm.
 1. Cleaned up PC, CPC, FAS, PcCommon, and other related classes in the search and algcomparison packages. Their parameters are slightly different now, so please consider the new ones when using them.
