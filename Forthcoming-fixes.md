@@ -17,6 +17,7 @@ Updates since 7.4.0
 1. Added 'copy coefficient matrix' and 'copy error covariance matrix' menu items to SEM IM editor and SEM Estimator Editor.
 1. Changed the sets of "should be independent" (Markov check) and "should be dependent" (Faithfulness check) facts in the Markov Checker. For the Markov check X _||_ Y | parents(X) is listed for dsep(X, Y | parents(X)), and for the Faithfulness check, X ~_||_ Y | parents(X) is listed for dconn(X, Y | parents(X).
 1. Relabeled tabs in Markov check to "Check Local Markov" and "Check Local Faithfulness."
+1. Extracted a Python-accessible model for the Markov check in the search package and refactored the interface to use it.
 1. Added a Help button to the Markov check that gives instructions for how to use the tool.
 1. Added a Kolmogorov-Smirnov check of uniformity for p-values in the Markov checker. For the "Check Local Markov" tab, if the test yields p-values, this should register as Uniform (p > alpha) for good results.
 1. Changed "d-separation" and "d-connection" to "m-separation" and "m-connection" throughout the codebase to emphasize the fact that d-separation is m-separation restricted to the case of DAGs.
