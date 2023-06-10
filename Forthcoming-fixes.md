@@ -25,5 +25,6 @@ Updates since 7.4.0
 1. Fixed problem preventing GRaSP-FCI from using m-separation to analyze an input graph. (The sample size method was being accessed, though not used.)
 1. Put the legal PAG check in the interface inside of a watch block so that it can be canceled for large graphs.
 1. Changed name of IndTestMsep to MsepTest.
+1. Added parameters to GRaSP and BOSS to disallow randomness inside the algorithm. Allowing randomness helps these algorithms avoid local optima, but the user may wish to prioritize consistent answers for the algorithms.
 
 
