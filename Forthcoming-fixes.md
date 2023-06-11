@@ -26,5 +26,7 @@ Updates since 7.4.0
 1. Put the legal PAG check in the interface inside of a watch block so that it can be canceled for large graphs.
 1. Changed name of IndTestMsep to MsepTest.
 1. Added parameters to GRaSP and BOSS to disallow randomness inside the algorithm. Allowing randomness helps these algorithms avoid local optima, but the user may wish to prioritize consistent answers for the algorithms.
+1. Replaced Markov blanket calculations in GraphUtils with a calculation that works for DAGs, CPDAGs, MAGs, and PAGs. 
+1. Added an option in the Markov Checker to display independence results for Ind(X, Y | MB(X)).
 
 
