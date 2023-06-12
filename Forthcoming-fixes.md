@@ -31,5 +31,6 @@ Updates since 7.4.0
 1. Generalized the markovBlanketDag method in GraphUtils to markovBlanketGraph, so that it gives the subgraph over {X} U MB(X) for any DAG, CPDAG, MAG, or PAG.
 1. Fixed the displayed error for the case where you erroneously try to do bootrapping on a covariance matrix.
 1. Cleaned up the graph comparison API. (There were two such methods; collapsed these into one.)
+1. Fixed a null pointer bug in the Edgewise Comparison for the case were you compared a PAG to the true DAG with latents.
 
 
