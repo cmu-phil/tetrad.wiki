@@ -30,5 +30,6 @@ Updates since 7.4.0
 1. Added an option in the Markov Checker to display independence results for Ind(X, Y | MB(X)).
 1. Generalized the markovBlanketDag method in GraphUtils to markovBlanketGraph, so that it gives the subgraph over {X} U MB(X) for any DAG, CPDAG, MAG, or PAG.
 1. Fixed the displayed error for the case where you erroneously try to do bootrapping on a covariance matrix.
+1. Cleaned up the graph comparison API. (There were two such methods; collapsed these into one.)
 
 
