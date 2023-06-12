@@ -33,5 +33,6 @@ Updates since 7.4.0
 1. Cleaned up the graph comparison API. (There were two such methods; collapsed these into one.)
 1. Fixed a null pointer bug in the Edgewise Comparison for the case where you compared a PAG to the true DAG with latents.
 1. Noticed that, for some reason, GRaSP-FCI and BFCI are generally producing graphs judged as legal PAGS by the legal PAG checker for standard linear Gaussian simulations of a sensible size. It's unclear what the reason for this is. Using the Edgewise Comparison, it's clear that the adjacencies for these PAGs are generally correct now, though some orientations are incorrect.
+1. Fixed bugs preventing simple time series from being simulated.
 
 
