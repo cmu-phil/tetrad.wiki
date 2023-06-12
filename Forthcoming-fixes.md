@@ -32,5 +32,6 @@ Updates since 7.4.0
 1. Fixed the displayed error for the case where you erroneously try to do bootrapping on a covariance matrix.
 1. Cleaned up the graph comparison API. (There were two such methods; collapsed these into one.)
 1. Fixed a null pointer bug in the Edgewise Comparison for the case were you compared a PAG to the true DAG with latents.
+1. Noticed that for some reason GRaSP-FCI and BFCI are generally producing graphs that are judged as legal PAGS by the legal PAG checker, for standard linear Gaussian simulations of sensible size. It's unclear what the reason for this is. Using the Edgewise Comparison, it's clear that the adjacencies for these PAGs are generally correct now, though some orientations are incorrect.
 
 
