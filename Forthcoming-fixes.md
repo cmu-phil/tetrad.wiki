@@ -20,7 +20,7 @@ Updates since 7.4.0
 1. Extracted a Python-accessible model for the Markov check in the search package and refactored the interface to use it.
 1. Added a Help button to the Markov check that gives instructions for how to use the tool.
 1. Added a Kolmogorov-Smirnov check of uniformity for p-values in the Markov checker. For the "Check Local Markov" tab, if the test yields p-values, this should register as Uniform (p > alpha) for good results.
-1. Added the Markov Adequacy Score to the the Markov Check and to the Markov Check Editor, which is zero if non-Markov and the faction of dependent tests under the m-connected condition otherwise (to give a sense of how faithful the graph is to the distribution).
+1. Added the Markov Adequacy Score to the Markov Check and to the Markov Check Editor, which is zero if non-Markov and the faction of dependent tests under the m-connected condition otherwise (to give a sense of how faithful the graph is to the distribution).
 1. Changed "d-separation" and "d-connection" to "m-separation" and "m-connection" throughout the codebase to emphasize the fact that d-separation is m-separation restricted to the case of DAGs.
 1. Fixed problem preventing GRaSP-FCI from using m-separation to analyze an input graph. (The sample size method was being accessed, though not used.)
 1. Put the legal PAG check in the interface inside of a watch block so that it can be canceled for large graphs.
@@ -29,9 +29,9 @@ Updates since 7.4.0
 1. Replaced Markov blanket calculations in GraphUtils with a calculation that works for DAGs, CPDAGs, MAGs, and PAGs. 
 1. Added an option in the Markov Checker to display independence results for Ind(X, Y | MB(X)).
 1. Generalized the markovBlanketDag method in GraphUtils to markovBlanketGraph, so that it gives the subgraph over {X} U MB(X) for any DAG, CPDAG, MAG, or PAG.
-1. Fixed the displayed error for the case where you erroneously try to do bootrapping on a covariance matrix.
+1. Fixed the displayed error for the case where you erroneously try to do bootstrapping on a covariance matrix.
 1. Cleaned up the graph comparison API. (There were two such methods; collapsed these into one.)
-1. Fixed a null pointer bug in the Edgewise Comparison for the case were you compared a PAG to the true DAG with latents.
-1. Noticed that for some reason GRaSP-FCI and BFCI are generally producing graphs that are judged as legal PAGS by the legal PAG checker, for standard linear Gaussian simulations of sensible size. It's unclear what the reason for this is. Using the Edgewise Comparison, it's clear that the adjacencies for these PAGs are generally correct now, though some orientations are incorrect.
+1. Fixed a null pointer bug in the Edgewise Comparison for the case where you compared a PAG to the true DAG with latents.
+1. Noticed that, for some reason, GRaSP-FCI and BFCI are generally producing graphs judged as legal PAGS by the legal PAG checker for standard linear Gaussian simulations of a sensible size. It's unclear what the reason for this is. Using the Edgewise Comparison, it's clear that the adjacencies for these PAGs are generally correct now, though some orientations are incorrect.
 
 
