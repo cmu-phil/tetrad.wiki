@@ -35,5 +35,6 @@ Updates since 7.4.0
 1. Noticed that, for some reason, GRaSP-FCI and BFCI are generally producing graphs judged as legal PAGS by the legal PAG checker for standard linear Gaussian simulations of a sensible size. It's unclear what the reason for this is. Using the Edgewise Comparison, it's clear that the adjacencies for these PAGs are generally correct now, though some orientations are incorrect.
 1. Fixed bugs preventing simple time series from being simulated.
 1. Added Bollen and Ting reference for Wishart and Delta tetrad tests to the manual (for BPC, FOFC, FTFC).
+1. Added a knowledge layout in the Layout menus. Tiers for variables need to be indicated in the variable names as "X", e.g., for the last tier and, e.g. "X:1" for the next to last tier, etc.
 
 
