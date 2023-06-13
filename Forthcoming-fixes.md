@@ -36,5 +36,7 @@ Updates since 7.4.0
 1. Fixed bugs preventing simple time series from being simulated.
 1. Added Bollen and Ting reference for Wishart and Delta tetrad tests to the manual (for BPC, FOFC, FTFC).
 1. Added a knowledge layout by knowledge indices in the Layout menus. Tiers for variables need to be indicated in the variable names as "X" e.g. for the last tier and e.g. "X:1" for the nest to last tier, etc.
+1. Fixed some issues with knowledge for BFCI, GRaSP-FCI, and BFCI.
+1. Turned stable FAS back on.
 
 
