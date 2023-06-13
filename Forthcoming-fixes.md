@@ -32,12 +32,13 @@ Updates since 7.4.0
 1. Fixed the displayed error for the case where you erroneously try to do bootstrapping on a covariance matrix.
 1. Cleaned up the graph comparison API. (There were two such methods; collapsed these into one.)
 1. Fixed a null pointer bug in the Edgewise Comparison for the case where you compared a PAG to the true DAG with latents.
-1. Noticed that, for some reason, GRaSP-FCI and BFCI are generally producing graphs judged as legal PAGS by the legal PAG checker for standard linear Gaussian simulations of a sensible size. It's unclear what the reason for this is. Using the Edgewise Comparison, it's clear that the adjacencies for these PAGs are generally correct now, though some orientations are incorrect.
+1. I Noticed that, for some reason, GRaSP-FCI and BFCI are generally producing graphs judged as legal PAGS by the legal PAG checker for standard linear Gaussian simulations of a suitable size. It needs to be clarified what the reason for this is. Using the Edgewise Comparison, it's clear that the adjacencies for these PAGs are generally correct now, though some orientations are incorrect.
 1. Fixed bugs preventing simple time series from being simulated.
-1. Added Bollen and Ting reference for Wishart and Delta tetrad tests to the manual (for BPC, FOFC, FTFC).
-1. Added a knowledge layout by knowledge indices in the Layout menus. Tiers for variables need to be indicated in the variable names as "X" e.g. for the last tier and e.g. "X:1" for the nest to last tier, etc.
+1. Added Bollen and Ting reference for Wishart and Delta tetrad tests to the manual (for BPC, FOFC, and FTFC).
+1. Added a knowledge layout by knowledge indices in the Layout menus. Tiers for variables need to be indicated in the variable names as "X," e.g., for the last tier, and, e.g., "X:1" for the next to last tier, etc.
 1. Fixed some issues with knowledge for BFCI, GRaSP-FCI, and BFCI.
 1. Turned stable FAS back on.
 1. Allowed control-click to substitute for right-click for graph workbench to accommodate Mac Magic Mouse.
+1. Fixed the code so that if a search uses knowledge with more than one tier, a knowledge layout is used based on the knowledge given.
 
 
