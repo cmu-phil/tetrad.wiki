@@ -38,5 +38,6 @@ Updates since 7.4.0
 1. Added a knowledge layout by knowledge indices in the Layout menus. Tiers for variables need to be indicated in the variable names as "X" e.g. for the last tier and e.g. "X:1" for the nest to last tier, etc.
 1. Fixed some issues with knowledge for BFCI, GRaSP-FCI, and BFCI.
 1. Turned stable FAS back on.
+1. Allowed control-click to substitute for right-click for graph workbench to accommodate Mac Magic Mouse.
 
 
