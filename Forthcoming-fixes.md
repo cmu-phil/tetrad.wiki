@@ -39,6 +39,8 @@ Updates since 7.4.0
 1. Fixed some issues with knowledge for BFCI, GRaSP-FCI, and BFCI.
 1. Turned stable FAS back on.
 1. Allowed control-click to substitute for right-click for graph workbench to accommodate Mac Magic Mouse.
-1. Fixed the code so that if a search uses knowledge with more than one tier, a knowledge layout is used based on the knowledge given.
+1. Fixed the code so that if a search uses knowledge with more than one tier, a knowledge layout is used based indices of variables ("X", "X:1", "X:2", etc.
+1. Made knowledge layout work (not from knowledge indices) in the Search box.
+1. Refactored GFCI, BFCI, GRaSP-FCI to make the code more modular.
 
 
