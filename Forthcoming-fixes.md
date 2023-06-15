@@ -42,5 +42,6 @@ Updates since 7.4.0
 1. Fixed the code so that if a search uses knowledge with more than one tier, a knowledge layout is used based indices of variables ("X", "X:1", "X:2", etc.
 1. Made knowledge layout work (not from knowledge indices) in the Search box.
 1. Refactored GFCI, BFCI, GRaSP-FCI to make the code more modular.
+1. Fixed node hashcode and equality methods to look at names of nodes rather than node objects.
 
 
