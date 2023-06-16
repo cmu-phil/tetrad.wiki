@@ -46,6 +46,8 @@ Updates since 7.4.0
 1. Revised the hashCode and equals methods for the node classes to forgo testing object identity and instead always test for equality of names. This fixes some issues and is no longer slow.
 1. Fixed bug in Knowledge editor where if you loaded knowledge with more than 3 tiers, only 3 would be displayed.
 1. Added a hashcode method for DiscreteVariable to return the hashcode of the variable's name (as with the other variable types).
+1. Cleaned up equals method for Edge to use node hashcodes.
+1. Removed the NodeEquality class and removed all references to it in the project.
 
 
 
