@@ -43,7 +43,7 @@ Updates since 7.4.0
 1. Made knowledge layout work (not from knowledge indices) in the Search box.
 1. Refactored GFCI, BFCI, GRaSP-FCI to make the code more modular.
 1. Fixed node hashcode and equality methods to look at names of nodes rather than node objects.
-1. Revised the hashCode and equals methods for the node classes to forgo testing object identity and instead always test for equality of names, to fix a problem of getting slightly different answers using the same search from the same covariance matrix loaded in two different Data boxes.
+1. Revised the hashCode and equals methods for the node classes to forgo testing object identity and instead always test for equality of names. This fixes some issues and is apparently no longer slow.
 1. Fixed bug in Knowledge editor where if you loaded knowledge with more than 3 tiers only 3 would be displayed.
 
 
