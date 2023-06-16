@@ -43,7 +43,7 @@ Updates since 7.4.0
 1. Made knowledge layout work (not from knowledge indices) in the Search box.
 1. Refactored GFCI, BFCI, GRaSP-FCI to make the code more modular.
 1. Fixed node hashcode and equality methods to look at names of nodes rather than node objects.
-1. Fixed reported slight incompatibility between the Java Tetrad interface and causal-cmd for loaded covariance matrices. The bug was as follows. If you loaded a covariance matrix in two Data boxes separately and ran a search, sometimes slightly different graphs would be reported even if the search did not include random elements. This was fixed by revising the hashCode and equals methods for the node classes to test for equality of names.
+1. Fixed reported slight incompatibility between the Java Tetrad interface and causal-cmd for loaded covariance matrices. The bug was as follows. If you loaded a covariance matrix in two Data boxes separately and ran a search, sometimes slightly different graphs would be reported even if the search did not include random elements. This was fixed by revising the hashCode and equals methods for the node classes to forgo testing object identity and instead always test for equality of names.
 1. Fixed bug in Knowledge editor where if you loaded knowledge with more than 3 tiers only 3 would be displayed.
 
 
