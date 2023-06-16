@@ -48,6 +48,7 @@ Updates since 7.4.0
 1. Added a hashcode method for DiscreteVariable to return the hashcode of the variable's name (as with the other variable types).
 1. Cleaned up equals method for Edge to use name equality only and to use node hashcodes.
 1. Removed the NodeEquality class and removed all references to it in the project.
+1. Added a menu to the Java Tetrad interface to allow users to submit suggestions. It contains a clickable link that takes the user to the Tetrad Issues List.
 
 
 
