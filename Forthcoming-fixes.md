@@ -49,6 +49,7 @@ Updates since 7.4.0
 1. Cleaned up equals method for Edge to use name equality only and to use node hashcodes.
 1. Removed the NodeEquality class and removed all references to it in the project.
 1. Added a menu to the Java Tetrad interface to allow users to submit suggestions. It contains a clickable link that takes the user to the Tetrad Issues List.
+1. Moved the dangling IndependenceTest interface into the search package.
 
 
 
