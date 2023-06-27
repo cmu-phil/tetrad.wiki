@@ -51,6 +51,7 @@ Updates since 7.4.0
 1. Added a menu to the Java Tetrad interface to allow users to submit suggestions. It contains a clickable link that takes the user to the Tetrad Issues List.
 1. Moved the dangling IndependenceTest interface into the search package.
 1. Removed the structure prior parameter from Degenerate Gaussian as it was not used.
+1. Turned the test back on to deserialize saved serialization archives to address saving and loading issues with Tetrad sessions.
 
 
 
