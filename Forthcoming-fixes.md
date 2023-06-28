@@ -58,9 +58,8 @@ Updates since 7.4.0
 1. PLANNED Added CompareTwoGraphs in algcomparison to compare two graphs on a list of statistics.
 1. PLANNED: DirectLiNGAM
 1. PLANNED: Additive nonlinear simulation.
-1. PLANNED? DAGMA.
+1. PLANNED: DAGMA.
 1. PLANNED: A gadget to pre-screen data for constant columns, singularities up to depth, etc.
-1. PLANNED: Double-check all of the determinism checks.
 
 
 
