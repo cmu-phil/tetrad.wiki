@@ -54,7 +54,8 @@ Updates since 7.4.0
 1. Turned the test back on to deserialize saved serialization archives to address saving and loading issues with Tetrad sessions.
 1. Added new serialization archives for tetrad-lib and tetrad-gui for 2023-06-27.
 1. Placed Save... and Save As... actions for sessions in the Tetrad app inside watch blocks to reduce the possibility of session corruption due to prematurely typing control-Q (which Java can't catch).
-1. Added informtive exceptions in places where singularity exceptions are thrown indicating which variables are involved in the singularities.
+1. Added informative exceptions in places where singularity exceptions are thrown, indicating which variables are involved in the singularities.
+1. Added CompareTwoGraphs in algcomparison to compare two graphs on a list of statistics.
 
 
 
