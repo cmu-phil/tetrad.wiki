@@ -1,11 +1,11 @@
-Updates since 7.4.0
+Updates for upcoming 7.5.0
 
-1. Increased the minimum version of the Java JDK needed for Tetrad to 11, based on features and end-of-life specifications.
+1. Decreasing the minimum version needed for Tetrad to 1.8, so long as it is compiled under Corretto 1.8.
 1. Added a parameter to BOSS to permit optional inclusion of the BES step.
 1. Fixed some unit tests for the data loader that were failing on Windows; now, all tests pass on all platforms.
 1. Added BES option to BFCI.
 1. Added a method in Paths to calculate the maximal cliques in a graph using the Brom-Kerbosch algorithm.
-1. Cleaned up PC, CPC, FAS, PcCommon, and other related classes in the search and algcomparison packages. Their parameters are slightly different now, so please consider the new ones when using them.
+1. Cleaned up PC, CPC, FAS, PcCommon, and other related classes in the search and algcomparison packages. Their parameters are slightly different now.
 1. Removed PcMax and added a parameter in PC to use the Max-P heuristic for orient colliders.
 1. Adjusted hyperparameters for PC, CPC, FAS, and their defaults. Please see the code and interfaces.
 1. Changed 'aggressively prevent cycles' to 'meekPreventCycles' throughout the code.
@@ -22,7 +22,7 @@ Updates since 7.4.0
 1. Added a Kolmogorov-Smirnov check of uniformity for p-values in the Markov checker. For the "Check Local Markov" tab, if the test yields p-values, this should register as Uniform (p > alpha) for good results.
 1. Added the Markov Adequacy Score to the Markov Check and to the Markov Check Editor, which is zero if non-Markov and the faction of dependent tests under the m-connected condition otherwise (to give a sense of how faithful the graph is to the distribution).
 1. Changed "d-separation" and "d-connection" to "m-separation" and "m-connection" throughout the codebase to emphasize the fact that d-separation is m-separation restricted to the case of DAGs.
-1. Fixed problem preventing GRaSP-FCI from using m-separation to analyze an input graph. (The sample size method was being accessed, though not used.)
+1. Fixed problem preventing GRaSP-FCI from using m-separation to analyze an input graph.\
 1. Put the legal PAG check in the interface inside of a watch block so that it can be canceled for large graphs.
 1. Changed name of IndTestMsep to MsepTest.
 1. Added parameters to GRaSP and BOSS to disallow randomness inside the algorithm. Allowing randomness helps these algorithms avoid local optima, but the user may wish to prioritize consistent answers for the algorithms.
@@ -43,7 +43,7 @@ Updates since 7.4.0
 1. Made knowledge layout work (not from knowledge indices) in the Search box.
 1. Refactored GFCI, BFCI, and GRaSP-FCI to make the code more modular.
 1. Fixed node hashcode and equality methods to look at the names of nodes rather than node objects.
-1. Revised the hashCode and equals methods for the node classes to forgo testing object identity and instead always test for equality of names. This fixes some issues and is no longer slow.
+1. Revised the hashCode and equals methods for the node classes to forgo testing object identity and instead always test for equality of names.
 1. Fixed bug in Knowledge editor where if you loaded knowledge with more than 3 tiers, only 3 would be displayed.
 1. Added a hashcode method for DiscreteVariable to return the hashcode of the variable's name (as with the other variable types).
 1. Cleaned up equals method for Edge to use name equality only and to use node hashcodes.
