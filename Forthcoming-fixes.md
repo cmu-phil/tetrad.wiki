@@ -60,6 +60,7 @@ Updates for upcoming 7.5.0
 1. Added a new algorithm, DirectLingam. This algorithm, like IcaLingam and the pairwise orientation rules, addresses the linear, non-Gaussian case. Reference: Shimizu, S., Inazumi, T., Sogawa, Y., Hyvarinen, A., Kawahara, Y., Washio, T., ... & Hoyer, P. (2011). DirectLiNGAM: A direct method for learning a linear non-Gaussian structural equation model. Journal of Machine Learning Research-JMLR, 12(Apr), 1225-1248.
 1. PLANNED: Additive nonlinear simulation.
 1. PLANNED: DAGMA.
+1. PLANNED: Add a dynamic plot matrix of scatterplots and histograms.
 
 
 
