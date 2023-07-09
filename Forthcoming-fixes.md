@@ -1,10 +1,30 @@
 Updates for upcoming 7.5.0
 
-HIGHLIGHTS
-A. 
-A. 
+Algorithm highlights:
+* Added an implementation of DirectLiNGAM.'
+* Added an additive nonlinear simulation method.
+* Improved interface for PC, CPC, FAS, and other related classes. 
+* Generalized the Markov blanket methods to be compatible across graph types.
+* Added Integration of Overlapping Datasets (IOD) as a pooled independence test that can be used in, say, FCI.
 
+Interface highlights: 
+* Added a new Markov checker accessible from both Python and the Java interface.
+* Added a new dialog showing descriptive statistics for entire datasets.
+* Added an interactive plot matrix tool.
+* Added a new popup, compatible cross-platform, to show when processes are being run in the interface.
+* Added a graph manipulation option to strip null edges from bootstrapping graphs.
+* Turned unit test back on to test serialization so that saving and loading will be more stable.
+* Added informative exceptions when nonsingularies are encountered in test and scoring operations.
+* Moved methods to compare two graphs to a more public place in the algcomparison package.
+* Fixed and updated knowledge layouts.
+* Added a new parameter to allow saving of bootstrapped graphs to be turned on.
+* Added tools to copy coefficient matrix copy error covariance matrix' to SEM IM editor and SEM Estimator Editor.
 
+Debugging highlights:
+* Fixed bugs preventing simple time series from being simulated.
+* Fixed a bug in node equality that was causing discrepancies between Causal Command and the Tetrad GUI.
+
+====DETAILS====
 1. Decreasing the minimum version needed for Tetrad to 1.8, so long as it is compiled under Corretto 1.8.
 1. Added a parameter to BOSS to permit optional inclusion of the BES step.
 1. Fixed some unit tests for the data loader that were failing on Windows; now, all tests pass on all platforms.
@@ -27,7 +47,7 @@ A.
 1. Added a Kolmogorov-Smirnov check of uniformity for p-values in the Markov checker. For the "Check Local Markov" tab, if the test yields p-values, this should register as Uniform (p > alpha) for good results.
 1. Added the Markov Adequacy Score to the Markov Check and to the Markov Check Editor, which is zero if non-Markov and the faction of dependent tests under the m-connected condition otherwise (to give a sense of how faithful the graph is to the distribution).
 1. Changed "d-separation" and "d-connection" to "m-separation" and "m-connection" throughout the codebase to emphasize the fact that d-separation is m-separation restricted to the case of DAGs.
-1. Fixed problem preventing GRaSP-FCI from using m-separation to analyze an input graph.\
+1. Fixed problem preventing GRaSP-FCI from using m-separation to analyze an input graph.
 1. Put the legal PAG check in the interface inside of a watch block so that it can be canceled for large graphs.
 1. Changed name of IndTestMsep to MsepTest.
 1. Added parameters to GRaSP and BOSS to disallow randomness inside the algorithm. Allowing randomness helps these algorithms avoid local optima, but the user may wish to prioritize consistent answers for the algorithms.
@@ -37,7 +57,6 @@ A.
 1. Fixed the displayed error for the case where you erroneously try to do bootstrapping on a covariance matrix.
 1. Cleaned up the graph comparison API. (There were two such methods; collapsed these into one.)
 1. Fixed a null pointer bug in the Edgewise Comparison for the case where you compared a PAG to the true DAG with latents.
-1. I Noticed that, for some reason, GRaSP-FCI and BFCI are generally producing graphs judged as legal PAGS by the legal PAG checker for standard linear Gaussian simulations of a suitable size. It needs to be clarified what the reason for this is. Using the Edgewise Comparison, it's clear that the adjacencies for these PAGs are generally correct now, though some orientations are incorrect.
 1. Fixed bugs preventing simple time series from being simulated.
 1. Added Bollen and Ting reference for Wishart and Delta tetrad tests to the manual (for BPC, FOFC, and FTFC). I also added the original Delta test reference to the manual (Bollen 1990).
 1. Added a knowledge layout by knowledge indices in the Layout menus. Tiers for variables need to be indicated in the variable names as "X," e.g., for the last tier, and, e.g., "X:1" for the next to last tier, etc.
