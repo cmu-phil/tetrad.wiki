@@ -16,7 +16,7 @@ Interface highlights:
 * Added informative exceptions when nonsingularies are encountered in test and scoring operations.
 * Moved methods to compare two graphs to a more public place in the algcomparison package.
 * Fixed and updated knowledge layouts.
-* Added a new parameter to allow saving of bootstrapped graphs to be turned on.
+* Added a new parameter to allow saving of bootstrapped graphs to be turned on or off.
 * Added tools to copy coefficient matrix copy error covariance matrix' to SEM IM editor and SEM Estimator Editor.
 
 Debugging highlights:
