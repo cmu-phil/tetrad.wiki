@@ -1,5 +1,10 @@
 Updates for upcoming 7.5.0
 
+HIGHLIGHTS
+A. 
+A. 
+
+
 1. Decreasing the minimum version needed for Tetrad to 1.8, so long as it is compiled under Corretto 1.8.
 1. Added a parameter to BOSS to permit optional inclusion of the BES step.
 1. Fixed some unit tests for the data loader that were failing on Windows; now, all tests pass on all platforms.
@@ -46,7 +51,7 @@ Updates for upcoming 7.5.0
 1. Revised the hashCode and equals methods for the node classes to forgo testing object identity and instead always test for equality of names.
 1. Fixed bug in Knowledge editor where if you loaded knowledge with more than 3 tiers, only 3 would be displayed.
 1. Added a hashcode method for DiscreteVariable to return the hashcode of the variable's name (as with the other variable types).
-1. Cleaned up equals method for Edge to use name equality only and to use node hashcodes.
+1. Cleaned up equals method for Edge to use name equality only and node hashcodes.
 1. Removed the NodeEquality class and all references to it in the project.
 1. Added a menu to the Java Tetrad interface to allow users to submit suggestions. It contains a clickable link that takes the user to the Tetrad Issues List.
 1. Moved the dangling IndependenceTest interface into the search package.
@@ -61,7 +66,7 @@ Updates for upcoming 7.5.0
 1. Added a Plot Matrix tool to the Data box "Tools" menu, replacing the separate Scatter Plot and Histogram tools.
 1. Added an "all sets" option to the Markov checker that can be used for models up to 12 variables.
 1. Revised the descriptive statistic tool in the Data Editor to show descriptive statistics for the entire dataset in a table. Constant columns and an example of a 2-3 variable singular subset of columns are shown at the bottom of the tool if available.
-1. Added a parameter, saveBootstrapGraphs, default to false. If this parameter is set to true, individual bootstrapped graphs will be saved.
+1. Added a parameter, saveBootstrapGraphs, default to false. If this parameter is set to true, individual bootstrapped graphs will be saved. This was to address a, but if a large bootstrapping operation was performed, and the Tetrad session was saved out, the result would be a huge file.
 1. PLANNED: Additive nonlinear simulation.
 
 
