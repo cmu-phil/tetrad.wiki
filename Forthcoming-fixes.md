@@ -1,7 +1,7 @@
 Updates for upcoming 7.5.0
 
 Algorithm highlights:
-* Added an implementation of DirectLiNGAM.'
+* Added an implementation of DirectLiNGAM.
 * Added an additive nonlinear simulation method.
 * Added Integration of Overlapping Datasets (IOD) as a pooled independence test that can be used in, say, FCI.
 * Improved interfaces and code for PC, CPC, FAS, and other related classes. 
