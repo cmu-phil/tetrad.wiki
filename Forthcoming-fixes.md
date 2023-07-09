@@ -89,7 +89,7 @@ Debugging highlights:
 1. Added an "all sets" option to the Markov checker that can be used for models up to 12 variables.
 1. Revised the descriptive statistic tool in the Data Editor to show descriptive statistics for the entire dataset in a table. Constant columns and an example of a 2-3 variable singular subset of columns are shown at the bottom of the tool if available.
 1. Added a parameter, saveBootstrapGraphs, default to false. If this parameter is set to true, individual bootstrapped graphs will be saved. This was to address a, but if a large bootstrapping operation was performed, and the Tetrad session was saved out, the result would be a huge file.
-1. PLANNED: Additive nonlinear simulation.
+1. Added an additive nonlinear simulation.
 
 
 
