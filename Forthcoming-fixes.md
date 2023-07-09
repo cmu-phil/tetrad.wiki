@@ -3,9 +3,9 @@ Updates for upcoming 7.5.0
 Algorithm highlights:
 * Added an implementation of DirectLiNGAM.'
 * Added an additive nonlinear simulation method.
-* Improved interface for PC, CPC, FAS, and other related classes. 
-* Generalized the Markov blanket methods to be compatible across graph types.
 * Added Integration of Overlapping Datasets (IOD) as a pooled independence test that can be used in, say, FCI.
+* Improved interfaces and code for PC, CPC, FAS, and other related classes. 
+* Generalized the Markov blanket methods to be compatible across graph types.
 
 Interface highlights: 
 * Added a new Markov checker accessible from both Python and the Java interface.
@@ -13,7 +13,6 @@ Interface highlights:
 * Added an interactive plot matrix tool.
 * Added a new popup, compatible cross-platform, to show when processes are being run in the interface.
 * Added a graph manipulation option to strip null edges from bootstrapping graphs.
-* Turned unit test back on to test serialization so that saving and loading will be more stable.
 * Added informative exceptions when nonsingularies are encountered in test and scoring operations.
 * Moved methods to compare two graphs to a more public place in the algcomparison package.
 * Fixed and updated knowledge layouts.
@@ -21,8 +20,12 @@ Interface highlights:
 * Added tools to copy coefficient matrix copy error covariance matrix' to SEM IM editor and SEM Estimator Editor.
 
 Debugging highlights:
-* Fixed bugs preventing simple time series from being simulated.
+* Turned unit test back on to test serialization so that saving and loading will be more stable.
 * Fixed a bug in node equality that was causing discrepancies between Causal Command and the Tetrad GUI.
+* Fixed bugs preventing simple time series from being simulated.
+
+
+
 
 ====DETAILS====
 1. Decreasing the minimum version needed for Tetrad to 1.8, so long as it is compiled under Corretto 1.8.
