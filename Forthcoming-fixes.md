@@ -15,7 +15,7 @@ Updates for upcoming 7.5.0
 1. Coded up a new method for running processes with a popup "Stop" button that doesn't call the deprecated Thread.stop(). The "Stop" button was broken on Windows but now works on all platforms.
 1. Added a graph tool to strip null edges from graphs included in graphs by the bootstrapping API. This is to allow bootstrapping graphs to be estimated.
 1. Added 'copy coefficient matrix' and 'copy error covariance matrix' menu items to SEM IM editor and SEM Estimator Editor.
-1. Changed the sets of "should be independent" (Markov check) and "should be dependent" (Faithfulness check) facts in the Markov Checker. For the Markov check X _||_ Y | parents(X) is listed for dsep(X, Y | parents(X)), and for the Faithfulness check, X ~_||_ Y | parents(X) is listed for dconn(X, Y | parents(X).
+1. Changed the sets of "should be independent" (Markov check) and "should be dependent" (Faithfulness check) facts in the Markov Checker. For the Markov check X _||_ Y | parents(X) is listed for dsep(X, Y | parents(X)), and the Faithfulness check, X ~_||_ Y | parents(X) is listed for dconn(X, Y | parents(X).
 1. Relabeled tabs in Markov check to "Check Local Markov" and "Check Local Faithfulness."
 1. Extracted a Python-accessible model for the Markov check in the search package and refactored the interface to use it.
 1. Added a Help button to the Markov check that gives instructions for how to use the tool.
@@ -47,7 +47,7 @@ Updates for upcoming 7.5.0
 1. Fixed bug in Knowledge editor where if you loaded knowledge with more than 3 tiers, only 3 would be displayed.
 1. Added a hashcode method for DiscreteVariable to return the hashcode of the variable's name (as with the other variable types).
 1. Cleaned up equals method for Edge to use name equality only and to use node hashcodes.
-1. Removed the NodeEquality class and removed all references to it in the project.
+1. Removed the NodeEquality class and all references to it in the project.
 1. Added a menu to the Java Tetrad interface to allow users to submit suggestions. It contains a clickable link that takes the user to the Tetrad Issues List.
 1. Moved the dangling IndependenceTest interface into the search package.
 1. Removed the structure prior parameter from Degenerate Gaussian as it was not used.
@@ -59,6 +59,8 @@ Updates for upcoming 7.5.0
 1. Added a printout in the Descriptive Statistics popup to pre-screen data for constant columns and singularities for 2 or 3 variables taken at a time.
 1. Added a new algorithm, DirectLingam. This algorithm, like IcaLingam and the pairwise orientation rules, addresses the linear, non-Gaussian case. Reference: Shimizu, S., Inazumi, T., Sogawa, Y., Hyvarinen, A., Kawahara, Y., Washio, T., ... & Hoyer, P. (2011). DirectLiNGAM: A direct method for learning a linear non-Gaussian structural equation model. Journal of Machine Learning Research-JMLR, 12(Apr), 1225-1248.
 1. Added a Plot Matrix tool to the Data box "Tools" menu, replacing the separate Scatter Plot and Histogram tools.
+1. Added an "all sets" option to the Markov checker that can be used for models up to 12 variables.
+1. Revised the descriptive statistic tool in the Data Editor to show descriptive statistics for the entire dataset in a table. Constant columns and an example of a 2-3 variable singular subset of columns are shown at the bottom of the tool if available.
 1. PLANNED: Additive nonlinear simulation.
 
 
