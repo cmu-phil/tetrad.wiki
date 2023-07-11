@@ -18,6 +18,7 @@ Interface highlights:
 * Moved methods to compare two graphs to the algcomparison package.
 * Added a new parameter to allow saving of bootstrapped graphs to be turned on or off.
 * Added tools to copy coefficient matrix copy error covariance matrix' to SEM IM editor and SEM Estimator Editor.
+* Wrote a paper for the CAWS conference introducing our Python and R interfaces.
 
 Debugging highlights:
 * Turned unit test back on to test serialization so that saving and loading will be more stable.
