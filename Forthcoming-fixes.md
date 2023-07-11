@@ -10,6 +10,7 @@ Algorithm highlights:
 Interface highlights: 
 * Added a new Markov checker accessible from both Python and the Java interface.
 * Added a new dialog showing descriptive statistics for entire datasets.
+* The descriptive statistic dialog also identified constant columns in the data and gives an example of a 2-3 variable singularity if one exists.
 * Added an interactive plot matrix tool.
 * Added a new popup, compatible cross-platform, to show when processes are being run in the interface.
 * Added a graph manipulation option to strip null edges from bootstrapping graphs.
