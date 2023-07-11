@@ -24,6 +24,7 @@ Debugging highlights:
 * Fixed a node equality bug causing discrepancies between Causal Command and the Tetrad GUI.
 * Fixed bugs preventing simple time series from being simulated.
 * Fixed and updated knowledge layouts.
+* Fixed issue with large bootstrapping operations where session sizes would balloon to large sizes because bootstrapped graphs were saved.
 
 
 
