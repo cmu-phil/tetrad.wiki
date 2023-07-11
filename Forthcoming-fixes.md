@@ -8,6 +8,7 @@ Algorithm highlights:
 * Generalized the Markov blanket checker to be compatible across graph types.
 
 Interface highlights: 
+* Added a menu item to the interface to show people how to make suggestions.
 * Added a new Markov checker accessible from both Python and the Java interface.
 * Added a new dialog showing descriptive statistics for entire datasets.
 * The descriptive statistic dialog also identified constant columns in the data and gives an example of a 2-3 variable singularity if one exists.
