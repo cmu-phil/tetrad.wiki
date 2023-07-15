@@ -94,6 +94,7 @@ Debugging highlights:
 1. Added a parameter, saveBootstrapGraphs, default to false. If this parameter is set to true, individual bootstrapped graphs will be saved. This was to address a, but if a large bootstrapping operation was performed, and the Tetrad session was saved out, the result would be a huge file.
 1. Added an additive nonlinear simulation.
 1. Fixed an issue for Knowledge where if you tried to make super large knowledge tiers (for 20,000 variables) FGES would grind to a halt.
+1. Reset knowledge to use tiers numbered 0, 1, 2,... to fix a problem with setting tiered knowledge from R.
 
 
 
