@@ -98,5 +98,7 @@ Debugging highlights:
 1. Reset knowledge to use tiers numbered 0, 1, 2,... to fix a problem with setting tiered knowledge from R.
 1. Added Restricted BOSS, useful for datasets with large numbers of variables. Restricts BOSS to variables anterior to a given list of target variables.
 1. Added an option for calculate covariances on the fly throughout the code. This is useful for datasets with large number of variables with sample sizes that are not too large comparatively.
+1. Updated FGES-MB with a new interface. Now you can select how far concentrically the algorithm searches from the target variables and specify how you'd like the graph to be trimmed, whether no trimming, just to the adjacent of the target, or to the graph over the Markov blankets of the targets with the targets, or to the nodes that have semidirected paths to the targets.
+1. Updated CStaR to use the algcomparison API. Added BOSS and Restricted BOSS as options and revised the parameter lists.
 
 
