@@ -96,7 +96,7 @@ Debugging highlights:
 1. Fixed an issue for Knowledge where if you tried to make super large knowledge tiers (for 20,000 variables) FGES would grind to a halt.
 1. Fixed a bug in Knowledge for 20,000 variables where if you set knowledge only in tiers 1 and 2 some variables would come out in tier 0.
 1. Reset knowledge to use tiers numbered 0, 1, 2,... to fix a problem with setting tiered knowledge from R.
-
-
+1. Added Restricted BOSS, useful for datasets with large numbers of variables. Restricts BOSS to variables anterior to a given list of target variables.
+1. Added an option for calculate covariances on the fly throughout the code. This is useful for datasets with large number of variables with sample sizes that are not too large comparatively.
 
 
