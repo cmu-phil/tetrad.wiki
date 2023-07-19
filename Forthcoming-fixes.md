@@ -103,4 +103,4 @@ Debugging highlights:
 1. Added an option for calculate covariances on the fly throughout the code. This is useful for datasets with large number of variables with sample sizes that are not too large comparatively.
 1. Updated FGES-MB with a new interface. Now you can select how far concentrically the algorithm searches from the target variables and specify how you'd like the graph to be trimmed, whether no trimming, just to the adjacent of the target, or to the graph over the Markov blankets of the targets with the targets, or to the nodes that have semidirected paths to the targets.
 1. Updated CStaR to use the algcomparison API. Added BOSS and Restricted BOSS as options and revised the parameter lists.
-1. Fixed a bug in the ccovariance display where if you deleted a column in the data and tried to display the correlation matrix, an exception would be thrown.
+1. Fixed a bug in the covariance/correlation display where if you deleted a column in the data and tried to display the correlation matrix, an exception would be thrown.
