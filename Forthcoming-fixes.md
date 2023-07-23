@@ -8,7 +8,7 @@ Algorithm highlights:
 * Generalized the Markov blanket checker to be compatible across graph types.
 * Added the Restricted BOSS algorithm, which does an anteriority variable selection and then runs BOSS over that set of variables.
 * Updated FGES-MB with a more up-to-date algorithm and new options.
-* Update CStaR to use the algcomparison API and added BOSS and Restricted BOSS as options for the CPDAG search.
+* Did several updates/revisions of CStaR and added BOSS and Restricted BOSS as options for the CPDAG search.
 
 Interface highlights: 
 * Added a menu item to the interface to show people how to make suggestions.
