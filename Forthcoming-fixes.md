@@ -105,3 +105,5 @@ Debugging highlights:
 1. Updated CStaR to use the algcomparison API. Added BOSS and Restricted BOSS as options and revised the parameter lists.
 1. Updated the manual entry for CStaR.
 1. Fixed a bug in the covariance/correlation display where if you deleted a column in the data and tried to display the correlation matrix, an exception would be thrown.
+1. Fixed an issue with singularities stopping execution.
+1. Fixed an issue with CStaR not stopping when requested in the interface.
