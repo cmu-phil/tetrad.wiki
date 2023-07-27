@@ -107,3 +107,4 @@ Debugging highlights:
 1. Fixed a bug in the covariance/correlation display where if you deleted a column in the data and tried to display the correlation matrix, an exception would be thrown.
 1. Fixed an issue with singularities for scores stopping execution.
 1. Fixed an issue with CStaR not stopping when requested in the interface.
+1. Fixed issue where knowledge variable containing periods would be removed from tiers.
