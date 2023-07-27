@@ -108,3 +108,4 @@ Debugging highlights:
 1. Fixed an issue with singularities for scores stopping execution.
 1. Fixed an issue with CStaR not stopping when requested in the interface.
 1. Fixed issue where knowledge variable containing periods would be removed from tiers.
+1. (Tentative.) Fixed an issue with data loading in the interface being incompatible between JDK 1.8 and JDK > 1.8.
