@@ -108,4 +108,4 @@ Debugging highlights:
 1. Fixed an issue with singularities for scores stopping execution.
 1. Fixed an issue with CStaR not stopping when requested in the interface.
 1. Fixed issue where knowledge variable containing periods would be removed from tiers.
-1. (Tentative.) Fixed an issue with data loading in the interface being incompatible between JDK 1.8 and JDK > 1.8.
+1. As of this version (7.5.0) we will do separate releases for JDK 1.8 and JDK > 1.8 (compiled under JDK 17). It has come to our attention that many users are unable to update to a recent version of Java, because their machines are not self-administered, and we with to support these users.
