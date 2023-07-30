@@ -7,15 +7,13 @@ Some interesting background that might help you understand:
 * The abbreviation "JDK" stands for "Java Development Kit" and includes a JRE ("Java Runtime Environment"). 
 * Installing a JDK ("Java Development Kit") will install Java on your machine.
 * Java JDKs are offered by various companies--Oracle, Amazon ("Corretto"), Adoptium ["Eclipse Tumerin"), Microsoft, IBM, Redhat, etc.
-* Version number for Java may include different integers separated by periods, indicating subversions--e.g., 9.1, 9.1.2, etc.; the "major version" is the first number in this period-separated list--for these examples, "11". For 11.3.2, the major version would be "11".
+* Version number for Java may include different integers separated by periods, indicating subversions--e.g., 1.8, 9.1, 9.1.2, etc.; the "major version" is the first number in this period-separated list--for these examples, "11". For 11.3.2, the major version would be "11".
 * Major versions for Java range start at 8 (also called "1.8") and go up to 17 or 20. Earlier versions of Java are no longer available.
 * You might have Mac, Windows machine, or a Linux machine; the installation instructions will differ depending on your operating system.
 
-### You must have (or install) a major version 11 or higher for Tetrad.
+### We encourage you to use a recent version of Java but will support version 1.8 using a separate build as of forthcoming version 7.5.0
 
 ### You may already have a JDK installed on your machine from one of these companies with a major version of 11 or higher; in this case, you only need to do a further installation if you want to update your Java.
-
-For instance, you may want the latest Java to ensure the latest issues are fixed.
 
 So...
 
@@ -33,42 +31,20 @@ If a Java JDK is installed, this will print (among other things) the version num
 
 You may close the terminal window using the usual method for closing windows on your machine.
 
-### If you already have a version with major version number 9 or higher (e.g., 9.2, 11.5, 17.32), you do not need to install a new version of Java. 
+### If you can install a newer version and are able to, we suggest installing a Java JDK from the Anazon Corretto builds.
 
-You can if you like, but you won't have to unless you're worried that Java's latest issues have been fixed.
+We recommend an Amazon Corretto installation with the latest version number and long-term support (LTS).
 
-### If the major version number is 8 (i.e., version 1.8), you must install a newer version to run Tetrad (major version 9 or higher).
+### To do this, please go to the Java Downloads page for Corretto to install Java:
 
-### If you need (or want) to install a newer version of Java, we suggest installing a Java JDK from Oracle.
-
-We recommend an Oracle JDK installation with the latest version number and long-term support (LTS).
-
-### You must go to the Java Downloads page for Oracle to install Java:
-
-### [https://www.oracle.com/java/technologies/downloads/](https://www.oracle.com/java/technologies/downloads/)
+### [https://aws.amazon.com/corretto/?filtered-posts.sort-by=item.additionalFields.createdDate&filtered-posts.sort-order=desc)
 
 Here are some tips to follow when downloading--you must make certain choices.
 
-#### Do not click on the button "Java for Consumers"; this is irrelevant to Tetrad.
+### First, you may choose any of the Java versions offered on this page. Version 17 is the latest recommended version for Java. If you choose version 8, you must download the 1.8 version of Tetrad; otherwise, you must download the "-latest" version of Tetrad.
 
-Instead, do the following.
-
-### First, find where it says "Java 17" and "Java 20"; select one of these (it doesn't matter--17 is more usual).
-
-### Second, find where it gives the three machine types--Linux, Mac, and Windows. Select your machine type. (Important!)
+### Second, you must select a version for your machine type--Mac, Windows, Linux.
 
 Now the instructions depend on which machine type you have. You need to select which install file to download.
 
-### For Mac, select the "x64 DMG Installer" option.
-
-* If you have an ARM processor, you may select the "Arm 64 DMG Installer" option instead but don't do this **unless you know you have an ARM chip**. (You'd have to check your machine specs; if they don't **say** you have an ARM chip, then you don't have one. It might say "AMD" or "aarch64" or "Apple M1" instead of "ARM.")
-* Click on the corresponding file name to the right to download the installer
-* After downloading, double-click on the file (where you've downloaded it to) and follow the instructions in the window that comes up
-
-### For Windows, select the "x64 MSI Installer" option. 
-
-* You may optionally prefer the "x64 Installer" option if you prefer installing using ".exe" files; both should work
-* Click on the corresponding file name to download it
-* After downloading, double-click on the file (where you've downloaded it to) and follow the instructions in the window that comes up
-
-### If you're installing on Linux, we will assume you know how to do this installation.
+### Further instructions for installing your selected version are given on the Amazon Corretto page.
