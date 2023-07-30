@@ -37,7 +37,7 @@ We recommend an Amazon Corretto installation with the latest version number and 
 
 ### To do this, please go to the Java Downloads page for Corretto to install Java:
 
-### [https://aws.amazon.com/corretto/?filtered-posts.sort-by=item.additionalFields.createdDate&filtered-posts.sort-order=desc)
+### https://aws.amazon.com/corretto/?filtered-posts.sort-by=item.additionalFields.createdDate&filtered-posts.sort-order=desc
 
 Here are some tips to follow when downloading--you must make certain choices.
 
