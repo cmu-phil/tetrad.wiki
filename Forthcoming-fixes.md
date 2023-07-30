@@ -1,5 +1,9 @@
 Updates for upcoming 7.5.0
 
+General comment:
+
+* As of this version (7.5.0), we will do separate releases for JDK 1.8 and JDK > 1.8 (compiled under JDK 17). It has come to our attention that many users cannot update to a recent version of Java because their machines are not self-administered, and we wish to support these users. The Tetrad codebase uses language level 8, so this is feasible.
+
 Algorithm highlights:
 * Added an implementation of DirectLiNGAM.
 * Added an additive nonlinear simulation method.
@@ -14,7 +18,7 @@ Interface highlights:
 * Added a menu item to the interface to show people how to make suggestions.
 * Added a new Markov checker accessible from both Python and the Java interface.
 * Added a new dialog showing descriptive statistics for entire datasets.
-* The descriptive statistic dialog also identified constant columns in the data and gives an example of a 2-3 variable singularity if one exists.
+* The descriptive statistic dialog also identifies constant columns in the data and gives an example of a 2-3 variable singularity if one exists.
 * Added an interactive plot matrix tool.
 * Added a new popup, compatible cross-platform, to show when processes are being run in the interface.
 * Added a graph manipulation option to strip null edges from bootstrapping graphs.
@@ -108,4 +112,4 @@ Debugging highlights:
 1. Fixed an issue with singularities for scores stopping execution.
 1. Fixed an issue with CStaR not stopping when requested in the interface.
 1. Fixed issue where knowledge variable containing periods would be removed from tiers.
-1. As of this version (7.5.0) we will do separate releases for JDK 1.8 and JDK > 1.8 (compiled under JDK 17). It has come to our attention that many users are unable to update to a recent version of Java, because their machines are not self-administered, and we with to support these users.
+1. As of this version (7.5.0) we will do separate releases for JDK 1.8 and JDK > 1.8 (compiled under JDK 17). It has come to our attention that many users are unable to update to a recent version of Java because their machines are not self-administered, and we wish to support these users. The Tetrad codebase uses language level 8, so this is feasible.
