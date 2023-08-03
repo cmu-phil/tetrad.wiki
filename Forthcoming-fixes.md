@@ -1,4 +1,4 @@
-Updates for upcoming 7.5.0
+Updates for 7.5.0
 
 General comment:
 
