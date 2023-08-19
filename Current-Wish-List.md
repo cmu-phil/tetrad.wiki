@@ -1,13 +1,3 @@
-We met and decided to do these issues!
-
-Python.
-1. DONE: We made a Python project, [py-tetrad](https://github.com/cmu-phil/py-tetrad), that shows how to use JPype to incorporate arbitrary Tetrad code into a Python workflow.
-1. We should update our Python algorithm comparison tool, [algocompy](https://github.com/cmu-phil/algocompy), to allow comparisons of algorithms cross-platform. This will be a Python wrapper for the [causal-compare](https://github.com/bd2kccd/causal-compare), which was just updated.
-
-R?
-1. We maybe should consider incorporating Tetrad into R as an update to the old [r-causal](https://github.com/bd2kccd/r-causal). I started working on this a little.
-
----
 
 Also currently underway.
 1. BOSS, a revision of GRaSP that scales better, and some related algorithms.
@@ -52,8 +42,7 @@ Algorithms.
 
 
 Interface.
-1. Output images in PDF format.
-1. Add a plot matrix display (i.e., a matrix of histograms and scatterplots, as in R).
+1. Output images in PDF format.f
 1. Add a gadget to check ground truth as a knowledge file.
 1. Put the functionality back in the GUI, allowing you to run multiple datasets using the same search box. (...estimator...etc.)
 1. Improve the generalized SEM PM interface to make it more intuitive.
@@ -64,9 +53,7 @@ Interface.
 1. Bayes time series parameterization.
 1. Add IM for times series with latent variables.
 1. Convert Tetrad GUI over to using Java FX.
-1. After a bootstrapping operation, add an option to swap between bootstrapped output visualizations modes: {preserved, highest, majority}.
 1. Put algorithm comparison into the interface.
-
 
 Documentation.
 1. Update the data reader documentation and causal command documentation.
@@ -75,9 +62,7 @@ Documentation.
 Other.
 1. Think about updating our discrete scores according to the presentation Clark found (in the #random channel).
 1. Generally, improve parallelization throughout the codebase.
-1. Extract a Tetrad library for more general use elsewhere.
 1. Do operations pipelines in a way accessible to the command line, like CFCI, with an initial graph from BOSS output.
     - (J) Should do for the next release. I need to think it through, so the interface is intuitive.
-1. Coordinate with causal-learn (Python). For overlapping codes, there should be no discrepancy.
 1. Implement a better way to download and run the Tetrad GUI on a Mac.
 1. Collect usage statistics for Tetrad, causal-cmd.
