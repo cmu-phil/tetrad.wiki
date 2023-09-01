@@ -1,3 +1,4 @@
-Updates for next version:
+Updates for the next version:
 
-1. (In progress.) Noticed that the graph display in the Java interface is sluggish for large graphs, need to fix.
+1. Fixed sluggishness of graph display.
+1. Fixed a problem in the simple data loader where sometimes the first column was being ignored.
