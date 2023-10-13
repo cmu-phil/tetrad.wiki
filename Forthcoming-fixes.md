@@ -20,6 +20,7 @@ Updates for Tetrad:
 1. Factored out the method in Markov Check that generates the lists of all m-separation and m-connecting independence checks from the all sets option in the Markov Checker.
 1. (Code) Fixed some Javadoc errors preventing successful build.
 1. Added PC-LiNGAM, DirectLiNGAM, and DAGMA to the interface.
+1. Fixes a bug in Knowledge where deleting required or forbidden edges in the Knowledge editor didn't guarantee that they were deleted from Knowledge.
 
 Updates for py-tetrad and rpy-tetrad:
 1. Added PC-LiNGAM, DirectLiNGAM, and DAGMA methods to TetradSearch (available in Python and R).
@@ -27,6 +28,7 @@ Updates for py-tetrad and rpy-tetrad:
 1. Added a method to TetradSearch to list all independence facts checked (or dependence facts checked) by the Markov Checker in the all-sets option.
 1. Updated the Tetrad jar for py-tetrad.
 1. All of these changes carry over to rpy-tetrad.
+
 
 
 
