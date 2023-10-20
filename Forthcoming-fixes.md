@@ -23,6 +23,7 @@ Updates for Tetrad:
 1. Fixed a bug in Knowledge where deleting required or forbidden edges in the Knowledge editor didn't guarantee that they were deleted from Knowledge.
 1. Fixed a bug for FCI-style algorithms where rules R1 and R9 were able to orient directed edges against knowledge.
 1. Fix and issue for FCI-style algorithms where Xo->Y was not oriented as X<->Y when forbidden(X, Y).
+1. Updated the wrapper for the CFCI algorithm and put it back in the interface (and list of algorithms for other interfaces).
 
 Updates for py-tetrad and rpy-tetrad:
 1. Added PC-LiNGAM, DirectLiNGAM, and DAGMA methods to TetradSearch (available in Python and R).
