@@ -19,9 +19,10 @@ Updates for Tetrad:
 1. Added DAGMA to the interface.
 1. Added CFCI to the interface.
 1. Fixed a bug in Knowledge where deleting required or forbidden edges in the Knowledge editor didn't guarantee that they were deleted from Knowledge.
-1. Fixed a bug in Knowledge that was preventing Knowledge Groups from behaving correctly.
+1. Fixed a Knowledge bug preventing Knowledge Groups from behaving correctly.
 1. Fixed a bug in the forbidden edges iterator in Knowledge that allowed edges to be oriented against knowledge.
 1. Added some checks so that edges forbidden in Knowledge cannot be required and vice-versa.
+1. Fixed a problem with testwise deletion for the Fisher Z test.
 
 Code-only updates:
 1. (Code) Collapsed duplicate methods for detecting semidirected paths.
