@@ -1,4 +1,4 @@
-Updates for 7.5.2:
+Updates for 7.6.0:
 
 Updates for Tetrad:
 
