@@ -6,4 +6,4 @@ Updates for 7.6.1 (hotfix):
 1. Fixed a backward compatibility issue with 7.5.0 for knowledge.
 1. Stamping CPDAG algorithms with both the score used to generate them (where applicable) and standard BIC.
 1. Changed the name of PC-LiNGAM to BOSS-LiNGAM.
-1. (not done) BOSS is hanging on an example with missing values...
+1. Fixed problem with BOSS, GRaSP, etc. code hanging with constant columns.
