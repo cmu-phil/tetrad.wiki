@@ -7,3 +7,4 @@ Updates for 7.6.1 (hotfix):
 1. Stamping CPDAG algorithms with both the score used to generate them (where applicable) and standard BIC.
 1. Changed the name of PC-LiNGAM to BOSS-LiNGAM.
 1. Fixed problem with BOSS, GRaSP, etc. code hanging with constant columns.
+1. [Code] Added code to py-tetrad to run the Markov Checker, which required moving the enum ConditioningSetType to a higher level.
