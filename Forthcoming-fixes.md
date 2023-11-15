@@ -1,3 +1,7 @@
+Updates since 7.6.2
+
+--NONE--
+
 Updates for 7.6.1 (hotfix):
 
 1. Fixed a bug introduced in 7.6.0 where, for tiered knowledge, too many edges were forbidden per tier.
