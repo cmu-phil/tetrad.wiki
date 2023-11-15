@@ -1,4 +1,4 @@
-Updates since 7.6.2
+Updates since 7.6.1
 
 --NONE--
 
