@@ -31,7 +31,7 @@ If a Java JDK is installed, this will print (among other things) the version num
 
 You may close the terminal window using the usual method for closing windows on your machine.
 
-### If you can install a newer version (some can't), we suggest installing a Java JDK from the Anazon Corretto builds.
+### If you can install a newer version (some can't), we suggest installing a Java JDK from the Amazon Corretto builds.
 
 We recommend an Amazon Corretto installation with the latest version number and long-term support (LTS).
 
