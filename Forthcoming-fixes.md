@@ -7,3 +7,7 @@ Updates since 7.6.1
 1. Refactored the Chi-Square test with an eye (see above) toward getting uniformity of p-values under the null.
 1. Made G-Square an option in ChiSquareTest and got rid of the previous GSquare class.
 1. Adding the isValid parameter to independence results in case an algorithm wants to use this information. A result is invalid if the test cannot determine whether the result is 'dependent' or 'independent.'
+1. Added a method, isPdag, to GraphSearchUtils. (Checks if any cycles can be produced by orienting undirected edges and running Meek rules.
+1. Moved docs to lib/resources.
+1. Added Anderson-Darling test of U(0, 1) to the Markov checker.
+1. Added IMaGES-BOSS algorithm.
