@@ -1,4 +1,4 @@
-Updates since 7.6.2
+Updates for 7.6.2
 
 1. Sped up m/separation/dseparation.
 1. Added a tool to let users check violations of knowledge for a graph.
