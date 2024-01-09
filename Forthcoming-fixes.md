@@ -1,5 +1,9 @@
 Updates for 7.6.2
 
+Note: A SNAPSHOT build has been posted for this, though it hasn't been officially released yet.
+
+https://s01.oss.sonatype.org/content/repositories/snapshots/io/github/cmu-phil/tetrad-gui/7.6.2-SNAPSHOT/
+
 1. Sped up m/separation/dseparation.
 1. Added a tool to let users check violations of knowledge for a graph.
 1. Removed BIC stamping for discrete searches, which was causing confusing messages that discrete searches were "expecting continuous data."
