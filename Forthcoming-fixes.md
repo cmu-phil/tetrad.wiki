@@ -11,3 +11,4 @@ Updates for 7.6.2
 1. Moved docs to lib/resources.
 1. Added Anderson-Darling test of U(0, 1) to the Markov checker.
 1. Added IMaGES-BOSS algorithm.
+1. Changed the Causal Order layout to judge both --> and o-> as putting nodes in a subsequent tier.
