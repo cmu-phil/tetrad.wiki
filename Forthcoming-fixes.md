@@ -7,7 +7,6 @@ https://s01.oss.sonatype.org/content/repositories/snapshots/io/github/cmu-phil/t
 1. Sped up m/separation/dseparation.
 1. Added a tool to let users check violations of knowledge for a graph.
 1. Removed BIC stamping for discrete searches, which was causing confusing messages that discrete searches were "expecting continuous data."
-1. Added a parameter to chi-square to specify minimum edge count per conditional table, as a fraction of the number of cells in the table.
 1. Refactored the Chi-Square test with an eye (see above) toward getting uniformity of p-values under the null.
 1. Made G-Square an option in ChiSquareTest and got rid of the previous GSquare class.
 1. Added the isValid parameter to independence results in case an algorithm wants to use this information. A result is invalid if the test cannot determine whether the result is 'dependent' or 'independent.'
@@ -17,3 +16,4 @@ https://s01.oss.sonatype.org/content/repositories/snapshots/io/github/cmu-phil/t
 1. Added IMaGES-BOSS algorithm.
 1. Changed the Causal Order layout to judge both --> and o-> as putting nodes in a subsequent tier.
 1. Adjusted the randomization of Bayes IMs to reflect, e.g., the ALARM network, where, to the extent possible, in each row of each CPT, a different category has a high probability, and other categories have a low probability.
+1. Made a parameter to allow the user to specify the minimum row and cell counts for calculating chi-square and g-square.
