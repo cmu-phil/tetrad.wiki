@@ -17,3 +17,4 @@ https://s01.oss.sonatype.org/content/repositories/snapshots/io/github/cmu-phil/t
 1. Changed the Causal Order layout to judge both --> and o-> as putting nodes in a subsequent tier.
 1. Adjusted the randomization of Bayes IMs to reflect, e.g., the ALARM network, where, to the extent possible, in each row of each CPT, a different category has a high probability, and other categories have a low probability.
 1. Made a parameter to allow the user to specify the minimum row and cell counts for calculating chi-square and g-square.
+1. Improved randomization of ML Bayes IMs to allow more correct dependencies in the data.
