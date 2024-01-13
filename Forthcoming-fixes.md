@@ -20,3 +20,4 @@ https://s01.oss.sonatype.org/content/repositories/snapshots/io/github/cmu-phil/t
 1. Improved randomization of ML Bayes IMs to allow more correct dependencies in the data.
 1. Added BIC score stamping for discrete models. (It was just continuous.)
 1. Fixed the sign of the penalty term for DiscreteBIC.
+1. Added the F-beta statistic.
