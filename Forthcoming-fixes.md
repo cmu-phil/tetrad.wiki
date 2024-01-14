@@ -4,10 +4,10 @@ Note: A SNAPSHOT build has been posted for this, though it hasn't been officiall
 
 https://s01.oss.sonatype.org/content/repositories/snapshots/io/github/cmu-phil/tetrad-gui/7.6.2-SNAPSHOT/
 
-1. Sped up m/separation/dseparation.
+1. Sped up M/D-Separation.
 1. Added a tool to let users check violations of knowledge for a graph.
 1. Removed BIC stamping for discrete searches, causing confusing messages that discrete searches were "expecting continuous data."
-1. Refactored the Chi-Square test with an eye (see above) toward getting uniformity of p-values under the null.
+1. Added a parameter for the minimum expected count per cell, for the Chi-Square and G-Square tests, defaulting to 1.
 1. Made G-Square an option in ChiSquareTest and eliminated the previous GSquare class.
 1. Added the isValid parameter to independence results if an algorithm wants to use this information. A result is invalid if the test cannot determine whether the result is 'dependent' or 'independent.'
 1. Added a method, isPdag, to GraphSearchUtils. (Checks if any cycles can be produced by orienting undirected edges and running Meek rules.
