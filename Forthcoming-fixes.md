@@ -15,7 +15,7 @@ https://s01.oss.sonatype.org/content/repositories/snapshots/io/github/cmu-phil/t
 1. Added Anderson-Darling test of U(0, 1) to the Markov checker.
 1. Added IMaGES-BOSS algorithm.
 1. Changed the causal order layout to judge both --> and o-> as putting nodes in a subsequent tier.
-1. Adjusted the randomization of Bayes IMs to reflect, e.g., the ALARM network, where, to the extent possible, a different category in each CPT row has a high probability, and other categories have a low probability.
+1. Adjusted the randomization of Bayes IMs to reflect, e.g., the ALARM network, where, to the extent possible, a different category in each CPT row has a high probability, and other categories have a low probability. This has much higher power.
 1. Made a parameter to allow the user to specify the minimum row and cell counts for calculating chi-square and g-square.
 1. Improved randomization of ML Bayes IMs to allow more correct dependencies in the data.
 1. BIC score stamping was added for discrete models. (It was just for continuous.)
