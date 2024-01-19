@@ -22,6 +22,6 @@ https://s01.oss.sonatype.org/content/repositories/snapshots/io/github/cmu-phil/t
 1. Fixed the sign of the penalty term for DiscreteBIC.
 1. Added the F-beta statistic.
 1. Changing the default structure prior to the BDeu score to 0.
-1. Re-introduced the 'pcHeuristic' parameter, which allows one to select one fo the PC heuristics given in Spirtes et al., Causation, Prediction, and Search, for algorithms using the Fast Adjacency Search.
+1. Re-introduced the 'pcHeuristic' parameter, which allows one to select one of the PC heuristics given in Spirtes et al., Causation, Prediction, and Search, for algorithms using the Fast Adjacency Search.
 1. Made some corrections to the Discrete BIC score for the case where CPTs had rows summing to zero.
-1. Added a version of the SEM BIC score that uses pseudoinverses rather than inverses to avoid throwing exceptions.
+1. Added an option in the SEM BIC score to use pseudoinverses rather than inverses for calculating residual variances.
