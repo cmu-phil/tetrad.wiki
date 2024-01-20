@@ -25,3 +25,5 @@ https://s01.oss.sonatype.org/content/repositories/snapshots/io/github/cmu-phil/t
 1. Re-introduced the 'pcHeuristic' parameter, which allows one to select one of the PC heuristics given in Spirtes et al., Causation, Prediction, and Search, for algorithms using the Fast Adjacency Search.
 1. Made some corrections to the Discrete BIC score for the case where CPTs had rows summing to zero.
 1. Added an option in the SEM BIC score to use pseudoinverses rather than inverses for calculating residual variances.
+1. Added the pseudoinverse option to the Fisher Z test.
+1. Extended the pseudoinverse option to all other feasible tests and scores that follow the same pattern.
