@@ -27,3 +27,4 @@ https://s01.oss.sonatype.org/content/repositories/snapshots/io/github/cmu-phil/t
 1. Added an option in the SEM BIC score to use pseudoinverses rather than inverses for calculating residual variances.
 1. Added the pseudoinverse option to the Fisher Z test.
 1. Extended the pseudoinverse option to all other feasible tests and scores that follow the same pattern.
+1. In the Tetrad java interface, changed the menu item for "Bayes net" to "Multinomial" and "SEM BIC" to "Linear SEM BIC" for clarity. The underlying code for these did not change.
