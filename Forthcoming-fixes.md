@@ -1,6 +1,6 @@
 Updates for 7.6.2
 
-Note: A SNAPSHOT build has been posted for this, though it hasn't been officially released yet.
+Note: SNAPSHOT builds have periodically been posted for this, though 7.6.2 hasn't been officially released yet.
 
 https://s01.oss.sonatype.org/content/repositories/snapshots/io/github/cmu-phil/tetrad-gui/7.6.2-SNAPSHOT/
 
