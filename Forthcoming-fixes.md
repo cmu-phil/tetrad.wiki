@@ -1,6 +1,8 @@
 Updates for 7.6.2
 
-Note: SNAPSHOT builds have periodically been posted for this, though 7.6.2 hasn't been officially released yet.
+Note that starting with this version, all Tetrad jars will be compiled using Corretto JDK 17. Also, the language level of the project will be increased to 17.
+
+See snapshot builds for the more recent jars:
 
 https://s01.oss.sonatype.org/content/repositories/snapshots/io/github/cmu-phil/tetrad-gui/7.6.2-SNAPSHOT/
 
@@ -29,3 +31,4 @@ https://s01.oss.sonatype.org/content/repositories/snapshots/io/github/cmu-phil/t
 1. Added a menu item for the graph box to highlight all triangles in a graph.
 1. Added caching of independence results for all independence tests (except for ProbabilisticTest, which has an element of randomness). 
 1. Reverted the GrowShrink class to the published algorithm.
+1. Changed the language level of the Tetrad codebase to 17 and specified that all jars starting with this version will be compiled under Corretto's JDK 17.
