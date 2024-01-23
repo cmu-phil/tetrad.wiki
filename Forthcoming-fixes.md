@@ -32,3 +32,4 @@ https://s01.oss.sonatype.org/content/repositories/snapshots/io/github/cmu-phil/t
 1. Added caching of independence results for all independence tests (except for ProbabilisticTest, which has an element of randomness). 
 1. Reverted the GrowShrink class to the published algorithm.
 1. Changed the language level of the Tetrad codebase to 17 and specified that all jars starting with this version will be compiled under Corretto's JDK 17.
+1. Fixed BIC score stamping for all relevant algorithms, both continuous and discrete.
