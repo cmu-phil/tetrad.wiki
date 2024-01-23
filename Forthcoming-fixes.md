@@ -6,7 +6,6 @@ https://s01.oss.sonatype.org/content/repositories/snapshots/io/github/cmu-phil/t
 
 1. Sped up M/D-Separation.
 1. Added a tool to let users check violations of knowledge for a graph.
-1. Removed BIC stamping for discrete searches, causing confusing messages that discrete searches were "expecting continuous data."
 1. Made G-Square an option in ChiSquareTest and eliminated the previous GSquare class.
 1. Added a parameter for the minimum expected count per cell, for the Chi-Square and G-Square tests, defaulting to 1.
 1. Added the isValid parameter to independence results if an algorithm wants to use this information. A result is invalid if the test cannot determine whether the result is 'dependent' or 'independent.'
@@ -16,9 +15,7 @@ https://s01.oss.sonatype.org/content/repositories/snapshots/io/github/cmu-phil/t
 1. Added IMaGES-BOSS algorithm.
 1. Changed the causal order layout to judge both --> and o-> as putting nodes in a subsequent tier.
 1. Adjusted the randomization of Bayes IMs to reflect, e.g., the ALARM network, where, to the extent possible, a different category in each CPT row has a high probability, and other categories have a low probability. This has much higher power.
-1. Made a parameter to allow the user to specify the minimum row and cell counts for calculating chi-square and g-square.
 1. Improved randomization of ML Bayes IMs to allow more correct dependencies in the data.
-1. BIC score stamping was added for discrete models. (It was just for continuous.)
 1. Fixed the sign of the penalty term for DiscreteBIC.
 1. Added the F-beta statistic.
 1. Changing the default structure prior to the BDeu score to 0.
@@ -31,4 +28,4 @@ https://s01.oss.sonatype.org/content/repositories/snapshots/io/github/cmu-phil/t
 1. Added "local Markov check" options to the Markov checker--using a knowledge object to specify for Ind(X, Y | Z) which set X and Y come from (the last tier) and which set the Z variables come from (previous tiers).
 1. Added a menu item for the graph box to highlight all triangles in a graph.
 1. Added caching of independence results for all independence tests (except for ProbabilisticTest, which has an element of randomness). 
-1. Fixed a bug in the GrowShrink class.
+1. Reverted the GrowShrink class to the published algorithm.
