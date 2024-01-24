@@ -1,10 +1,8 @@
 1. Requested by end-users:
-    1. Add support for the BIF format (Forget who, in the Issues list)
-        1. http://simd.albacete.org/supplements/FastCHC.html
-    1. Fix the issue with the Processing button not following the monitor when multiple monitors are selected (Yasuhiro)
+    1. Add support for the BIF format http://simd.albacete.org/supplements/FastCHC.html
+    1. Fix the issue with the Processing button not following the monitor when multiple monitors are selected
     1. Make a stop button that doesn’t pop up a dialog
-    1. Prevent another process from being started if one has already been started
-    1. Add methods to rpy-tetrad, py-tetrad, and Causal Command to allow Markov Checker to be run on <graph, data> pairs (Several people, including Felix)
+    1. Add methods to rpy-tetrad, py-tetrad, and Causal Command to allow Markov Checker to be run on <graph, data> pairs
 1.  Requested by Peter:
     1. Make a gadget to compare search results in a table.
     1. Add adjustment set gadget
@@ -14,8 +12,8 @@
     1. Plates interface
     1. Operation pipelines in the interface
 1. Requested by Clark:
-    1.  Look at Madelyn’s linear unmixing code and reimplement it.
-    1.  Madelyn sent the code
+    1. Look at Madelyn’s linear unmixing code and reimplement it.
+    1. Madelyn sent the code
     1. Get the paper to send to Bryan
         1. Look at other papers like Eric Strobl
         1. Also, Xinghua–uses UMAP to demix the data into cell types
