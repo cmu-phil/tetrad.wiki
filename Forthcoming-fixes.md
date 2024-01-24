@@ -33,3 +33,4 @@ Note that starting with this version, all Tetrad jars will be compiled using Cor
 1. Caught the event of a desktop being quit in the interface (as with command-Q on a Mac, which could not be handled in earlier versions), now displaying a confirm dialog.
 1. Updated the saving/loading code in the interface to be a bit smoother.
 1. Changed the wording of the "Processing..." button to "Processing (click to stop)...".
+1. Considerable code cleanup.
