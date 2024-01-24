@@ -1,47 +1,47 @@
-Opinions by (B) Bryan (J) Joe (P) Peter (C) Clark
-
-Algorithms.
-1. Implement the Perkovic adjustment set algorithm. 
-    - (B) Other packages do estimation better. Try to make Tetrad more consistent with other packages.
-    - (B) Long-term goal, try to find stuff that's _good_ to put in Tetrad.
-1. Code up Biwei’s general score for Tetrad.
-    - (B) Good.
-1. Include the IGES algorithm in Tetrad.
-    - (B) Bryan may do this. I could just put a parameter in FGES to go to IGES.
-1. Include instance-specific GES. (Talk to Greg about this.)
-1. Try again to put TwoStep in Tetrad??? 
-    - (J) Still might be too much linear algebra for Java, though I could look at it again
-1. Include the PCP algorithm in Tetrad.
-    - (B) No.
-    - (B) No. Bootstrapping may already be sufficient.
-1. Recode DM Search and add it to the interface. (This algorithm finds latent structure between inputs and outputs.)
-    - (B) No. Legacy code problems and probably no one ever using the algorithm.
-    - (J) Might be able to recode it from scratch following the article.
-1. Fix the linear unmixing algorithm and add it to the interface (an algorithm that decomposes linear mixtures in their component distributions).
-    - (B) It Seems to be someone else's problem than Joe's. (C) Practical algorithm. Madelyn should have code.'
-    - (J) I checked, and we still have that branch in GitHub...
-1. Add GIN
-    - (J) Causal-learn already has GIN; can we improve over that?
-
-Interface.
-1. Output images in PDF format. (Ruben)
-1. Put the functionality back in the GUI, allowing you to run multiple datasets using the same search box. (...estimator...etc.) (Peter)
-1. Add a display of adjustment sets to the interface. (Peter)
-1. Add Conditional Gaussian PM, IM, and Estimator. (Clark)
-1. Code up a gadget that lets you type in a specific list of conditional independence facts for use in search, perhaps closed under specific graphoid axioms.
-1. Put algorithm comparison into the interface (Clark)
-1. Bayes time series parameterization (Clark)
-1. Add IM for times series with latent variables (Clark)
-1. Figure out how to put elapsed time into the interface. (Joe)
-
-Documentation.
-1. Update the data reader documentation and causal command documentation.
-1. Move the Tetrad manual to ReadTheDocs.
-
-Other.
-1. Generally, improve parallelization throughout the codebase.
-1. Do operations pipelines in a way accessible to the command line, like CFCI, with an initial graph from BOSS output.
-    - (J) Should do for the next release. I need to think it through so the interface is intuitive.
-1. Plates interface for sessions.
-1. Implement a better way to download and run the Tetrad GUI on a Mac.
-1. Collect usage statistics for Tetrad, causal-cmd.
+1. Requested by end-users:
+    1. Add support for the BIF format (Forget who, in the Issues list)
+        1. http://simd.albacete.org/supplements/FastCHC.html
+    1. Fix the issue with the Processing button not following the monitor when multiple monitors are selected (Yasuhiro)
+    1. Make a stop button that doesn’t pop up a dialog
+    1. Prevent another process from being started if one has already been started
+    1. Add methods to rpy-tetrad, py-tetrad, and Causal Command to allow Markov Checker to be run on <graph, data> pairs (Several people, including Felix)
+1.  Requested by Peter:
+    1. Make a gadget to compare search results in a table.
+    1. Add adjustment set gadget
+    1. Put functionality back in the interface to allow you to run multiple algorithm results.
+1. Requested by Bryan
+    1. IGES
+    1. Plates interface
+    1. Operation pipelines in the interface
+1. Requested by Clark:
+    1.  Look at Madelyn’s linear unmixing code and reimplement it.
+    1.  Madelyn sent the code
+    1. Get the paper to send to Bryan
+        1. Look at other papers like Eric Strobl
+        1. Also, Xinghua–uses UMAP to demix the data into cell types
+    1. Add knowledge of unobserved confounding.
+    1. Allow/disallow bidirected edges between tiers?
+    1. DM algorithm
+    1. Biwei’s general score
+    1. Two Step
+    1. PCP
+    1. DM
+    1. GIN
+    1. Conditional Gaussian PM, IM
+    1. Put algorithm comparison into the interface
+    1. Bayes time series parametrization
+    1. IM for time series with latent variables
+    1. Usage statistics
+1. Requested by Joe
+    1. Dynamic table for Bayes estimator
+    1. New tests/scores for “more general” cases
+    1. Making knowledge a parent of the random graph generator
+    1. Pip-install for py-tetrad
+    1. Put elapsed time into the interface
+    1. Fix the isPdag method
+    1. Input a specific list of conditional independence facts closed under selected graphoid axioms
+    1. Update the data reader documentation and causal command documentation.
+    1. Move the Tetrad manual to ReadTheDocs
+    1. Apple signing of jars
+1. Requested by Ruben
+    1. Output images in PDF format
