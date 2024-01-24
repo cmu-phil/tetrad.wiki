@@ -7,7 +7,6 @@ Note that starting with this version, all Tetrad jars will be compiled using Cor
 1. Made G-Square an option in ChiSquareTest and eliminated the previous GSquare class.
 1. Added a parameter for the minimum expected count per cell, for the Chi-Square and G-Square tests, defaulting to 1.
 1. Added the isValid parameter to independence results if an algorithm wants to use this information. A result is invalid if the test cannot determine whether the result is 'dependent' or 'independent.'
-1. Added a method, isPdag, to GraphSearchUtils. (Checks if any cycles can be produced by orienting undirected edges and running Meek rules.)
 1. Moved docs to lib/resources.
 1. Added Anderson-Darling test of U(0, 1) to the Markov checker.
 1. Added IMaGES-BOSS algorithm.
