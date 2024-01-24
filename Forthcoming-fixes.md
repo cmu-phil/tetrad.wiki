@@ -34,4 +34,6 @@ https://s01.oss.sonatype.org/content/repositories/snapshots/io/github/cmu-phil/t
 1. Changed the language level of the Tetrad codebase to 17 and specified that all jars starting with this version will be compiled under Corretto's JDK 17.
 1. Fixed BIC score stamping for all relevant algorithms, both continuous and discrete.
 1. Added a note that BIC is calculated as 2L - k ln N (or 2L - c k ln N) everywhere the term appears in the documentation.
-1. Added knowledge for the Markov check in the interface; for the knowledge, for X _||_ Y | Z, X and Y are constrained to be in the last tier of the knowledge, and the nodes in Z are constrained to be among nodes in all tiers. Additional forbidden or required edges are not allowed.
+1. Added knowledge for the Markov check in the interface; for the knowledge, for X _||_ Y | Z, the variables X and Y are constrained to be in the last tier of the knowledge, and the nodes in Z are constrained to be among nodes in all tiers. Additional forbidden or required edges are not allowed.
+1. Caught the event of a desktop being quit (as with command-Q on a Mac), now displaying a confirm dialog.
+1. Updated the saving/loading code to be a bit more smooth.
