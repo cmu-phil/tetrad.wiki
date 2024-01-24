@@ -2,10 +2,6 @@ Updates for 7.6.2
 
 Note that starting with this version, all Tetrad jars will be compiled using Corretto JDK 17. Also, the language level of the project will be increased to 17.
 
-See snapshot builds for the more recent jars:
-
-https://s01.oss.sonatype.org/content/repositories/snapshots/io/github/cmu-phil/tetrad-gui/7.6.2-SNAPSHOT/
-
 1. Sped up M/D-Separation.
 1. Added a tool to let users check violations of knowledge for a graph.
 1. Made G-Square an option in ChiSquareTest and eliminated the previous GSquare class.
