@@ -37,3 +37,4 @@ https://s01.oss.sonatype.org/content/repositories/snapshots/io/github/cmu-phil/t
 1. Added knowledge for the Markov check in the interface; for the knowledge, for X _||_ Y | Z, the variables X and Y are constrained to be in the last tier of the knowledge, and the nodes in Z are constrained to be among nodes in all tiers. Additional forbidden or required edges are not allowed.
 1. Caught the event of a desktop being quit in the interface (as with command-Q on a Mac, which could not be handled in earlier versions), now displaying a confirm dialog.
 1. Updated the saving/loading code in the interface to be a bit more smooth.
+1. Changed the wording of the "Processing..." button to "Processing (click to stop)...".
