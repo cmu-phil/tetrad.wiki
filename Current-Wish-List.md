@@ -25,7 +25,6 @@ Algorithms.
 
 Interface.
 1. Output images in PDF format. (Ruben)
-1. Add a gadget to check ground truth as a knowledge file. (Lizzie)
 1. Put the functionality back in the GUI, allowing you to run multiple datasets using the same search box. (...estimator...etc.) (Peter)
 1. Add a display of adjustment sets to the interface. (Peter)
 1. Add Conditional Gaussian PM, IM, and Estimator. (Clark)
@@ -40,7 +39,6 @@ Documentation.
 1. Move the Tetrad manual to ReadTheDocs.
 
 Other.
-1. Think about updating our discrete scores according to the presentation Clark found (in the #random channel).
 1. Generally, improve parallelization throughout the codebase.
 1. Do operations pipelines in a way accessible to the command line, like CFCI, with an initial graph from BOSS output.
     - (J) Should do for the next release. I need to think it through so the interface is intuitive.
