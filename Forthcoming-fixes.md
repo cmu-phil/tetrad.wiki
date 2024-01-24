@@ -7,7 +7,7 @@ Note that starting with this version, all Tetrad jars will be compiled using Cor
 1. Made G-Square an option in ChiSquareTest and eliminated the previous GSquare class.
 1. Added a parameter for the minimum expected count per cell, for the Chi-Square and G-Square tests, defaulting to 1.
 1. Added the isValid parameter to independence results if an algorithm wants to use this information. A result is invalid if the test cannot determine whether the result is 'dependent' or 'independent.'
-1. Added a method, isPdag, to GraphSearchUtils. (Checks if any cycles can be produced by orienting undirected edges and running Meek rules.
+1. Added a method, isPdag, to GraphSearchUtils. (Checks if any cycles can be produced by orienting undirected edges and running Meek rules.)
 1. Moved docs to lib/resources.
 1. Added Anderson-Darling test of U(0, 1) to the Markov checker.
 1. Added IMaGES-BOSS algorithm.
@@ -32,5 +32,5 @@ Note that starting with this version, all Tetrad jars will be compiled using Cor
 1. Added a note that BIC is calculated as 2L - k ln N (or 2L - c k ln N) everywhere the term appears in the documentation.
 1. Added knowledge for the Markov check in the interface; for the knowledge, for X _||_ Y | Z, the variables X and Y are constrained to be in the last tier of the knowledge, and the nodes in Z are constrained to be among nodes in all tiers. Additional forbidden or required edges are not allowed.
 1. Caught the event of a desktop being quit in the interface (as with command-Q on a Mac, which could not be handled in earlier versions), now displaying a confirm dialog.
-1. Updated the saving/loading code in the interface to be a bit more smooth.
+1. Updated the saving/loading code in the interface to be a bit smoother.
 1. Changed the wording of the "Processing..." button to "Processing (click to stop)...".
