@@ -10,7 +10,7 @@
     1. Put functionality back in the interface to allow you to run multiple algorithm results.
         1. JR - Hmm... the algorithm comparison tool does this. Also, you can do it in py-tetrad and rpy-tetrad.
         1. Now, Clark's suggestion of putting the algorithm comparison tool in the interface makes a lot of sense. Machines are bigger now; I think we can allocate more RAM by default. It seems there are now two votes for that.
-1. Requested by Bryan @Bryan, do you still want to do these things?
+1. Requested by Bryan @Bryan, do you still want to do these things? In Tetrad or in Python?
     1. IGES
     1. Plates interface
     1. Operation pipelines in the interface
