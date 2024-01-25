@@ -1,6 +1,7 @@
 ## Extracted to-do list 2023-1-25, to finish by 2023-3-31:
 
 1. Add support for the BIF format http://simd.albacete.org/supplements/FastCHC.html
+    1. Aim to load the discrete BNs in BIF format on this page: https://www.bnlearn.com/bnrepository/
 1. Fix the issue with the Processing button not following the monitor when the app is moved from one monitor to another
 1. Add methods to rpy-tetrad, py-tetrad, and Causal Command to allow Markov Checker to be run on <graph, data> pairs
 1. Put algorithm comparison into the interface
