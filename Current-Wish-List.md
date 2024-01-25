@@ -1,5 +1,6 @@
-1. Requested by end-users:
+1. Requested by end-users (top priority):
     1. Add support for the BIF format http://simd.albacete.org/supplements/FastCHC.html
+        1. I've been using the ALARM network BIF; I could start by trying to load and save in that format.
     1. Fix the issue with the Processing button not following the monitor when the app is moved from one monitor to another
         1. May be fixed now, need to test
     1. Add methods to rpy-tetrad, py-tetrad, and Causal Command to allow Markov Checker to be run on <graph, data> pairs
