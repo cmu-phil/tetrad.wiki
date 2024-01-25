@@ -18,8 +18,7 @@
         1. Look at Strobl
         1. Also, Xinghua–uses UMAP to demix the data into cell types
     1. Add knowledge of unobserved confounding.
-    1. Allow/disallow bidirected edges between tiers?
-    1. DM algorithm
+    1. Allow/disallow bidirected edges between tiers
     1. Biwei’s general score
     1. Two Step
     1. PCP
