@@ -1,4 +1,4 @@
-Extracted to-do list 2023-1-25, to finish by 2023-3-31:
+## Extracted to-do list 2023-1-25, to finish by 2023-3-31:
 
 1. Add support for the BIF format http://simd.albacete.org/supplements/FastCHC.html
 1. Fix the issue with the Processing button not following the monitor when the app is moved from one monitor to another
@@ -11,7 +11,7 @@ Extracted to-do list 2023-1-25, to finish by 2023-3-31:
 1. Make a legal PDAG/CPDAG method
 1. Output images in PDF format
 
-All requested items.
+## All requested items.
 
 1. Requested by end-users (top priority):
     1. Add support for the BIF format http://simd.albacete.org/supplements/FastCHC.html
