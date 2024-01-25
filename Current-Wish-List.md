@@ -13,7 +13,7 @@
     1. Operation pipelines in the interface
 1. Requested by Clark:
     1. Look at Madelyn’s linear unmixing code and reimplement it.
-    1. Madelyn sent the code
+        1. Madelyn sent the code
         1. Look at Strobl
         1. Also, Xinghua–uses UMAP to demix the data into cell types
     1. Add knowledge of unobserved confounding.
