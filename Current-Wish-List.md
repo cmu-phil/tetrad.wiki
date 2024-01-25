@@ -1,4 +1,4 @@
-Possible to-do list:
+Possible to-do list 2023-1-25:
 
 1. Add support for the BIF format http://simd.albacete.org/supplements/FastCHC.html
 1. Fix the issue with the Processing button not following the monitor when the app is moved from one monitor to another
