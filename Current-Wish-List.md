@@ -51,5 +51,6 @@
     1. Update the data reader documentation and causal command documentation.
     1. Move the Tetrad manual to ReadTheDocs
     1. Apple signing of jars
+        1. Not sure about this anymore; no one complains currently... need some votes for it
 1. Requested by Ruben
     1. Output images in PDF format
