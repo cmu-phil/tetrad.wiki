@@ -7,6 +7,7 @@
     1. Make a gadget to compare search results in a table.
     1. Add adjustment set gadget
     1. Put functionality back in the interface to allow you to run multiple algorithm results.
+        1. JR - Hmm... the algorithm comparison tool does this. Also, you can do it in py-tetrad and rpy-tetrad.
 1. Requested by Bryan
     1. IGES
     1. Plates interface
