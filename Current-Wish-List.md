@@ -1,4 +1,4 @@
-Extracted to-do list 2023-1-25, to finish by 2023-2-29:
+Extracted to-do list 2023-1-25, to finish by 2023-3-31:
 
 1. Add support for the BIF format http://simd.albacete.org/supplements/FastCHC.html
 1. Fix the issue with the Processing button not following the monitor when the app is moved from one monitor to another
