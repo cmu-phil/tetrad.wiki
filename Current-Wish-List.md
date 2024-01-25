@@ -1,3 +1,18 @@
+Possible to-do list:
+
+1. Add support for the BIF format http://simd.albacete.org/supplements/FastCHC.html
+1. Fix the issue with the Processing button not following the monitor when the app is moved from one monitor to another
+1. Add methods to rpy-tetrad, py-tetrad, and Causal Command to allow Markov Checker to be run on <graph, data> pairs
+1. Put algorithm comparison into the interface
+1. Dynamic table for Bayes estimator
+1. Making knowledge a parent of the random graph generator
+1. Pip-install for py-tetrad
+1. Put elapsed time into the interface
+1. Make a legal PDAG/CPDAG method
+1. Output images in PDF format
+
+All items.
+
 1. Requested by end-users (top priority):
     1. Add support for the BIF format http://simd.albacete.org/supplements/FastCHC.html
         1. I've been using the ALARM network BIF; I could start by trying to load and save in that format.
@@ -39,7 +54,7 @@
     1. Dynamic table for Bayes estimator
         1. Would like to do this one. Would be very useful.
     1. New tests/scores for “more general” cases
-    1. Making knowledge a parent of the random graph generator
+    1. Make knowledge a parent of the random graph generator
         1. Low-hanging fruit
     1. Pip-install for py-tetrad
         1. Should do
@@ -54,3 +69,4 @@
         1. Not sure about this anymore; no one complains currently... need some votes for it
 1. Requested by Ruben
     1. Output images in PDF format
+        1. Could be easy, don't know.
