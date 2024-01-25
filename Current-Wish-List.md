@@ -23,22 +23,30 @@
     1. Allow/disallow bidirected edges between tiers
     1. Biwei’s general score
     1. Two Step
+        1. We may still not have the necessary linear algebra functions to do this in Java. This is Matlab code.
     1. PCP
+        1. I got some downvotes for this. Let me ask Peter.
     1. DM
     1. GIN
         1. This is already in causal-learn; do we need it in Tetrad as well?
     1. Conditional Gaussian PM, IM
     1. Put algorithm comparison into the interface
+        1. This may be something I could do now (I couldn't easily before)
     1. Bayes time series parametrization
     1. IM for time series with latent variables
     1. Usage statistics
 1. Requested by Joe
     1. Dynamic table for Bayes estimator
+        1. Would like to do this one. Would be very useful.
     1. New tests/scores for “more general” cases
     1. Making knowledge a parent of the random graph generator
+        1. Low-hanging fruit
     1. Pip-install for py-tetrad
+        1. Should do
     1. Put elapsed time into the interface
+        1. Started to do this before; there may be support for it already
     1. Make a legal PDAG/CPDAG method
+        1. Need to do this for the Markov checker paper
     1. Input a specific list of conditional independence facts closed under selected graphoid axioms
     1. Update the data reader documentation and causal command documentation.
     1. Move the Tetrad manual to ReadTheDocs
