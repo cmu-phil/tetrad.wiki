@@ -5,7 +5,8 @@
     1. Aim to save Bayes IMs in this same format
 1. Fix the issue with the Processing button not following the monitor when the app is moved from one monitor to another
     1. This is fixed but needs to be tested
-1. Add methods to rpy-tetrad, py-tetrad, and Causal Command to allow Markov Checker to be run on <graph, data> pairs
+1. Add Markov Checker function to rpy-tetrad
+1. Add Markov Checker function to Causal-Command (Kevin)
 1. Put algorithm comparison into the interface
 1. Dynamic table for Bayes estimator
 1. Making knowledge a parent of the random graph generator
