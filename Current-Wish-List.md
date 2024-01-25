@@ -26,6 +26,7 @@
     1. PCP
     1. DM
     1. GIN
+        1. This is already in causal-learn; do we need it in Tetrad as well?
     1. Conditional Gaussian PM, IM
     1. Put algorithm comparison into the interface
     1. Bayes time series parametrization
