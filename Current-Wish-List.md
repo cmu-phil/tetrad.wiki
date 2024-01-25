@@ -11,7 +11,7 @@ Extracted to-do list 2023-1-25:
 1. Make a legal PDAG/CPDAG method
 1. Output images in PDF format
 
-All items.
+All requested items.
 
 1. Requested by end-users (top priority):
     1. Add support for the BIF format http://simd.albacete.org/supplements/FastCHC.html
