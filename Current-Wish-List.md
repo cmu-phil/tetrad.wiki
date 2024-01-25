@@ -37,7 +37,7 @@
     1. Making knowledge a parent of the random graph generator
     1. Pip-install for py-tetrad
     1. Put elapsed time into the interface
-    1. Fix the legal PDAG/CPDAG method
+    1. Make a legal PDAG/CPDAG method
     1. Input a specific list of conditional independence facts closed under selected graphoid axioms
     1. Update the data reader documentation and causal command documentation.
     1. Move the Tetrad manual to ReadTheDocs
