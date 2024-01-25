@@ -2,6 +2,22 @@ Updates for 7.6.2
 
 Note that starting with this version, all Tetrad jars will be compiled using Corretto JDK 17. Also, the language level of the project will be increased to 17.
 
+These are the new items that impact the Tetrad interface:
+
+1. There is a new tool for checking whether background knowledge is violated for a search, which is useful for checking ground truth knowledge for a large graph.
+1. The Chi-Square and G-Square discrete tests have been improved. There is now a parameter for them, minimum expected count per cell.
+1. The method for randomizing Bayes IMs has been improved to make these models more Powerful.
+1. The Discrete BIC score has been corrected in places.
+1. A pseudoinverse option has been added for all relevant tests and scores to avoid singularity exceptions.
+1. The Markov Checker now accepts knowledge as an input. For independence facts Ind(X, Y | Z), X and Y are now constrained to come from the last tier of the knowledge, whereas Z can come from any variable in any tier.
+1. In the Graph box, a menu item has been added to highlight all triangles in a graph.
+1. All independence test results are now cached, including for m/d-separation, but excluding ProbabilisticTest (which has an element of randomness). Also, the algorithm for m/d-separation has been sped up considerably. As a result, one should be able to use PC or FCI to calculate correct CPDAGs or PAGs, respectively, for even large graphs, for instance, and Markov Checker should run faster.
+1. BIC scores are available now in the interface for both continuous and discrete DAG and CPDAG models.
+1. The Processing... dialog should now follow the Tetrad interface window if you move the window.
+1. If you type command-Q you now get a confirm dialog. This is to address the old problem of Tetrad quitting unexpectedly while saving out a session, resulting in the session being corrupted.
+
+Details.
+
 1. Sped up M/D-Separation.
 1. Added a tool to let users check violations of knowledge for a graph.
 1. Made G-Square an option in ChiSquareTest and eliminated the previous GSquare class.
