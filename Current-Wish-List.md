@@ -24,7 +24,7 @@ Will delete items when done.
         1. I've been using the ALARM network BIF; I could start by trying to load and save in that format.
     1. Fix the issue with the Processing button not following the monitor when the app is moved from one monitor to another
         1. May be fixed now, need to test
-    1. Add methods to rpy-tetrad, py-tetrad, and Causal Command to allow Markov Checker to be run on <graph, data> pairs
+    1. Add method Causal Command to allow Markov Checker to be run on <graph, data> pairs
 1.  Requested by Peter:
     1. Make a gadget to compare search results in a table.
     1. Add adjustment set gadget
