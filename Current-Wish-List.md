@@ -16,7 +16,7 @@
 1. Make a legal PDAG/CPDAG method
 1. Output images in PDF format
 
-## All requested items.
+## All requested items--If I'm leaving something out, let me know...
 
 1. Requested by end-users (top priority):
     1. Add support for the BIF format http://simd.albacete.org/supplements/FastCHC.html
