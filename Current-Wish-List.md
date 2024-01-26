@@ -1,4 +1,4 @@
-## Extracted to-do list 2023-1-25, to finish by 2023-3-31:
+## To-do list 2023-1-25, to finish by 2023-3-31:
 
 1. Add support for the BIF format http://simd.albacete.org/supplements/FastCHC.html
     1. Aim to load the discrete BNs in BIF format on this page: https://www.bnlearn.com/bnrepository/
