@@ -48,3 +48,4 @@ Details.
 1. Updated the saving/loading code in the interface to be a bit smoother.
 1. Changed the wording of the "Processing..." button to "Processing (click to stop)...".
 1. Added code to center the Processing... dialog above the Tetrad interface app frame even if the app is moved to a different monitor.
+1. Fixed a bug in the Markov checker where not all dependencies were being processed.
