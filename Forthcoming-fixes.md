@@ -39,7 +39,7 @@ Details.
 1. In the Simulation box, changed the menu item for "Bayes net" to "Bayes Net (Multinomial)" and "SEM BIC" to "Linear SEM BIC" for clarity and slightly reordered the options. The underlying code for these did not change.
 1. Added "local Markov check" options to the Markov checker--using a knowledge object to specify for Ind(X, Y | Z) which set X and Y come from (the last tier) and which set the Z variables come from (previous tiers).
 1. Added a menu item for the graph box to highlight all triangles in a graph.
-1. Added caching of independence results for all independence tests (including M/D-Sep, and except for ProbabilisticTest, which has an element of randomness). 
+1. Added caching of independence results for all independence tests (including M/D-Sep, and except for ProbabilisticTest when threshold = true, which has an element of randomness). 
 1. Reverted the GrowShrink class to the published algorithm.
 1. Changed the language level of the Tetrad codebase to 17 and specified that all jars starting with this version will be compiled under Corretto's JDK 17.
 1. Fixed BIC score stamping for all relevant algorithms, both continuous and discrete.
