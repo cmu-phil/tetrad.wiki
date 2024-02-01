@@ -5,9 +5,6 @@ Will delete items when done.
 1. Add support for the BIF format http://simd.albacete.org/supplements/FastCHC.html
     1. Aim to load the discrete BNs in BIF format on this page: https://www.bnlearn.com/bnrepository/
     1. Aim to save Bayes IMs in this same format
-1. Fix the issue with the Processing button not following the monitor when the app is moved from one monitor to another
-    1. This works on Windows, which was the original worry
-    1. The comment was that another dialog doesn't behave this way.
 1. Add Markov Checker function to Causal-Command (Kevin)
 1. Put algorithm comparison into the interface
 1. Dynamic table for Bayes estimator
@@ -22,8 +19,6 @@ Will delete items when done.
 1. Requested by end-users (top priority):
     1. Add support for the BIF format http://simd.albacete.org/supplements/FastCHC.html
         1. I've been using the ALARM network BIF; I could start by trying to load and save in that format.
-    1. Fix the issue with the Processing button not following the monitor when the app is moved from one monitor to another
-        1. May be fixed now, need to test
     1. Add method Causal Command to allow Markov Checker to be run on <graph, data> pairs
 1.  Requested by Peter:
     1. Make a gadget to compare search results in a table.
