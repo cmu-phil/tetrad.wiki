@@ -49,3 +49,4 @@ Details.
 1. Changed the wording of the "Processing..." button to "Processing (click to stop)...".
 1. Added code to center the Processing... dialog above the Tetrad interface app frame even if the app is moved to a different monitor.
 1. Fixed a bug in the Markov checker where not all dependencies were being processed.
+1. Added a seed parameter to GRaSP, BOSS, GRaSP-FCI, BFCI, and a few other algorithms that use BOSS or GRaSP. Setting the seed to something other than -1 allows for reproducibility for those algorithms.
