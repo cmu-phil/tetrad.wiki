@@ -16,6 +16,7 @@ These are the new items that impact the Tetrad interface:
 1. The Processing... dialog should now follow the Tetrad interface window if you move the window.
 1. If you type command-Q you now get a confirm dialog. This is to address the old problem of Tetrad quitting unexpectedly while saving out a session, resulting in the session being corrupted.
 1. Added a seed parameter to GRaSP, BOSS, GRaSP-FCI, BFCI, and a few other algorithms that use BOSS or GRaSP. Setting the seed to something other than -1 allows for reproducibility for those algorithms.
+1. Added a feature to copy the selected dataset from a data box with multiple data models into a separate box.
 
 Details.
 
@@ -51,3 +52,4 @@ Details.
 1. Added code to center the Processing... dialog above the Tetrad interface app frame even if the app is moved to a different monitor.
 1. Fixed a bug in the Markov checker where not all dependencies were being processed.
 1. Added a seed parameter to GRaSP, BOSS, GRaSP-FCI, BFCI, and a few other algorithms that use BOSS or GRaSP. Setting the seed to something other than -1 allows for reproducibility for those algorithms.
+1. Added a feature to copy the selected dataset from a data box with multiple data models into a separate box.
