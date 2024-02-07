@@ -1,3 +1,6 @@
-Updates since 7.6.2
+Updates for 7.6.3
 
---None so far.
+1. A getInstance() method in the reflection API was deprecated; a workaround was implemented for this. Needed for Causal Command.
+1. Fixed an interface bug affecting 2-factor random MIM graph generation.
+1. Removed extraneous algorithms, tests, and scores from the interface.
+1. Adding missing manual docs for remaining algorithms, tests, and scores, so that all algorithms, tests, and scores in the Search box now have descriptions.
