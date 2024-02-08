@@ -10,7 +10,6 @@ Will delete items when done.
 1. Dynamic table for Bayes estimator
 1. Making knowledge a parent of the random graph generator
 1. Pip-install for py-tetrad
-1. Put elapsed time into the interface
 1. Make a legal PDAG/CPDAG method
 1. Output images in PDF format
 
@@ -59,8 +58,6 @@ Will delete items when done.
         1. Low-hanging fruit
     1. Pip-install for py-tetrad
         1. Should do
-    1. Put elapsed time into the interface
-        1. Started to do this before; there may be support for it already
     1. Make a legal PDAG/CPDAG method
         1. Need to do this for the Markov checker paper
     1. Input a specific list of conditional independence facts closed under selected graphoid axioms
