@@ -4,3 +4,4 @@ Updates since 7.6.3
 1. Adjusted thread handling in BOSS so that clicking the stop button in the interface causes all BOSS threads to stop.
 1. Adjusted thread handling in FGES so that clicking the stop button in the interface causes all FGES threads to stop.
 1. Added a method to MarkovCheck to print out a Markov check result as a string for use in Causal Command.
+1. Resolved all JavaDoc warnings.
