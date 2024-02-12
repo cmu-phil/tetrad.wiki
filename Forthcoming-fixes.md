@@ -6,4 +6,4 @@ Updates since 7.6.3
 1. Updated the manual so that in the Search box in the interface all algorithms, tests, and scores have documentation.
 1. Made the handling of threads more uniform, using a ForkJoinPool for everything. (This may need to be optimized.) A new ForkJoinPool is now created for each algorithm run, allowing all threads for that pool to be stopped by calling shutdownNow() on the pool.
 1. Replaced special handling of the single-thread case where possible with a new ForkJoinPool with 1 thread.
-1. Accordingly, fixed a bug in the interface where clicking the stop button would not stop all threads associated with an algorithm.
+1. Accordingly, fixed a bug in the interface where clicking the stop button would not stop all threads associated with a multi-threaded algorithm.
