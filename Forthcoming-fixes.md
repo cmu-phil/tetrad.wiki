@@ -8,4 +8,5 @@ Updates since 7.6.3
 1. For parallelized algorithms, add (where not already available) a parameter to specify the number of threads to use.
 1. For bootstrapping, also added a parameter for the number of threads to use (for the bootstrapping itself).
 1. This fixes a long-standing bug in the interface where clicking the stop button would not stop all threads associated with a multi-threaded algorithm.
-1. Added a parameter for the number of threads to BFCI and GFCI, since BOSS and FGES have this parameter.
+1. Added a parameter for the number of threads to BFCI and GFCI since BOSS and FGES have this parameter.
+1. Fixing the stop button in the interface so that if an algorithm is stopped, partial work is not returned.
