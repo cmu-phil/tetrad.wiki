@@ -11,3 +11,4 @@ Updates since 7.6.3
 1. Added a parameter for the number of threads to BFCI and GFCI since BOSS and FGES have this parameter.
 1. Fixing the stop button in the interface so that if an algorithm is stopped, partial work is not returned.
 1. Added a method to test whether a given graph is a legal CPDAG.
+1. Set as default for bootstrapping not to include the original dataset as an extra sample.
