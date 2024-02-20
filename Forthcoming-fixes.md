@@ -12,3 +12,8 @@ Updates since 7.6.3
 1. Fixing the stop button in the interface so that if an algorithm is stopped, partial work is not returned.
 1. Added a method to test whether a given graph is a legal CPDAG.
 1. Set as default for bootstrapping not to include the original dataset as an extra sample.
+1. Cleaned up the TetradLogger class to use immediate logging throughout the code.
+1. Cleaned up logging for PC and FCI and several other algorithms.
+1. Moved the session package from the lib package to the gui package.
+1. Corrected null and alternative hypotheses for Bayes Estimator.
+1. 
