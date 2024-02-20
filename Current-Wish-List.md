@@ -10,7 +10,6 @@ Will delete items when done.
 1. Dynamic table for Bayes estimator
 1. Making knowledge a parent of the random graph generator
 1. Pip-install for py-tetrad
-1. Make a legal PDAG/CPDAG method
 1. Output images in PDF format
 
 ## All requested items--If I'm leaving something out, let me know...
