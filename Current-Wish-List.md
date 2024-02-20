@@ -57,13 +57,11 @@ Will delete items when done.
         1. Low-hanging fruit
     1. Pip-install for py-tetrad
         1. Should do
-    1. Make a legal PDAG/CPDAG method
-        1. Need to do this for the Markov checker paper
     1. Input a specific list of conditional independence facts closed under selected graphoid axioms
     1. Update the data reader documentation and causal command documentation.
     1. Move the Tetrad manual to ReadTheDocs
     1. Apple signing of jars
-        1. Not sure about this anymore; no one complains currently... need some votes for it
+        1. I am Not sure about this anymore; no one complains currently... need some votes for it
 1. Requested by Ruben
     1. Output images in PDF format
         1. Could be easy, don't know.
