@@ -16,4 +16,6 @@ Updates since 7.6.3
 1. Cleaned up logging for PC and FCI and several other algorithms.
 1. Moved the session package from the lib package to the gui package.
 1. Corrected null and alternative hypotheses for Bayes Estimator.
-1. 
+1. Increased the factor for off-peak randomizations for rows in CPTs for BayesIM randomization.
+1. Improved deserialization procedure for LoadSessionAction.
+
