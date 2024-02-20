@@ -18,4 +18,6 @@ Updates since 7.6.3
 1. Corrected null and alternative hypotheses for Bayes Estimator.
 1. Increased the factor for off-peak randomizations for rows in CPTs for BayesIM randomization.
 1. Improved deserialization procedure for LoadSessionAction.
+1. Reduced the size of the initial application windows.
+1. Fixed the stop button in the interface so that if an algorithm is stopped, partial work is not returned.
 
