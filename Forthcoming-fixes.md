@@ -20,4 +20,5 @@ Updates since 7.6.3
 1. Improved deserialization procedure for LoadSessionAction.
 1. Reduced the size of the initial application windows.
 1. Fixed the stop button in the interface so that if an algorithm is stopped, partial work is not returned.
+1. Made a correction to the whitening step of FastICA, affecting ICA LiNGAM and ICA LiNG-D.
 
