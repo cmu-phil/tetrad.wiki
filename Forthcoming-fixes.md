@@ -22,4 +22,5 @@ Updates since 7.6.3
 1. Fixed the stop button in the interface so that if an algorithm is stopped, partial work is not returned.
 1. Made a correction to the whitening step of FastICA, affecting ICA LiNGAM and ICA LiNG-D.
 1. Did another cleanup/documentation update pass through the search package, using IntelliJ's AI Assistant.
+1. Did another cleanup/documentation update pass through the search.test package, using IntelliJ's AI Assistant.
 
