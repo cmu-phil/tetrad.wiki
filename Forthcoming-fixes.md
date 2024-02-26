@@ -24,4 +24,5 @@ Updates since 7.6.3
 1. Did another cleanup/documentation update pass through the search package, using IntelliJ's AI Assistant.
 1. Did another cleanup/documentation update pass through the test package, using IntelliJ's AI Assistant.
 1. Fixed bug in SemSimulation where when different graphs were specified, data would not be simulated using the novel graphs.
+1. Refactored the GeneralizedSemPmEditor.
 
