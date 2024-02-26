@@ -4,25 +4,25 @@ Updates since 7.6.3
 1. Updated the manual so that all algorithms, tests, and scores have documentation in the Search box in the interface.
 1. Added a method to MarkovCheck to print out a Markov check result as a string for use in Causal Command.
 1. Resolved all JavaDoc warnings.
-1. Made the handling of threads more uniform, using a ForkJoinPool for everything. A new ForkJoinPool is created for each run of each algorithm, allowing all threads for that pool to be stopped by calling shutdownNow() on the pool when the current thread is interrupted.
+1. Made the handling of threads more uniform, using a ForkJoinPool for everything. A new ForkJoinPool is created for each algorithm's run, allowing all threads for that pool to be stopped by calling shutdownNow() on the pool when the current thread is interrupted.
 1. For parallelized algorithms, add (where not already available) a parameter to specify the number of threads to use.
 1. For bootstrapping, also added a parameter for the number of threads to use (for the bootstrapping itself).
 1. This fixes a long-standing bug in the interface where clicking the stop button would not stop all threads associated with a multi-threaded algorithm.
 1. Added a parameter for the number of threads to BFCI and GFCI since BOSS and FGES have this parameter.
-1. Fixing the stop button in the interface so that if an algorithm is stopped, partial work is not returned.
+1. Fixed the stop button in the interface so that partial work is not returned if an algorithm is stopped.
 1. Added a method to test whether a given graph is a legal CPDAG.
 1. Set as default for bootstrapping not to include the original dataset as an extra sample.
 1. Cleaned up the TetradLogger class to use immediate logging throughout the code.
 1. Cleaned up logging for PC and FCI and several other algorithms.
-1. Moved the session package from the lib package to the gui package.
+1. Moved the session package from the lib package to the GUI package.
 1. Corrected null and alternative hypotheses for Bayes Estimator.
 1. Increased the factor for off-peak randomizations for rows in CPTs for BayesIM randomization.
 1. Improved deserialization procedure for LoadSessionAction.
 1. Reduced the size of the initial application windows.
-1. Fixed the stop button in the interface so that if an algorithm is stopped, partial work is not returned.
+1. Fixed the stop button in the interface so that partial work is not returned if an algorithm is stopped.
 1. Made a correction to the whitening step of FastICA, affecting ICA LiNGAM and ICA LiNG-D.
 1. Did another cleanup/documentation update pass through the search package, using IntelliJ's AI Assistant.
 1. Did another cleanup/documentation update pass through the test package, using IntelliJ's AI Assistant.
 1. Fixed bug in SemSimulation where when different graphs were specified, data would not be simulated using the novel graphs.
-1. Refactored the GeneralizedSemPmEditor.
+1. Refactored the generalized SEM editors.
 
