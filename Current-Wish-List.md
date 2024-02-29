@@ -9,7 +9,6 @@ Will delete items when done.
 1. Put algorithm comparison into the interface
 1. Dynamic table for Bayes estimator
 1. Making knowledge a parent of the random graph generator
-1. Pip-install for py-tetrad
 1. Output images in PDF format
 
 ## All requested items--If I'm leaving something out, let me know...
