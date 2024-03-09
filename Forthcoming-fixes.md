@@ -28,5 +28,7 @@ Updates since 7.6.3
 1. In the generalized SEM IM, for simulation, switched to a recursive method for acyclic models; the Fisher method is only used for cyclic models.
 1. Fixed bug in generalized sem PM where edits to formulas would eventually cause Tetrad to hang.
 1. Refactored GeneralizedSemSimulation and SemSimulation.
-1. Added IDA minimum beta values to the MarkovCheck and MarkovCheckEditor classes.
+1. Revised the ICA-LiNGAM and ICA-LiNG-D classes again for clarity and to fix some reported issues.
+1. Revised the Direct-LiNGAM class for speed and accuracy.
+1. Replaced the previous implementation of bootstrapping with a new one.
 
