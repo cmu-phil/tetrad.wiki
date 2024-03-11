@@ -31,4 +31,5 @@ Updates since 7.6.3
 1. Revised the ICA-LiNGAM and ICA-LiNG-D classes again for clarity and to fix some reported issues.
 1. Revised the Direct-LiNGAM class for speed and accuracy.
 1. Replaced the previous implementation of bootstrapping with a new one.
+1. Did more JavaDoc documentation work to resolve all JavaDoc errors and warnings.
 
