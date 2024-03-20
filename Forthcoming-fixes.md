@@ -21,8 +21,8 @@ Updates since 7.6.3
 1. Reduced the size of the initial application windows.
 1. Fixed the stop button in the interface so that partial work is not returned if an algorithm is stopped.
 1. Made a correction to the whitening step of FastICA, affecting ICA LiNGAM and ICA LiNG-D.
-1. Did another cleanup/documentation update pass through the search package, using IntelliJ's AI Assistant.
-1. Did another cleanup/documentation update pass through the test package, using IntelliJ's AI Assistant.
+1. Did another cleanup/documentation update pass through the search package using IntelliJ's AI Assistant.
+1. Did another cleanup/documentation update pass through the test package using IntelliJ's AI Assistant.
 1. Fixed bug in SemSimulation where when different graphs were specified, data would not be simulated using the novel graphs.
 1. Refactored the generalized SEM editors.
 1. In the generalized SEM IM, for simulation, switched to a recursive method for acyclic models; the Fisher method is only used for cyclic models.
@@ -32,4 +32,7 @@ Updates since 7.6.3
 1. Revised the Direct-LiNGAM class for speed and accuracy.
 1. Replaced the previous implementation of bootstrapping with a new one.
 1. Did more JavaDoc documentation work to resolve all JavaDoc errors and warnings.
+1. Fixed issue in IDA preventing all combinations of siblings from being explored.
+1. Added IDA check, plus a UI for it in the Tetrad app.
+1. Remembered opening window size and position from the last size/position the user set.
 
