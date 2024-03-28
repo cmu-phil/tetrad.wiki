@@ -6,6 +6,7 @@ Will delete items when done.
     1. Aim to load the discrete BNs in BIF format on this page: https://www.bnlearn.com/bnrepository/
     1. Aim to save Bayes IMs in this same format
 1. Add Markov Checker function to Causal-Command (Kevin)
+    - In progress.
 1. Put algorithm comparison into the interface
 1. Dynamic table for Bayes estimator
     - In working branch, needs to be reviewed.
