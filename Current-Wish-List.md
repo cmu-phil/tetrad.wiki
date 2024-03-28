@@ -9,7 +9,7 @@ Will delete items when done.
     - In progress.
 1. Put algorithm comparison into the interface
 1. Dynamic table for Bayes estimator
-    - In working branch, needs to be reviewed.
+    - Done. Needs to be reviewed.
 
 
 ## All requested items--If I'm leaving something out, let me know...
