@@ -50,11 +50,7 @@ Will delete items when done.
     1. IM for time series with latent variables
     1. Usage statistics
 1. Requested by Joe
-    1. Dynamic table for Bayes estimator
-        1. Would like to do this one. Would be very useful.
     1. New tests/scores for “more general” cases
-    1. Make knowledge a parent of the random graph generator
-        1. Low-hanging fruit
     1. Pip-install for py-tetrad
         1. Should do
     1. Input a specific list of conditional independence facts closed under selected graphoid axioms
@@ -62,6 +58,3 @@ Will delete items when done.
     1. Move the Tetrad manual to ReadTheDocs
     1. Apple signing of jars
         1. I am Not sure about this anymore; no one complains currently... need some votes for it
-1. Requested by Ruben
-    1. Output images in PDF format
-        1. Could be easy, don't know.
