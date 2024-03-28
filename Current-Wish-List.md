@@ -7,7 +7,8 @@ Will delete items when done.
     1. Aim to save Bayes IMs in this same format
 1. Add Markov Checker function to Causal-Command (Kevin)
 1. Put algorithm comparison into the interface
-1. Dynamic table for Bayes estimator -- in working branch, needs to be reviewed.
+1. Dynamic table for Bayes estimator
+    - in working branch, needs to be reviewed.
 1. Making knowledge a parent of the random graph generator
 1. Output images in PDF format
     - We already output DOT format, which the user can convert to PDF using GraphViz. I'm a little hesitant to require that the user have GraphViz installed on their machine in order to run Tetrad. Maybe I can add an explanation for this.
