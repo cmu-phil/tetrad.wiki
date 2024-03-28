@@ -5,7 +5,7 @@ Will delete items when done.
 1. Dynamic table for Bayes estimator
     - Done. Needs to be reviewed.
 1. Add Markov Checker function to Causal-Command (Kevin)
-    - In progress.
+    - In progress. The Tetrad side of this project works, I think.
 1. Add support for the BIF format http://simd.albacete.org/supplements/FastCHC.html
     1. Aim to load the discrete BNs in BIF format on this page: https://www.bnlearn.com/bnrepository/
     1. Aim to save Bayes IMs in this same format
