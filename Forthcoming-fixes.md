@@ -36,4 +36,9 @@ Updates since 7.6.3
 1. Added IDA check, plus a UI for it in the Tetrad app.
 1. Remembered opening window size and position from the last size/position the user set.
 1. Added a UI for the Algcomparison API, letting the user do simulation studies for simulation types and algorithm types from Tetrad, with multiple combinations of parameter values. To use it, place a Comparison box on the workbench in the UI and follow the instructions in the Help tab.
+1. Fixed the BayesIm editor so that Bayes IM files in Tetrad format can be loaded and saved using the supplied menu items.
+1. Made a version of MlBayesIm that can store very large CPTs, not storing NaNs.
+1. Correspondingly, I made a version of MlBayesEstimator that just stores counts, not storing 0's, so it is suitable for very large models.
+1. Fixed an issue with the display of random 2-factor MiM models.
+1. Updated deprecated methods in the code.
 
