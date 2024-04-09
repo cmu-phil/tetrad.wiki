@@ -35,4 +35,5 @@ Updates since 7.6.3
 1. Fixed issue in IDA preventing all combinations of siblings from being explored.
 1. Added IDA check, plus a UI for it in the Tetrad app.
 1. Remembered opening window size and position from the last size/position the user set.
+1. Added a UI for the Algcomparison API, letting the user do simulation studies for simulation types and algorithm types from Tetrad, with multiple combinations of parameter values. To use it, place a Comparison box on the workbench in the UI and follow the instructions in the Help tab.
 
