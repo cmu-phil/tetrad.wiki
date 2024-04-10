@@ -41,4 +41,5 @@ Updates since 7.6.3
 1. Correspondingly, I made a version of MlBayesEstimator that just stores counts, not storing 0's, so it is suitable for very large models.
 1. Fixed an issue with the display of random 2-factor MiM models.
 1. Updated deprecated methods in the code.
+1. Added a parser for the Bayes Interchange Format (BIF) for loading Bayes IMs.
 
