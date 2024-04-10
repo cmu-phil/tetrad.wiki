@@ -2,29 +2,15 @@
 
 Will delete items when done.
 
-1. Dynamic table for Bayes estimator
-    - Done. Needs to be reviewed.
 1. Add Markov Checker function to Causal-Command (Kevin)
-    - In progress. The Tetrad side of this project works, I think.
-1. Add support for the BIF format http://simd.albacete.org/supplements/FastCHC.html
-    1. Aim to load the discrete BNs in BIF format on this page: https://www.bnlearn.com/bnrepository/
-    1. Aim to save Bayes IMs in this same format
-
-1. Put algorithm comparison into the interface
-
+    - In progress. The Tetrad side of this project works, I think
 
 ## All requested items--If I'm leaving something out, let me know...
 
 1. Requested by end-users (top priority):
-    1. Add support for the BIF format http://simd.albacete.org/supplements/FastCHC.html
-        1. I've been using the ALARM network BIF; I could start by trying to load and save in that format.
     1. Add method Causal Command to allow Markov Checker to be run on <graph, data> pairs
 1.  Requested by Peter:
-    1. Make a gadget to compare search results in a table.
     1. Add adjustment set gadget
-    1. Put functionality back in the interface to allow you to run multiple algorithm results.
-        1. JR - Hmm... the algorithm comparison tool does this. Also, you can do it in py-tetrad and rpy-tetrad.
-        1. Now, Clark's suggestion of putting the algorithm comparison tool in the interface makes a lot of sense. Machines are bigger now; I think we can allocate more RAM by default. It seems there are now two votes for that.
 1. Requested by Bryan @Bryan, do you still want to do these things? In Tetrad or in Python?
     1. IGES
     1. Plates interface
