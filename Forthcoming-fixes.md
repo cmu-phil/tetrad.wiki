@@ -44,4 +44,5 @@ Updates since 7.6.3
 1. We have added a parser and renderer for the Bayes Interchange Format (BIF) to load/save Bayes IMs.
 1. Did some work to run algorithms in threads better, stop when canceled, and reclaim resources if the algorithms are canceled.
 1. Added a menu to the interface to let the user check whether their graph is of a certain graph type (DAG, CPDAG, MPDAG, MAG, PAG).
+1. Added parsers/renderers in the interface for the amat.cpdag and amat.pag graph matrix types used in PCALG.
 
