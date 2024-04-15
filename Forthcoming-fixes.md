@@ -7,7 +7,7 @@ Updates since 7.6.3
 1. Made the handling of threads more uniform, using a ForkJoinPool for everything. A new ForkJoinPool is created for each algorithm's run, allowing all threads for that pool to be stopped by calling shutdownNow() on the pool when the current thread is interrupted.
 1. For parallelized algorithms, add (where not already available) a parameter to specify the number of threads to use.
 1. For bootstrapping, also added a parameter for the number of threads to use (for the bootstrapping itself).
-1. This fixes a long-standing bug in the interface where clicking the stop button would not stop all threads associated with a multi-threaded algorithm.
+1. Fixed a long-standing bug in the interface where clicking the stop button would not stop all threads associated with a multi-threaded algorithm.
 1. Added a parameter for the number of threads to BFCI and GFCI since BOSS and FGES have this parameter.
 1. Fixed the stop button in the interface so that partial work is not returned if an algorithm is stopped.
 1. Added a method to test whether a given graph is a legal CPDAG.
@@ -42,7 +42,7 @@ Updates since 7.6.3
 1. Fixed an issue with the display of random 2-factor MiM models.
 1. Updated deprecated methods in the code.
 1. We have added a parser and renderer for the Bayes Interchange Format (BIF) to load/save Bayes IMs.
-1. Did some work to run algorithms in threads better, stop when canceled, and reclaim resources if the algorithms are canceled.
+1. Did some work to get algorithms to reclaim resources when canceled.
 1. Added a menu to the interface to let the user check whether their graph is of a certain graph type (DAG, CPDAG, MPDAG, MAG, PAG).
 1. Added parsers/renderers in the interface for the amat.cpdag and amat.pag graph matrix types used in PCALG.
 1. Adjusted the m-separation algorithm so that it can correctly infer d-separation facts from CPDAGs.
