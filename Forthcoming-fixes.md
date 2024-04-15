@@ -45,6 +45,6 @@ Updates since 7.6.3
 1. Did some work to get algorithms to reclaim resources when canceled.
 1. Added a menu to the interface to let the user check whether their graph is of a certain graph type (DAG, CPDAG, MPDAG, MAG, PAG).
 1. Added parsers/renderers in the interface for the amat.cpdag and amat.pag graph matrix types used in PCALG.
-1. Adjusted the m-separation algorithm so that it can correctly infer d-separation facts from CPDAGs.
+1. Adjusted the m-separation algorithm so that it can correctly infer d-separation facts from CPDAGs without first taking a DAG in the CPDAG.
 1. Added a link from a graph-containing box to Algcomparison in the UI to let the user specify a specific graph for the comparison.
 
