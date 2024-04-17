@@ -47,5 +47,4 @@ Updates since 7.6.3
 1. Added parsers/renderers in the interface for the amat.cpdag and amat.pag graph matrix types used in PCALG.
 1. Adjusted the m-separation algorithm so that it can correctly infer d-separation facts from CPDAGs without first taking a DAG in the CPDAG.
 1. Added a link from a graph-containing box to Algcomparison in the UI to let the user specify a specific graph for the comparison.
-1. Added some methods for finding adjustment sets.
 
