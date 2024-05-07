@@ -1,4 +1,4 @@
-Updates since 7.6.3
+Updates for 7.6.4
 
 1. Added elapsed wall time of algorithm run to the Stats List editor if a GeneralAlgorithmRunner is a parent of it.
 1. Updated the manual so that all algorithms, tests, and scores have documentation in the Search box in the interface.
