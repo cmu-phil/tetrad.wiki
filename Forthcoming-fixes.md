@@ -43,8 +43,14 @@ Updates since 7.6.3
 1. Updated deprecated methods in the code.
 1. We have added a parser and renderer for the Bayes Interchange Format (BIF) to load/save Bayes IMs.
 1. Did some work to get algorithms to reclaim resources when finished or canceled.
-1. Added a menu to the interface to let the user check whether their graph is of a certain graph type (DAG, CPDAG, MPDAG, MAG, PAG).
 1. Added parsers/renderers in the interface for the amat.cpdag and amat.pag graph matrix types used in PCALG.
-1. Adjusted the m-separation algorithm so that it can correctly infer d-separation facts from CPDAGs without first taking a DAG in the CPDAG.
+1. Adjusted the m-separation algorithm so that it can correctly infer m-separation facts from CPDAGs and PAGs; there were some issues that surfaced (rarely) in cases where an arrow was into a directed or nondirected edge in the graph.
 1. Added a link from a graph-containing box to Algcomparison in the UI to let the user specify a specific graph for the comparison.
+1. New items were added to the Graph menu in the Graph box. There is now a Highlight menu to highlight certain features of a graph. (The highlight features have been expanded.) 
+1. I Also added a Check Graph Type menu to check whether a graph is a legal DAG, CPDAG, MPDAG, MAG, or PAG graph type. 
+1. In addition, there is a Manipulate Graph menu item to manipulate graphs (apply Meek rules, revert to CPDAG, pick random DAG in CPDAG, apply final FCI rules, revert to PAG, pick Zhang MAG in PAG, in addition to previous items to correlate or uncorrelate exogenous variables).
+1. Added a menu item to add or remove PAG edge specialization markups.
+1. Added a menu item to display PAG edge type information.
+1. We added a new experimental algorithm called LV-Lite, a score-based correlate of FCI. This algorithm has similar precision to BFCI but better recall and is considerably faster than BFCI for similar cases.
+
 
