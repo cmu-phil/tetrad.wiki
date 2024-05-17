@@ -5,4 +5,5 @@ Forthcoming changes for 7.6.5
 1. Expanded the offerings of the Paths dialog in the Graph box.
 1. Added more path types to the Paths dialog.
 1. Added adjustment sets to the Paths dialog, with the capacity to check to see if a given set is an adjustment set. This is still unfinished.
+1. Added a parameter editor to the Paths dialog.
 1. Fixed a bug in the semidirected path code (and other recursive path-finding codes) that allowed a node to be repeated on a path.
