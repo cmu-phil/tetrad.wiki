@@ -7,3 +7,9 @@ Forthcoming changes for 7.6.5
 1. Added adjustment sets to the Paths dialog, with the capacity to check to see if a given set is an adjustment set. This is still unfinished.
 1. Added a parameter editor to the Paths dialog.
 1. Fixed a bug in the semidirected path code (and other recursive path-finding codes) that allowed a node to be repeated on a path.
+1. Several updates LV-Lite.
+1. Rendered several parameters in various LV searches more consistent in behavior.
+1. Adjusted parameters in MarkovCheckEditor.
+1. Added row settability to Conditional Gaussian and Degenerate Gaussian.
+1. Several updates to GridSearch to make it work better for large comparisons and fix some issues.
+
