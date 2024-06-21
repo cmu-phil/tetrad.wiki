@@ -12,7 +12,7 @@ Forthcoming changes for 7.6.5
 1. Ensured knowledge is correctly used for all LV algorithms.
 1. Fixed saving/loading issue in GridSearch.
 1. Added new statistics to GridSearch.
-1. Added utility dialog to GridSearch, so sort comparison tables by a certain function.
+1. Added utility dialog to GridSearch, to sort comparison tables by a certain function.
 1. Rendered several parameters in various LV searches more consistent in behavior.
 1. Adjusted parameters in MarkovCheckEditor.
 1. Added row settability to Conditional Gaussian and Degenerate Gaussian.
