@@ -7,10 +7,6 @@ Will delete items when done.
 
 ## All requested items--If I'm leaving something out, let me know...
 
-1. Requested by end-users (top priority):
-    1. Add method Causal Command to allow Markov Checker to be run on <graph, data> pairs
-1.  Requested by Peter:
-    1. Add adjustment set gadget
 1. Requested by Bryan @Bryan, do you still want to do these things? In Tetrad or in Python?
     1. IGES
     1. Plates interface
@@ -31,8 +27,6 @@ Will delete items when done.
     1. GIN
         1. This is already in causal-learn; do we need it in Tetrad as well?
     1. Conditional Gaussian PM, IM
-    1. Put algorithm comparison into the interface
-        1. This may be something I could do now (I couldn't easily before)
     1. Bayes time series parametrization
     1. IM for time series with latent variables
     1. Usage statistics
