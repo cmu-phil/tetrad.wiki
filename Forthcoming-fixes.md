@@ -15,7 +15,7 @@ Forthcoming changes for 7.6.5
         1. Added more path types to the Paths dialog.
         1. Added adjustment sets tools to the Paths dialog, with the capacity to check to see if a given set is an adjustment set.
         1. Added a parameter editor to the Paths dialog.
-1. Some algorithm changes.
+1. Made some algorithm changes.
     1. Pulled the version of FASK used in publication from the repository so that FASK results from those papers can be replicated. The parameters were adjusted a bit.
     1. Added a new experimental algorithm, LV-Lite, which begins with BOSS or GRaSP and substitutes score-based steps for subsequent steps in GFCI.
         1. Made LV-Lite correct from a d-separation oracle.    
