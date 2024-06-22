@@ -28,7 +28,7 @@ Forthcoming changes for 7.6.5
     1. Rendered several parameters in various LV searches more consistent in behavior.
     1. Ensured knowledge is correctly used for all LV algorithms.
     1. Fixed buggy row selection setters for various independence tests.
-    1. Fixed readObject and writeObject methods throughout code to catch and localize serialization errors so they can be address more precisely.
+    1. Fixed readObject and writeObject methods throughout code to catch and localize serialization errors so they can be addressed more precisely.
 1. Updated manual for recent changes.
 
 
