@@ -1,9 +1,20 @@
 Forthcoming changes for 7.6.5
 
-1. Expanded the offerings of the Paths dialog in the Graph box.
-    1. Added more path types to the Paths dialog.
-    1. Added adjustment sets to the Paths dialog, with the capacity to check to see if a given set is an adjustment set.
-    1. Added a parameter editor to the Paths dialog.
+1. Expanded offerings in the Graph menus.
+    1. Added a Highlights menu that allows various graph features to be highlighted in the graph.
+    1. Added a Check Graph Type to allow the user to check whether a graph is a legal DAG, CPDAG, MPDAG, PAG, or MAG.
+    1. Added a Manipulate Graph menu to allow the user to so the following:
+        1. Apply Meek rules.
+        1. Revert a graph to its CPDAG.
+        1. Pick a random DAG in a CPDAG.
+        1. Apply final FCI rules.
+        1. Revert a graph to its PAG.
+        1. Pick the Zhang MAG in a PAG.
+    1. Added tools in the Edit menu to undo graph manipualtions or redo them.
+    1. Expanded the offerings of the Paths dialog in the Graph box.
+        1. Added more path types to the Paths dialog.
+        1. Added adjustment sets tools to the Paths dialog, with the capacity to check to see if a given set is an adjustment set.
+        1. Added a parameter editor to the Paths dialog.
 1. Some algorithm changes.
     1. Pulled the version of FASK used in publication from the repository so that FASK results from those papers can be replicated. The parameters were adjusted a bit.
     1. Added a new experimental algorithm, LV-Lite, which begins with BOSS or GRaSP and substitutes score-based steps for subsequent steps in GFCI.
