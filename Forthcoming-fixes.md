@@ -12,7 +12,18 @@ Forthcoming changes for 7.6.5
         1. Pick the Zhang MAG in a PAG.
     1. Added tools in the Edit menu to undo graph manipualtions or redo them.
     1. Expanded the offerings of the Paths dialog in the Graph box.
-        1. Added more path types to the Paths dialog.
+        1. Added more path types to the Paths dialog to find paths and sets involving pairs or nodes (or single nodes) in the graph:
+            1. Directed paths
+            1. Semidirected paths
+            1. Treks
+            1. Confounder paths 
+            1. Latent confounder paths, 
+            1. Cycles
+            1. All paths
+            1. Adjacents
+            1. Adustment sets
+            1. Amenable paths
+            1. Backdoor paths
         1. Added adjustment sets tools to the Paths dialog, with the capacity to check to see if a given set is an adjustment set.
         1. Added a parameter editor to the Paths dialog.
 1. Made some algorithm changes.
