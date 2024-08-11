@@ -40,6 +40,7 @@ Forthcoming changes for 7.6.5
     1. Added ability to specify user-defined data and/or knowledge for GridSearch.
     1. Made several issue fixes to GridSearch to make it work better for large comparisons.
     1. Added a tab to GridSearch to allow the user to view the graphical models described in comparison tables.
+    1. Optimized the final FCI rule.
 1. Added a new tool to the interface to allow one to calculate total effects given adjustment sets for linear models.
 1. Made some changes the MarkovCheckEditor.
     1. Replaced regex filtering by internal regex filtering that selects rows for Ind(x, y | Z) where x or y is a node selected from a dropdown (or all nodes).
@@ -51,6 +52,8 @@ Forthcoming changes for 7.6.5
     1. Ensured knowledge is correctly used for all LV algorithms.
     1. Fixed buggy row selection setters for various independence tests.
     1. Fixed readObject and writeObject methods throughout code to catch and localize serialization errors so they can be addressed more precisely.
+    1. Updated Degenerate Gaussian score.
+    1. Added an implementation for D-SEP (see CPS) and revised DAG to PAG to use it; this greatly speeds up DAG to PAG.
 1. Updated manual for recent changes.
 
 
