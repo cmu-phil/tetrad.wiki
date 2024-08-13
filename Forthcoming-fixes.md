@@ -35,7 +35,9 @@ Forthcoming changes for 7.6.5
     1. Adjusted code of PC to ensure a CPDAG is output, by inserting new unshielded colliders to avoid Meek rule cycles.
     1. Added a new heuristic algorithm, BOSS-PAG, which runs BOSS and reports the PAG of the DAG it generates.
     1. Optimized the final FCI rule.
-    1. Adjusted the repairFaultyPag() method in LV-Lite to guarantee that a legal PAG is output and added this option to FCI, FCI-Max, BFCI, 1. Added a new API, GridSearch, which presents the Algcomparison tool as an interface tool in the Tetrad interface.
+    1. Adjusted the repairFaultyPag() method in LV-Lite to guarantee that a legal PAG is output and added this option to FCI, FCI-Max, BFCI, 
+    1. Fixed an issue in the Degenerate Gaussian score.
+1. Added a new API, GridSearch, which presents the Algcomparison tool as an interface tool in the Tetrad interface.
     1. Added a number of new statistics to GridSearch.
     1. Added utility dialog to GridSearch, to sort comparison tables by a certain function.
     1. Added ability to specify user-defined data and/or knowledge for GridSearch.
