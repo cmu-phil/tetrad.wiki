@@ -34,14 +34,14 @@ Forthcoming changes for 7.6.5
     1. Fixed MagSemBic code in algcomparison and added corresponding scores for Degenerate Guassian and Conditional Gaussian.
     1. Adjusted code of PC to ensure a CPDAG is output, by inserting new unshielded colliders to avoid Meek rule cycles.
     1. Added a new heuristic algorithm, BOSS-PAG, which runs BOSS and reports the PAG of the DAG it generates.
-1. Added a new API, GridSearch, which presents the Algcomparison tool as an interface tool in the Tetrad interface.
+    1. Optimized the final FCI rule.
+    1. Adjusted the repairFaultyPag() method in LV-Lite to guarantee that a legal PAG is output and added this option to FCI, FCI-Max, BFCI, 1. Added a new API, GridSearch, which presents the Algcomparison tool as an interface tool in the Tetrad interface.
     1. Added a number of new statistics to GridSearch.
     1. Added utility dialog to GridSearch, to sort comparison tables by a certain function.
     1. Added ability to specify user-defined data and/or knowledge for GridSearch.
     1. Made several issue fixes to GridSearch to make it work better for large comparisons.
     1. Added a tab to GridSearch to allow the user to view the graphical models described in comparison tables.
-    1. Optimized the final FCI rule.
-    1. Adjusted the repairFaultyPag() method in LV-Lite to guarantee that a legal PAG is output and added this option to FCI, FCI-Max, BFCI, GRaSP-FCI, SP-FCI, GFCI, and LV-lite.
+GRaSP-FCI, SP-FCI, GFCI, and LV-lite.
 1. Added a new tool to the interface to allow one to calculate total effects given adjustment sets for linear models.
 1. Made some changes the MarkovCheckEditor.
     1. Replaced regex filtering by internal regex filtering that selects rows for Ind(x, y | Z) where x or y is a node selected from a dropdown (or all nodes).
