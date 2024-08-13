@@ -41,6 +41,7 @@ Forthcoming changes for 7.6.5
     1. Made several issue fixes to GridSearch to make it work better for large comparisons.
     1. Added a tab to GridSearch to allow the user to view the graphical models described in comparison tables.
     1. Optimized the final FCI rule.
+    1. Adjusted the repairFaultyPag() method in LV-Lite to guarantee that a legal PAG is output and added this option to FCI, FCI-Max, BFCI, GRaSP-FCI, SP-FCI, GFCI, and LV-lite.
 1. Added a new tool to the interface to allow one to calculate total effects given adjustment sets for linear models.
 1. Made some changes the MarkovCheckEditor.
     1. Replaced regex filtering by internal regex filtering that selects rows for Ind(x, y | Z) where x or y is a node selected from a dropdown (or all nodes).
