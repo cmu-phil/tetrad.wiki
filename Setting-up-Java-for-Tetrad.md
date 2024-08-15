@@ -2,7 +2,7 @@ First, click [here if you're already an **expert** at installing Java and want s
 
 If you are a non-expert, this page will explain how to install Java for Tetrad (if you need to).
 
-Note that as of January 2024, we will post all Tetrad jars using Corretto's Java JDK 17 and target language level 17 in the code.
+Note that as of January 2024, we will post all Tetrad jars using Corretto's Java JDK 21 and target language level 21 in the code.
 
 Some interesting background that might help you understand:
 
