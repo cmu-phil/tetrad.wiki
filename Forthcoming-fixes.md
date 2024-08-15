@@ -1,4 +1,4 @@
-Forthcoming changes for 7.6.5
+Changes for 7.6.5
 
 1. Expanded offerings in the Graph menus.
     1. Added a Highlights menu that allows various graph features to be highlighted in the graph.
