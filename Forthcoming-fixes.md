@@ -35,6 +35,7 @@ Main changes.
     - Introduced the PagCache class to store calculated PAGs for DAGs and DAGs for their calculated PAGs, for speed of lookup, so DagToPag only needs to be called once per DAG.
 1. Added missing Javadocs, corrected some errors.
 1. Made repairs to testwise deletion and optimized it.
+1. For Markov check, made ordered local Markov the default.
 
 Selected Minutiae.
 
