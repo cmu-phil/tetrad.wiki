@@ -1,9 +1,63 @@
 Changes for upcoming 7.6.6
 
-1. Made table counting classes for the chi-square and g-square tests immutable to be safe in multi-threaded environments in response to a worry discovered when moving to JDK 21.
-1. Made some updates to the implementation revision of the final FCI orientation rules in response to a review from Peter Spirtes.
+Main changes.
+
+1. Made some corrections to the implementation to the final FCI orientation rules in response to a review from Peter Spirtes.
+1. Updated discriminating path rule to make it more efficient.
+1. Refactored FciOrient to always use discriminating path rule.
+1. Reimplemented R8, R9, R10 in final FCI orientation rules for efficiency.
 1. Revised implementation of the AD Tree class and incorporated it into the Chi-Square and G-Square discrete independence tests as an alternative to sample counting.
-1. Revised DiscreteBicScore to ignore unattested categories for variables.
+1. Revised Discret
+eBicScore to ignore unattested categories for variables.
+1. Removed several "experimental" designations for algorithms.
+1. Added an implementation of CellTable using AD Trees for space-savings and switched discrete ChiSquare to use it. 
+1. Improved AdTree for efficiency and clarity.
+1. Improved MvpBicScore.
+1. Added InterruptedException to MarkovCheck and handling for it in several classes.
+1. Added method to calculate IDA-like distances for nodes.
+1. Added CpdagParentDistancesFromTrue class.
+1. Added column to bootstrap table to show edge properties.
+1. Refacted all sepset finding methods into a new class, SepsetFinder, and added several new new methods.
+1. Improved logging consistency across LV algorithms.
+1. Improved LvLite.
+1. Added "recursive msep" and "noncolliders only" options to MarkovCheckEditor.
+1. Added selection bias option to nodes in the graph editor.
+1. Adjusted DagToPag to account correctly for selection bias.
+1. Added method to produce data with selection nodes conditioned to > 0 as a new DataBox item.
+1. Refactored logic to find unshielded colliders and to R4 discriminating path orientations into a separate interface.
+1. Implemented the R0R0 methods for both test-based and DagToPag contexts.
+1. Added logic in R4 to handle the case of multiple discriminating paths between two nodes for the test-based implementation (using the msep path blocking method).
+1. Removed independence test caching for the IndTestFisherZ class, which was causing errors in places.
+1. Added nodewise Markov check methods.
+1. Did several optimizations for PAG-related functions to improve speed of interface.
+    - Cached some types of paths in the graph class.
+    - Replaced some depth-first methods with breadth-first equivalents.
+    - For looking for latent common causes, limited length of treks (correctly) to 3.
+    - Introduced the PagCache class to store calculated PAGs for DAGs and DAGs for their calculated PAGs, for speed of lookup.
+1. Added missing Javadocs, corrected some errors.
+
+
+Selected Minutiae.
+
+1. Made table counting classes for the chi-square and g-square tests immutable to be safe in multi-threaded environments in response to a worry discovered when moving to JDK 21.1. 
+1. Replaced block real matrix with MatrixUtils where used.
+1. Corrected pseudoinverse calculation.
+1. Improved fast adjacency search.
+1. Improved KCI implementation.
+1. Removed Meek verbose flag where used.
+1. In MultiDimensionalIntTable and CellTable, replaced Longs with Integers to save space.
+1. Added "no rows" check to ChiSquareTable for efficiency.
+1. Improved MnlrLilklihood and MvpLikelihood.
+1. In AdTree, refactored Subdivision class to use Java record.
+1. Added validation checks to AdTree.
+1. Added bootstrap row sampling to MarkovCheck and AdTree.
+1. Handled empty total effects in various methods.
+1. Corrected some edge marking logic in AbstractWorkbench.
+1. Refactored compareTo() method in IndependenceFact for efficiency.
+1. Added menu items to the Search box to save graphs in various formats.
+
+
+
 
 
 
