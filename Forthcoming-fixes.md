@@ -7,8 +7,7 @@ Main changes.
 1. Refactored FciOrient to always use discriminating path rule.
 1. Reimplemented R8, R9, R10 in final FCI orientation rules for efficiency.
 1. Revised implementation of the AD Tree class and incorporated it into the Chi-Square and G-Square discrete independence tests as an alternative to sample counting.
-1. Revised Discret
-eBicScore to ignore unattested categories for variables.
+1. Revised DiscreteBicScore to ignore unattested categories for variables.
 1. Removed several "experimental" designations for algorithms.
 1. Added an implementation of CellTable using AD Trees for space-savings and switched discrete ChiSquare to use it. 
 1. Improved AdTree for efficiency and clarity.
@@ -33,7 +32,7 @@ eBicScore to ignore unattested categories for variables.
     - Cached some types of paths in the graph class.
     - Replaced some depth-first methods with breadth-first equivalents.
     - For looking for latent common causes, limited length of treks (correctly) to 3.
-    - Introduced the PagCache class to store calculated PAGs for DAGs and DAGs for their calculated PAGs, for speed of lookup.
+    - Introduced the PagCache class to store calculated PAGs for DAGs and DAGs for their calculated PAGs, for speed of lookup, so DagToPag only needs to be called once per DAG.
 1. Added missing Javadocs, corrected some errors.
 
 
@@ -43,7 +42,7 @@ Selected Minutiae.
 1. Replaced block real matrix with MatrixUtils where used.
 1. Corrected pseudoinverse calculation.
 1. Improved fast adjacency search.
-1. Improved KCI implementation.
+1. Improved KCI implementation. (Still needs work.)
 1. Removed Meek verbose flag where used.
 1. In MultiDimensionalIntTable and CellTable, replaced Longs with Integers to save space.
 1. Added "no rows" check to ChiSquareTable for efficiency.
@@ -56,8 +55,11 @@ Selected Minutiae.
 1. Refactored compareTo() method in IndependenceFact for efficiency.
 1. Added menu items to the Search box to save graphs in various formats.
 
+To do:
 
-
+1. Get final bootstrapping changes from Kevin and Jessi.
+1. Clarify legal PAG check with Peter. (I.e., why am I missing tail endpoints still?)
+1. Update documentation.
 
 
 
