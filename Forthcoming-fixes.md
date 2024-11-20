@@ -32,7 +32,7 @@ Main changes.
     - Cached some types of paths in the graph class.
     - Replaced some depth-first methods with breadth-first equivalents.
     - For looking for latent common causes, limited length of treks (correctly) to 3.
-    - Introduced the PagCache class to store calculated PAGs for DAGs and DAGs for their calculated PAGs, for speed of lookup, so DagToPag only needs to be called once per DAG.
+    - Introduced the PagCache class to store calculated PAGs for DAGs and DAGs for their calculated PAGs, for speed of lookup, so DagToPag only needs to be called once per DAG and that statistics that require a DAG can get one.
 1. Added missing Javadocs, corrected some errors.
 1. Made repairs to testwise deletion and optimized it.
 1. For Markov check, made ordered local Markov the default.
