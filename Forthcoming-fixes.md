@@ -28,7 +28,7 @@ Main changes.
 1. Added logic in R4 to handle the case of multiple discriminating paths between two nodes for the test-based implementation (using the msep path blocking method).
 1. Removed independence test caching for the IndTestFisherZ class, which was causing errors in places.
 1. Added nodewise Markov check methods.
-1. Did several optimizations for PAG-related functions to improve speed of interface.
+1. Did several optimizations for PAG-related functions to improve speed of interface, aiming at PAGs with 100 nodes plus 10 latent common causes, with an average degree of 10.
     - Cached some types of paths in the graph class.
     - Replaced some depth-first methods with breadth-first equivalents.
     - For looking for latent common causes, limited length of treks (correctly) to 3.
