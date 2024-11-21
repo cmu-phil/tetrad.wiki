@@ -13,7 +13,7 @@ Main changes.
 1. Improved AdTree for efficiency and clarity.
 1. Improved MvpBicScore.
 1. Added InterruptedException to MarkovCheck and handling for it in several classes.
-1. Added method to calculate IDA-like distances for nodes.
+1. Added an IDA editor to calculate IDA and IDA-like average distances of parameter values from true values.
 1. Added CpdagParentDistancesFromTrue class.
 1. Added column to bootstrap table to show edge properties.
 1. Refacted all sepset finding methods into a new class, SepsetFinder, and added several new new methods.
