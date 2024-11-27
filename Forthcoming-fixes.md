@@ -36,6 +36,7 @@ Main changes.
 1. Added missing Javadocs, corrected some errors.
 1. Made repairs to testwise deletion and optimized it.
 1. For Markov check, made ordered local Markov the default.
+1. Updated Conditional Correlation Test.
 
 Selected Minutiae.
 
@@ -55,7 +56,6 @@ Selected Minutiae.
 1. Corrected some edge marking logic in AbstractWorkbench.
 1. Refactored compareTo() method in IndependenceFact for efficiency.
 1. Added menu items to the Search box to save graphs in various formats.
-1. Updated Conditional Correlation Test.
 
 To do:
 
