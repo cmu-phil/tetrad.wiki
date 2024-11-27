@@ -36,7 +36,8 @@ Main changes.
 1. Added missing Javadocs, corrected some errors.
 1. Made repairs to testwise deletion and optimized it.
 1. For Markov check, made ordered local Markov the default.
-1. Updated Conditional Correlation Test.
+1. Added Polynomial Basis BIC Score (PC-BIC). This adds columns for a truncated polynomial basis (x, x^2,...,x^p) to the data and adjusts the Degenerate Gaussian BIC Score (DB-BIC) to treat these per variable as an ensemble. Discrete variable are handled as in DG, so this will work for mixed data.
+1. Simplified, updated, and tuned the Conditional Correlation Test.
 
 Selected Minutiae.
 
