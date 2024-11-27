@@ -55,6 +55,7 @@ Selected Minutiae.
 1. Corrected some edge marking logic in AbstractWorkbench.
 1. Refactored compareTo() method in IndependenceFact for efficiency.
 1. Added menu items to the Search box to save graphs in various formats.
+1. Updated Conditional Correlation Test.
 
 To do:
 
