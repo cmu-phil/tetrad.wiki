@@ -33,11 +33,14 @@ Main changes.
     - Replaced some depth-first methods with breadth-first equivalents.
     - For looking for latent common causes, limited length of treks (correctly) to 3.
     - Introduced the PagCache class to store calculated PAGs for DAGs and DAGs for their calculated PAGs, for speed of lookup, so DagToPag only needs to be called once per DAG and that statistics that require a DAG can get one.
-1. Added missing Javadocs, corrected some errors.
+1. Added missing Javadocs and corrected some errors.
 1. Made repairs to testwise deletion and optimized it.
-1. For Markov check, made ordered local Markov the default.
-1. Added Polynomial Basis BIC Score (PC-BIC). This adds columns for a truncated polynomial basis (x, x^2,...,x^p) to the data and adjusts the Degenerate Gaussian BIC Score (DB-BIC) to treat these per variable as an ensemble. Discrete variable are handled as in DG, so this will work for mixed data.
+1. For the Markov check, made the ordered local Markov the default.
+1. Added Polynomial Basis BIC Score (PC-BIC). This adds columns for a truncated polynomial basis (x, x^2,...,x^p) to the data and adjusts the Degenerate Gaussian BIC Score (DB-BIC) to treat these per variable as an ensemble. Discrete variables are handled as in DG, so this will work for mixed data.
 1. Simplified, updated, and tuned the Conditional Correlation Test, which is correct for general additive models.
+1. Added (experimental) BasisFunctionBicScore, allowing score-based algorithms to handle nonlinear models.
+1. Fixed outstanding bugs in the KCI test.
+1. Added graph saving menu items to the Search box (user request).
 
 Selected Minutiae.
 
