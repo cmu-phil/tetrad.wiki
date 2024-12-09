@@ -2,11 +2,11 @@ Changes for upcoming 7.6.6
 
 Main changes.
 
-1. Made some corrections to the implementation to the final FCI orientation rules in response to a review from Peter Spirtes.
-1. Updated discriminating path rule to make it more efficient.
-1. Refactored FciOrient to always use discriminating path rule.
+1. Made some corrections to implementing the final FCI orientation rules in response to a review from Peter Spirtes.
+1. Updated the discriminating path rule to make it more efficient.
+1. Refactored FciOrient to always use the discriminating path rule.
 1. Reimplemented R8, R9, R10 in final FCI orientation rules for efficiency.
-1. Revised implementation of the AD Tree class and incorporated it into the Chi-Square and G-Square discrete independence tests as an alternative to sample counting.
+1. Revised the AD Tree class implementation and incorporated it into the Chi-Square and G-Square discrete independence tests as an alternative to sample counting.
 1. Revised DiscreteBicScore to ignore unattested categories for variables.
 1. Removed several "experimental" designations for algorithms.
 1. Added an implementation of CellTable using AD Trees for space-savings and switched discrete ChiSquare to use it. 
@@ -15,7 +15,7 @@ Main changes.
 1. Added InterruptedException to MarkovCheck and handling for it in several classes.
 1. Added an IDA editor to calculate IDA and IDA-like average distances of parameter values from true values.
 1. Added CpdagParentDistancesFromTrue class.
-1. Added column to bootstrap table to show edge properties.
+1. I added a column to the bootstrap table to show edge properties.
 1. Refacted all sepset finding methods into a new class, SepsetFinder, and added several new new methods.
 1. Improved logging consistency across LV algorithms.
 1. Improved LvLite.
@@ -37,25 +37,25 @@ Main changes.
 1. Made repairs to testwise deletion and optimized it.
 1. For the Markov check, made the ordered local Markov the default.
 1. Added Polynomial Basis BIC Score (PC-BIC). This adds columns for a truncated polynomial basis (x, x^2,...,x^p) to the data and adjusts the Degenerate Gaussian BIC Score (DB-BIC) to treat these per variable as an ensemble. Discrete variables are handled as in DG, so this will work for mixed data.
-1. Simplified, updated, and tuned the Conditional Correlation Test, which is correct for general additive models.
+1. Simplified, updated, and tuned the Conditional Correlation Test for general additive models.
 1. Added (experimental) BasisFunctionBicScore, allowing score-based algorithms to handle nonlinear models.
-1. Fixed outstanding bugs in the KCI test.
+1. Optimized KCI using the EMJL matrix library.
 1. Added graph saving menu items to the Search box (user request).
 
 Selected Minutiae.
 
 1. Made table counting classes for the chi-square and g-square tests immutable to be safe in multi-threaded environments in response to a worry discovered when moving to JDK 21.1. 
-1. Replaced block real matrix with MatrixUtils where used.
+1. The block real matrix was replaced with MatrixUtils where used.
 1. Corrected pseudoinverse calculation.
 1. Improved fast adjacency search.
 1. Improved KCI implementation. (Still needs work.)
-1. Removed Meek verbose flag where used.
-1. In MultiDimensionalIntTable and CellTable, replaced Longs with Integers to save space.
+1. Removed the Meek verbose flag where used.
+1. In MultiDimensionalIntTable and CellTable, Longs with Integers to save space.
 1. Added "no rows" check to ChiSquareTable for efficiency.
 1. Improved MnlrLilklihood and MvpLikelihood.
-1. In AdTree, refactored Subdivision class to use Java record.
+1. In AdTree, the Subdivision class was refactored to use the Java record.
 1. Added validation checks to AdTree.
-1. Added bootstrap row sampling to MarkovCheck and AdTree.
+1. Bootstrap row sampling was added to MarkovCheck and AdTree.
 1. Handled empty total effects in various methods.
 1. Corrected some edge marking logic in AbstractWorkbench.
 1. Refactored compareTo() method in IndependenceFact for efficiency.
@@ -64,7 +64,6 @@ Selected Minutiae.
 To do:
 
 1. Get final bootstrapping changes from Kevin and Jessi.
-1. Clarify legal PAG check with Peter. (I.e., why am I missing tail endpoints still?)
 1. Update documentation.
 
 
