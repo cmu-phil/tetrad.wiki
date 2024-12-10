@@ -41,6 +41,8 @@ Main changes.
 1. Added (experimental) BasisFunctionBicScore, allowing score-based algorithms to handle nonlinear models.
 1. Optimized KCI using the EMJL matrix library.
 1. Added graph saving menu items to the Search box (user request).
+1. Adjusted the Markov Checker interface for KCI so that new samples aren't calculated until clicking the Sample button.
+1. A checkbox was added in the Markov Checker interface so the user can request that the dependent distribution be calculated.
 
 Selected Minutiae.
 
