@@ -43,6 +43,7 @@ Main changes.
 1. Added graph saving menu items to the Search box (user request).
 1. Adjusted the Markov Checker interface for KCI so that new samples aren't calculated until clicking the Sample button.
 1. A checkbox was added in the Markov Checker interface so the user can request that the dependent distribution be calculated.
+1. To accommodate KCI and large searches, threading in the FAS algorithm (used by PC and FCI) was adjusted to allow the algorithm to stop properly with an interrupt signal.
 
 Selected Minutiae.
 
