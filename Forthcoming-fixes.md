@@ -1,4 +1,4 @@
-Changes for upcoming 7.6.6
+Changes for 7.6.6
 
 Main changes.
 
