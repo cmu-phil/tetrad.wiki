@@ -64,10 +64,5 @@ Selected Minutiae.
 1. Refactored compareTo() method in IndependenceFact for efficiency.
 1. Added menu items to the Search box to save graphs in various formats.
 
-To do:
-
-1. Get final bootstrapping changes from Kevin and Jessi.
-1. Update documentation.
-
 
 
