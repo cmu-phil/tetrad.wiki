@@ -5,9 +5,9 @@ I got out of the habit of writing down all the changes made; let me try to get b
 Larger changes:
 
 1. Added a new component to the interface to expand discrete variables into categorical indicator columns.
+1. Fisher combined p-values were added to the Markov checker.
 
 Small fixes
 
 1. Added option to do sampling without replacement to the bootstrap editor in the interface.
 1. Updated the calculation of the median of an array.
-1. Fisher combined p-values were added to the Markov checker.
