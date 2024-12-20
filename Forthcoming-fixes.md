@@ -1,7 +1,5 @@
 Changes for upcoming version 7.6.7.
 
-I got out of the habit of writing down all the changes made; let me try to get back into the habit. -JR
-
 Larger changes:
 
 1. Added a new component to the interface to expand discrete variables into categorical indicator columns.
