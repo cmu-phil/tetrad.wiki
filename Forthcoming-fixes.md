@@ -6,6 +6,9 @@ Larger changes:
 
 1. Added a new component to the interface to expand discrete variables into categorical indicator columns.
 1. Fisher combined p-values were added to the Markov checker.
+1. Updated all matrix operations to the EJML library because of the improved performance it gives.
+1. Removed all other matrix libraries by translating or removing old code that used them.
+1. Removed the deprecated MGM algorithm. Anyone wishing to use it will need to use version 7.6.6, the last version containing it.
 
 Small fixes
 
