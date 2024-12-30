@@ -6,9 +6,10 @@ Larger changes:
 1. Fisher combined p-values were added to the Markov checker.
 1. Updated all matrix operations to the EJML library because of the improved performance it gives.
 1. Removed all other matrix libraries by translating or removing old code that used them.
-1. Removed the deprecated MGM algorithm. Anyone wishing to use it will need to use version 7.6.6, the last version containing it.
+1. Removed the deprecated MGM algorithm. Anyone wishing to use it must use version 7.6.6, the last version containing it.
+1. Added an implementation of post-nonlinear simulation. In the Tetrad interface, this uses random Taylor series for post-nonlinear functions with linear combinations of parents plus Beta noises for the causal functions.
 
-Small fixes
+Small fixes:
 
 1. Added option to do sampling without replacement to the bootstrap editor in the interface.
 1. Updated the calculation of the median of an array.
