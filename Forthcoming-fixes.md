@@ -7,9 +7,9 @@ Larger changes:
 1. Updated all matrix operations to the EJML library because of the improved performance it gives.
 1. Removed all other matrix libraries by translating or removing old code that used them.
 1. Removed the deprecated MGM algorithm. Anyone wishing to use it must use version 7.6.6, the last version containing it.
-1. Added a simulator for functional causal models (Zhang et al. 2015), for Xi = fi(Pa(Xi), ei), ei _||_ Pa(Xi).
-1. Added a simulator for continuous additive causal models (Peters et al., 2014), Xi = fi(Pa(Xi)) + ei, ei _||_ Pa(Xi).
-1. Added a simulator for post-nonlinear causal models (Zhang & Hyvarinen 2009), Xi = f2i(f1i(Pa(Xi) + ei), f2i invertible, ei _||_ Pa(Xi).
+1. Added a simulator for functional causal models (Zhang et al. 2015), for Xi = fi(Pa(Xi), ei), Ind(ei, Pa(Xi)).
+1. Added a simulator for continuous additive causal models (Peters et al., 2014), Xi = fi(Pa(Xi)) + ei, Ind(ei, Pa(Xi)).
+1. Added a simulator for post-nonlinear causal models (Zhang & Hyvarinen 2009), Xi = f2i(f1i(Pa(Xi) + ei), f2i invertible, Ind(ei, Pa(Xi)).
 
 Small fixes:
 
