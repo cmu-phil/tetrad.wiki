@@ -1,6 +1,6 @@
 Changes for upcoming version 7.6.7.
 
-Larger changes:
+New features:
 
 1. Added a new component to the interface to expand discrete variables into categorical indicator columns.
 1. Fisher combined p-values were added to the Markov checker.
