@@ -1,4 +1,7 @@
 Changes for upcoming version 7.6.7.
+Note interim snapshot builds are available. See:
+
+https://s01.oss.sonatype.org/content/repositories/snapshots/io/github/cmu-phil/tetrad-gui/7.6.7-SNAPSHOT/
 
 New features:
 
@@ -11,7 +14,11 @@ New features:
 1. Added a simulator for continuous additive causal models (Peters et al., 2014), Xi = fi(Pa(Xi)) + ei, Ind(ei, Pa(Xi)).
 1. Added a simulator for post-nonlinear causal models (Zhang & Hyvarinen 2009), Xi = f2i(f1i(Pa(Xi) + ei), f2i invertible, Ind(ei, Pa(Xi)).
 1. Added a simulator for the nonlinear function of linear (NFL) case, with noises added additively or post-nonlinearly.
+1. Added a MultilayerPerceptionNetwork (MPN) simulator for general non-parametric SEM models.
 1. Updated FOFC to remove bugs and streamline.
+1. Added new implementations of CCA, Bollen-Ting, and Wishart, translated from Python code by B. Andrews.
+1. Added a new implementation of the CCA rank estimator, following the Python code of B. Andrews.
+1. Added BasisFunctionScore and BasisFunctionLrtTest to handle search (using, e.g., BOSS) for nonlinear SEM models.
 1. Updated Mimbuild to remove bugs and streamline.
 
 Small fixes:
