@@ -11,6 +11,8 @@ New features:
 1. Added a simulator for continuous additive causal models (Peters et al., 2014), Xi = fi(Pa(Xi)) + ei, Ind(ei, Pa(Xi)).
 1. Added a simulator for post-nonlinear causal models (Zhang & Hyvarinen 2009), Xi = f2i(f1i(Pa(Xi) + ei), f2i invertible, Ind(ei, Pa(Xi)).
 1. Added a simulator for the nonlinear function of linear (NFL) case, with noises added additively or post-nonlinearly.
+1. Updated FOFC to remove bugs and streamline.
+1. Updated Mimbuild to remove bugs and streamline.
 
 Small fixes:
 
