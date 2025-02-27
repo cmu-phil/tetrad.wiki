@@ -13,17 +13,22 @@ New features:
 1. Added a simulator for functional causal models (Zhang et al. 2015), for Xi = fi(Pa(Xi), ei), Ind(ei, Pa(Xi)).
 1. Added a simulator for continuous additive causal models (Peters et al., 2014), Xi = fi(Pa(Xi)) + ei, Ind(ei, Pa(Xi)).
 1. Added a simulator for post-nonlinear causal models (Zhang & Hyvarinen 2009), Xi = f2i(f1i(Pa(Xi) + ei), f2i invertible, Ind(ei, Pa(Xi)).
-1. A simulator for the nonlinear function of linear (NFL) case was added, with noises added additively or post-nonlinearly.
-1. Added a MultilayerPerceptionNetwork (MPN) simulator for general non-parametric SEM models.
+1. Added a CausalPerceptronNetworkDji simulator for general non-parametric SEM models.
 1. Updated FOFC to remove bugs and streamline.
 1. Added new implementations of CCA, Bollen-Ting, and Wishart, translated from Python code by B. Andrews.
 1. Added a new implementation of the CCA rank estimator, following the Python code of B. Andrews.
-1. Added BasisFunctionScore and BasisFunctionLrtTest to handle search (using, e.g., BOSS) for nonlinear SEM models.
+1. Added BF-BIC and BF-LRT to handle search (using, e.g., BOSS or PC) for nonlinear SEM models.
+1. Added full-sample and covariance-based variants for BF-BIC and BF-LRT.
 1. Updated Mimbuild to remove bugs and streamline.
 1. Fixed a bug in DAG to PAG with selection variables.
 1. Added sensitivity to selection variables to the M-separation test so that, e.g., FCI now gets correct PAGs with selection variables.
+1. Added class OrderedLocalMarkovProperty, to generate an IM for a MAG that implies global Markov.
 
 Small fixes:
 
 1. Added option to do sampling without replacement to the bootstrap editor in the interface.
 1. Updated the calculation of the median of an array.
+1. Added num tests dependent under H0 and H1 to Markov checker interface statistics.
+1. Added optional seed parameter to random graph generation methods for reproducibility.
+1. Removed unused parameters from BF-BIC and BF-LRT.
+1. Added regularization to scoring and testing methods.
