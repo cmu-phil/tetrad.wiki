@@ -23,6 +23,8 @@ New features:
 1. Fixed a bug in DAG to PAG with selection variables.
 1. Added sensitivity to selection variables to the M-separation test so that, e.g., FCI now gets correct PAGs with selection variables.
 1. Added class OrderedLocalMarkovProperty, to generate an IM for a MAG that implies global Markov.
+1. Clarified PAG repair pipeline for outputting a legal PAG from LV methods that do not currently reliably do so.'
+1. Added Dm and DmFcit implementations to search for intermediate latents.
 
 Small fixes:
 
@@ -32,3 +34,8 @@ Small fixes:
 1. Added optional seed parameter to random graph generation methods for reproducibility.
 1. Removed unused parameters from BF-BIC and BF-LRT.
 1. Added regularization to scoring and testing methods.
+1. Added DataSetHelper class to assist in transferring mixed data files from R to Java.
+1. Renamed LV-Lite to FCIT (FCI-Targeted) and made it an experimental algorithm.
+1. Removed deadweight test and score wrappers from the codebase.
+1. Consolidated recursive path blocking and recursive R4 code into their own classes; removed related dead code.
+1. In Markov Checker, persisting state for the conditioning set type selected.
