@@ -1,4 +1,4 @@
-Changes for upcoming version 7.6.7.
+Changes for version 7.6.7.
 Note interim snapshot builds are available. See:
 
 https://s01.oss.sonatype.org/content/repositories/snapshots/io/github/cmu-phil/tetrad-gui/7.6.7-SNAPSHOT/
@@ -25,6 +25,19 @@ New features:
 1. Added class OrderedLocalMarkovProperty, to generate an IM for a MAG that implies global Markov.
 1. Clarified PAG repair pipeline for outputting a legal PAG from LV methods that do not currently reliably do so.'
 1. Added Dm and DmFcit implementations to search for intermediate latents.
+1. Fixed a bug in the "guarantee CPDAG" option for PC where it was possible that the step of adding unshielded colliders to the graph could itself result in a cycle.
+1. Fixed the calculation of structural Hamming distance.
+1. Fixed implementation of FCIT so that it passes an Oracle test while at the same time always outputting a legal PAG for unfaithful cases by post-pending the FCI adjacency removal rule to the end of the algorithm.
+1. Fixed implementation of Zhang's PAG->MAG choice so that a legal MAG is always produced.
+1. Fixed bugs in the DAG to PAG algorithm.
+1. Fixed implementation of inducing path calculation so that a DAG->PAG->MAG calculation always succeeds.
+1. Changed name of LV-Dumb to BOSS-POD (BOSS PAG OF DAG).
+1. Fixed recursive blocking to always output a blocking set.
+1. Fixed the recursive discriminating path rule to always agree with the greedy discriminating path rule by invoking the greedy rule when the recursive rule fails to produce a sepset.
+1. Added depth and complete ruleset parameters to all latent variable algorithms that can use them.
+1. Removed buggy independence fact caching mechanism from the Fisher Z test.
+1. Fixed buggy R3, R4, R5, and R9 rules for the complete final FCI orientation.
+
 
 Small fixes:
 
@@ -39,3 +52,5 @@ Small fixes:
 1. Removed deadweight test and score wrappers from the codebase.
 1. Consolidated recursive path blocking and recursive R4 code into their own classes; removed related dead code.
 1. In Markov Checker, persisting state for the conditioning set type selected.
+1. Removed use of the "preserve Markov" option for FCIT.
+1. Renamed "use pseudoinverse" property to "enable regularization" for clarity.
