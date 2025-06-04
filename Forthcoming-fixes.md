@@ -27,7 +27,7 @@ New features:
 1. Added Dm and DmFcit implementations to search for intermediate latents.
 1. Fixed a bug in the "guarantee CPDAG" option for PC where it was possible that the step of adding unshielded colliders to the graph could itself result in a cycle.
 1. Fixed the calculation of structural Hamming distance.
-1. Fixed implementation of FCIT so that it passes an Oracle test while at the same time always outputting a legal PAG for unfaithful cases by post-pending the FCI adjacency removal rule to the end of the algorithm.
+1. Fixed implementation of FCIT so that it passes an Oracle test while at the same time always outputting a legal PAG.
 1. Fixed implementation of Zhang's PAG->MAG choice so that a legal MAG is always produced.
 1. Fixed bugs in the DAG to PAG algorithm.
 1. Fixed implementation of inducing path calculation so that a DAG->PAG->MAG calculation always succeeds.
