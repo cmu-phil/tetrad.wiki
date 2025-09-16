@@ -11,11 +11,21 @@ New features:
 1. Added full implementation of the RCIT (Randomized Conditional Independence Test) and RCoT (unconditional variant) with support for multiple approximation methods (Gamma, Chi-square, HBE, LPB4, Permutation).
 1. Exposed new RCIT parameters in the interface and config (RCIT_LAMBDA, RCIT_MODE, RCIT_PERMUTATIONS, RCIT_APPROX, RCIT_CENTER_FEATURES, RCIT_NUM_FEATURES, RCIT_NUM_FEATURES_XY, RCIT_NUM_FEATURES_Z) for fine-grained control, fully documented in the manual.
 1. Added robustness improvements to covariance handling in kernel-based tests, ensuring compatibility with EJML 0.44.0 and improved numerical stability.
-1. General cleanup of independence-test wrappers (RCIT, KCI, GIN), harmonizing parameter handling and improving verbose output for debugging.
-1. Added new latent variable clustering searches (TSC, BPC, RLCD, and related methods), providing multiple strategies for discovering latent structure from measurement data.
+1. Added a translation of RCIT (Randomized Conditional Independence Test, Strobl) from Python (which was translated from the original R).
+1. Added a new implementation of KCI (Kernel Conditional Independence, Zhang), motivated by the implementation of the same in Python.
+1. Added an implementation of the GIN (Generalized Independent Noise) algorithm.
+1. Added a new latent variable clustering search (TSC, Trek Separation Clusters) and new implementations of BPC (Build Pure Clusters), FOFC (Find One Factor Clusters), FTFC (Find Two Factor Clusters), and a generalization of GFFC (Generalized Find Factor Clusters) of FOFC and FTFC, providing multiple strategies for discovering latent clusterings from measurement data.
+1. Added new buttons and boxes to the Tetrad interface for searching for latent clusters and latent structure.
 1. Integrated new Mimbuild-Bollen and Mimbuild-PCA implementations, offering alternative approaches for latent measurement model construction with corresponding interface parameters.
+1. Revised the random Multiple Indicators Model (MIM) graph generator to allow for more flexible generation of random MIMs with arbitrary ranks.
 1. Extended latent clustering search to support rank-based tests, clique detection, and improved handling of patchy or overlapping latent structures.
+1. Allowed knowledge to be defined over latent cluster variables.
 1. Expanded simulation tools for latent variable models, including flexible latent group specifications and random MIM generators.
+1. Added an effective sample size (ESS) parameter to all tests and scores that appear in the interface.
+1. Implemented a general False Discovery Rate (FDR) independence test wrapper that can be used anywhere a test is being used, and added this option to all constraint-based algorithms in the interface.
+1. Added new implementations of the PC-style algorithms by incorporating sepset, conservative, and max-P options for PC and FCI. Made the max-P option the default based on performance.
+1. Implemented a new graph type for time lag models that repeats edges across time lags automatically and used this to produce updated implementations of SVAR-FCI and SVAR-BOSS.
+1. Implemented the causal unmixing algorithm of Zhang and Gymour that decomposes datasets into mixture components with unique causal structures. 
 
 Bug fixes / Technical improvements:
 1. Fixed eigenvalue/eigenvector handling in kernel-based tests by migrating to SimpleEVD in EJML 0.44.0, eliminating deprecated API usage.
@@ -26,3 +36,6 @@ Bug fixes / Technical improvements:
 1. Updated parameter plumbing for independence tests: all new RCIT options now flow automatically through the Params/Parameters system and are surfaced in the manual.
 1. Minor interface fixes to prevent empty/null dataset names from being dropped in result graph labels.
 1. Improved verbose logging for independence tests (RCIT, KCI, GIN) to show variable triplets, p-values, and early termination conditions.
+1. Fixed bug preventing some latent structure graphical models from being edited in the interface.
+1. Fixed a bug in the interface preventing time lag model specifications from playing nicely across session boxes.
+
