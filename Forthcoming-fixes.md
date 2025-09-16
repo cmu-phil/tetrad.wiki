@@ -10,9 +10,12 @@ New features:
 1. Expanded unit tests to cover expected vs. spurious independencies in cyclic SEMs, improving robustness of regression checks.
 1. Added full implementation of the RCIT (Randomized Conditional Independence Test) and RCoT (unconditional variant) with support for multiple approximation methods (Gamma, Chi-square, HBE, LPB4, Permutation).
 1. Exposed new RCIT parameters in the interface and config (RCIT_LAMBDA, RCIT_MODE, RCIT_PERMUTATIONS, RCIT_APPROX, RCIT_CENTER_FEATURES, RCIT_NUM_FEATURES, RCIT_NUM_FEATURES_XY, RCIT_NUM_FEATURES_Z) for fine-grained control, fully documented in the manual.
-1. Revised search editor groundwork: planning transition from flat radio-button subsets to tabbed categories for algorithms, reducing clutter in large algorithm lists.
 1. Added robustness improvements to covariance handling in kernel-based tests, ensuring compatibility with EJML 0.44.0 and improved numerical stability.
 1. General cleanup of independence-test wrappers (RCIT, KCI, GIN), harmonizing parameter handling and improving verbose output for debugging.
+1. Added new latent variable clustering searches (TSC, BPC, RLCD, and related methods), providing multiple strategies for discovering latent structure from measurement data.
+1. Integrated new Mimbuild-Bollen and Mimbuild-PCA implementations, offering alternative approaches for latent measurement model construction with corresponding interface parameters.
+1. Extended latent clustering search to support rank-based tests, clique detection, and improved handling of patchy or overlapping latent structures.
+1. Expanded simulation tools for latent variable models, including flexible latent group specifications and random MIM generators.
 
 Bug fixes / Technical improvements:
 1. Fixed eigenvalue/eigenvector handling in kernel-based tests by migrating to SimpleEVD in EJML 0.44.0, eliminating deprecated API usage.
