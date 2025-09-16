@@ -26,6 +26,7 @@ New features:
 1. Added new implementations of the PC-style algorithms by incorporating sepset, conservative, and max-P options for PC and FCI. Made the max-P option the default based on performance.
 1. Implemented a new graph type for time lag models that repeats edges across time lags automatically and used this to produce updated implementations of SVAR-FCI and SVAR-BOSS.
 1. Implemented the causal unmixing algorithm of Zhang and Gymour that decomposes datasets into mixture components with unique causal structures. 
+1. Added recursive blocking algorithm for adjustment set discovery, along with soundness and completeness verification hooks.
 
 Bug fixes / Technical improvements:
 1. Fixed eigenvalue/eigenvector handling in kernel-based tests by migrating to SimpleEVD in EJML 0.44.0, eliminating deprecated API usage.
@@ -38,4 +39,5 @@ Bug fixes / Technical improvements:
 1. Improved verbose logging for independence tests (RCIT, KCI, GIN) to show variable triplets, p-values, and early termination conditions.
 1. Fixed bug preventing some latent structure graphical models from being edited in the interface.
 1. Fixed a bug in the interface preventing time lag model specifications from playing nicely across session boxes.
+1. Patched ICA-LingD to stop throwing exceptions and stabilized its behavior; we also noted ICA-based methods are now usable, albeit demoted in importance compared to DirectLiNGAM.
 
