@@ -25,7 +25,8 @@ New features:
 1. Implemented a general False Discovery Rate (FDR) independence test wrapper that can be used anywhere a test is being used, and added this option to all constraint-based algorithms in the interface.
 1. Added new implementations of the PC-style algorithms by incorporating sepset, conservative, and max-P options for PC and FCI. Made the max-P option the default based on performance.
 1. Implemented a new graph type for time lag models that repeats edges across time lags automatically and used this to produce updated implementations of SVAR-FCI and SVAR-BOSS.
-1. Implemented the causal unmixing algorithm of Zhang and Gymour that decomposes datasets into mixture components with unique causal structures. 
+1. Implemented the causal unmixing algorithm of Zhang and Gymour that decomposes datasets into mixture components with unique causal structures and added to the interface as a new Data Manipulation item.
+1. Added the ability of the Search box to do searches for multiple datasets in the Data box and present their results in a tabbed pane that the user can navigate, inside the Search box. Useful if the user generates multiple runs in the simulation box or performs a causal unmixing of a dataset into multiple datasets, for example.
 1. Added recursive blocking algorithm for adjustment set discovery, along with soundness and completeness verification hooks.
 
 Bug fixes / Technical improvements:
