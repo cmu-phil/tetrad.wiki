@@ -1,4 +1,4 @@
-Changes for version 7.6.9
+Changes for forthcoming version 7.6.9
 
 New features:
 
