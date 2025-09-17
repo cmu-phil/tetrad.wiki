@@ -31,13 +31,9 @@ New features:
 
 Bug fixes / Technical improvements:
 1. Fixed eigenvalue/eigenvector handling in kernel-based tests by migrating to SimpleEVD in EJML 0.44.0, eliminating deprecated API usage.
-1. Corrected covariance and residual handling in RCIT implementation to ensure valid positive semidefinite matrices and reliable approximations.
 1. Improved numerical stability of test statistics by enforcing minimum ridge values (lambda ≥ 1e-12).
-1. Fixed permutation test logic in RCIT to properly resample residual features, yielding correct p-values under the null.
 1. Standardized z-scoring (ddof=1) across all kernel-based tests for consistent variance estimation.
-1. Updated parameter plumbing for independence tests: all new RCIT options now flow automatically through the Params/Parameters system and are surfaced in the manual.
 1. Minor interface fixes to prevent empty/null dataset names from being dropped in result graph labels.
-1. Improved verbose logging for independence tests (RCIT, KCI, GIN) to show variable triplets, p-values, and early termination conditions.
 1. Fixed bug preventing some latent structure graphical models from being edited in the interface.
 1. Fixed a bug in the interface preventing time lag model specifications from playing nicely across session boxes.
 1. Patched ICA-LingD to stop throwing exceptions and stabilized its behavior; we also noted ICA-based methods are now usable, albeit demoted in importance compared to DirectLiNGAM.
