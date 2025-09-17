@@ -14,6 +14,7 @@ New features:
 1. Added a translation of RCIT (Randomized Conditional Independence Test, Strobl) from Python (which was translated from the original R).
 1. Added a new implementation of KCI (Kernel Conditional Independence, Zhang), motivated by the implementation of the same in Python.
 1. Added an implementation of the GIN (Generalized Independent Noise) algorithm.
+1. Added the GIN (Residual Independence) independence test as well.
 1. Added a new latent variable clustering search (TSC, Trek Separation Clusters) and new implementations of BPC (Build Pure Clusters), FOFC (Find One Factor Clusters), FTFC (Find Two Factor Clusters), and a generalization of GFFC (Generalized Find Factor Clusters) of FOFC and FTFC, providing multiple strategies for discovering latent clusterings from measurement data.
 1. Added new buttons and boxes to the Tetrad interface for searching for latent clusters and latent structure.
 1. Integrated new Mimbuild-Bollen and Mimbuild-PCA implementations, offering alternative approaches for latent measurement model construction with corresponding interface parameters.
