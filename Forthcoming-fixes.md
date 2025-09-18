@@ -29,7 +29,7 @@ New features:
 1. Implemented the causal unmixing algorithm of Zhang and Gymour that decomposes datasets into mixture components with unique causal structures and added to the interface as a new Data Manipulation item.
 1. Added the ability of the Search box to do searches for multiple datasets in the Data box and present their results in a tabbed pane that the user can navigate, inside the Search box. Useful if the user generates multiple runs in the simulation box or performs a causal unmixing of a dataset into multiple datasets, for example.
 1. Added recursive blocking algorithm for adjustment set discovery, along with soundness and completeness verification hooks.
-1. Added an implementation of the CD-NOD algorithm, translated from Python. This requires either a time series or time lag data with a context variable (e.g., time index) as the last variable in the data.
+1. Added a translation of Huang et al.'s CD-NOD algorithm from Python (https://github.com/py-why/causal-learn/blob/main/causallearn/search/ConstraintBased/CDNOD.py). This requires either a time series or time lag data with a context variable (e.g., time index) as the last variable in the data.
 1. Added a translation of Zhang's Two-Step algorithm from MATLAB (https://github.com/cabal-cmu/Two-Step).
 
 Bug fixes / Technical improvements:
