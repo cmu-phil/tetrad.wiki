@@ -30,6 +30,8 @@ New features:
 1. Added the ability of the Search box to do searches for multiple datasets in the Data box and present their results in a tabbed pane that the user can navigate, inside the Search box. Useful if the user generates multiple runs in the simulation box or performs a causal unmixing of a dataset into multiple datasets, for example.
 1. Added recursive blocking algorithm for adjustment set discovery, along with soundness and completeness verification hooks.
 1. Added a translation of Huang et al.'s CD-NOD algorithm from Python (https://github.com/py-why/causal-learn/blob/main/causallearn/search/ConstraintBased/CDNOD.py). This requires either a time series or time lag data with a context variable (e.g., time index) as the last variable in the data.
+1. Added an implementation of the Causal Additive Model (CAM) algorithm of Peters et al, which assumes a nonlinear additive function model.
+1. Added an implementation of a Nonlinear Additive Model (ANM) simulator, for use among other things for testing the CAM algorithm.
 
 Bug fixes / Technical improvements:
 1. Fixed eigenvalue/eigenvector handling in kernel-based tests by migrating to SimpleEVD in EJML 0.44.0, eliminating deprecated API usage.
@@ -39,8 +41,3 @@ Bug fixes / Technical improvements:
 1. Fixed bug preventing some latent structure graphical models from being edited in the interface.
 1. Fixed a bug in the interface preventing time lag model specifications from playing nicely across session boxes.
 1. Patched ICA-LingD to stop throwing exceptions and stabilized its behavior; we also noted ICA-based methods are now usable, albeit demoted in importance compared to DirectLiNGAM.
-1. Added an implementation of the Causal Additive Model (CAM) algorithm of Peters et al, which assumes a nonlinear additive function model.
-1. Added an implementation of a Nonlinear Additive Model (ANM) simulator, for use among other things for testing the CAM algorithm.
-1. Added an implementation of the Causal Additive Model (CAM) algorithm of Peters et al, which assumes a nonlinear additive function model.
-1. Added an implementation of a Nonlinear Additive Model (ANM) simulator, for use among other things for testing the CAM algorithm.
-
