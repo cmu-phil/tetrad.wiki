@@ -39,4 +39,6 @@ Bug fixes / Technical improvements:
 1. Fixed bug preventing some latent structure graphical models from being edited in the interface.
 1. Fixed a bug in the interface preventing time lag model specifications from playing nicely across session boxes.
 1. Patched ICA-LingD to stop throwing exceptions and stabilized its behavior; we also noted ICA-based methods are now usable, albeit demoted in importance compared to DirectLiNGAM.
+1. Added an implementation of the Causal Additive Model (CAM) algorithm of Peters et al, which assumes a nonlinear additive function model.
+1. Added an implementation of a Nonlinear Additive Model (ANM) simulator, for use among other things for testing the CAM algorithm.
 
