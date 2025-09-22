@@ -31,7 +31,8 @@ New features:
 1. Added recursive blocking algorithm for adjustment set discovery, along with soundness and completeness verification hooks.
 1. Added a translation of Huang et al.'s CD-NOD algorithm from Python (https://github.com/py-why/causal-learn/blob/main/causallearn/search/ConstraintBased/CDNOD.py). This requires either a time series or time lag data with a context variable (e.g., time index) as the last variable in the data.
 1. Added an implementation of the Causal Additive Model (CAM) algorithm of Peters et al, which assumes a nonlinear additive function model.
-1. Added an implementation of a Nonlinear Additive Model (ANM) simulator, for use among other things for testing the CAM algorithm.
+1. Added an implementation of a Nonlinear Additive Model (ANM) simulator, for use, among other things, for testing the CAM algorithm.
+1. Added a new API for doing modeling of hybrid continuous/discrete data using an augmented conditional Gaussian method. This includes a new Hybrid CG parametric model, a new Hybrid CG instantiated model, simulation facilities from the instantiated model, and a new Hybrid CG Estimator, which takes the PM and IM as input. Search over mixed data could already be done using the Conditional Gaussian and Degenerate Gaussian scores and tests. 
 
 Bug fixes / Technical improvements:
 1. Fixed eigenvalue/eigenvector handling in kernel-based tests by migrating to SimpleEVD in EJML 0.44.0, eliminating deprecated API usage.
