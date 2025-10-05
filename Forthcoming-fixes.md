@@ -35,7 +35,8 @@ New features:
 1. Added an implementation of a Nonlinear Additive Model (ANM) simulator, for use, among other things, for testing the CAM algorithm.
 1. Added an implementation of the Instance-specific GFCI and FGES algorithms described in Jabbari's Ph.D. dissertation.
 1. Added a new API for doing modeling of hybrid continuous/discrete data using an augmented conditional Gaussian method. This includes a new Hybrid CG parametric model, a new Hybrid CG instantiated model, simulation facilities from the instantiated model, and a new Hybrid CG Estimator, which takes the PM and IM as input. Search over mixed data could already be done using the Conditional Gaussian and Degenerate Gaussian scores and tests. 
-1. SVAR-style graph replication parameters were added to all algorithms that can use them, including the originally modified SVAR algorithms, which have been removed becuase of this generalization. The idea for this change is to allow edges to be replicated across time lags when analyzing time lag data where the variables have canonical names, e.g., X for current time lag, X:1 for one time lag back, X:2 for two time lags back, etc.
+1. SVAR-style graph replication parameters were added to all algorithms that can use them, including the originally modified SVAR algorithms, which have been removed because of this generalization. The idea behind this change is to allow edges to be replicated across time lags when analyzing time lag data, where the variables have canonical names, e.g., X for the current time lag, X:1 for one time lag back, X:2 for two time lags back, and so on.
+1. Added a new template for latent structure search.
 
 Bug fixes / Technical improvements:
 1. Fixed eigenvalue/eigenvector handling in kernel-based tests by migrating to SimpleEVD in EJML 0.44.0, eliminating deprecated API usage.
@@ -45,5 +46,5 @@ Bug fixes / Technical improvements:
 1. Fixed bug preventing some latent structure graphical models from being edited in the interface.
 1. Fixed a bug in the interface preventing time lag model specifications from playing nicely across session boxes.
 1. Patched ICA-LingD to stop throwing exceptions and stabilized its behavior; we also noted ICA-based methods are now usable, albeit demoted in importance compared to DirectLiNGAM.
-1. Fixed a bug in the RICF likelihood calculation that resulted from using the covariance rather then the precision of the undirected component. In testing now likelihood scores for simple models are as expected.
+1. Fixed a bug in the RICF likelihood calculation that resulted from using the covariance rather then the precision of the undirected component. In testing, the likelihood scores for simple models are as expected.
 1. Fixed a bug in knowledge for time lag models, where if the user specifies their own knowledge in a knowledge box and gives it to an algorithm, this knowledge was ignored in favor of the knowledge from the Knowledge box. Changed the preference order.
