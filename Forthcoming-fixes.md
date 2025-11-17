@@ -20,8 +20,6 @@ Bug fixes / Technical improvements:
 
 1. Graph save/load methods for the PCALG amat.pag and amag.cpdag formats were buggy; this has been fixed.
 
-1. Restored the name of LV-Dumb; it has wandered a bit in the code.
-
 1. Update MPDAG references to PDAG throughout the code.
 
 1. Refactored and enhanced Bayes Estimator likelihood calculation to fix p-values for estimated Bayes models.
