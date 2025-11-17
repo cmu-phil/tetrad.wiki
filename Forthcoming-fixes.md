@@ -14,6 +14,8 @@ New features:
 
 1. Added knowledge sensitivity to DAG to PAG.
 
+1. Added a new parameter to the LV method, like FCI, to let the user choose whether they want to exclude the possibility of selection bias. This affects required orientations from knowledge, as well as whether the final rules R4, R6, and R7 are performed.
+
 Bug fixes / Technical improvements:
 
 1. Graph save/load methods for the PCALG amat.pag and amag.cpdag formats were buggy; this has been fixed.
