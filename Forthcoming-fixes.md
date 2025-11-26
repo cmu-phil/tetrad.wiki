@@ -16,7 +16,7 @@ New features:
 
 1. Added a new parameter to the LV method, like FCI, to let the user choose whether they want to exclude the possibility of selection bias. This affects required orientations from knowledge, as well as whether the final rules R4, R6, and R7 are performed.
 
-1. Added an option in the SEM Instantiated Editor (SEM IM) editor and the SEM Estimator Editor to save models in lavaan (.lav) format for use in R.
+1. Added a “Save SEM (lavaan)” export option for SEM IMs, which writes the instantiated SEM to lavaan (.lav) syntax with configurable inclusion of intercepts and residual (co)variances and a choice between fixed parameters and lavaan start() values.
 
 1. Added support for loading and saving covariance matrices in full square-matrix format (while retaining support for the legacy lower-triangular format).
 
