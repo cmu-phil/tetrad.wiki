@@ -20,6 +20,8 @@ New features:
 
 1. Added support for loading and saving covariance matrices in full square-matrix format (while retaining support for the legacy lower-triangular format).
 
+1. Added an N-tad Explorer data tool that uses canonical correlation to list rank-deficient tetrads, sextads, octads, and higher-order N-tads in a dataset or model-implied covariance matrix, reporting estimated ranks and p-values in an interactive table.
+
 Bug fixes / Technical improvements:
 
 1. Graph save/load methods for the PCALG amat.pag and amag.cpdag formats were buggy; this has been fixed.
