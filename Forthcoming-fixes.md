@@ -29,3 +29,5 @@ Bug fixes / Technical improvements:
 1. Update MPDAG references to PDAG throughout the code.
 
 1. Refactored and enhanced Bayes Estimator likelihood calculation to fix p-values for estimated Bayes models.
+
+1. Fixed a rare bug in the CPDAG to DAG method, affecting scoring for FGES, among other methods.
