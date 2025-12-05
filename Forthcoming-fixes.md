@@ -1,8 +1,10 @@
 Changes for forthcoming version 7.6.10
 
-Interim up-to-date versions of the Tetrad launch jar with updates listed below can be downloaded using this link in py-tetrad:
+Interim up-to-date beta versions of the Tetrad launch jar with updates listed below can be downloaded using this link in py-tetrad:
 
 https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/resources/tetrad-current.jar
+
+To download the beta version, click this link and click the button there with the downward-pointing arrow in the upper right. This will save a file called "tetrad-current.jar"; this will be a launchable Tetrad interface jar. Rename this file if you want to distinguish versions.
 
 New features:
 
@@ -22,6 +24,8 @@ New features:
 
 1. Added an N-tad Explorer data tool that uses canonical correlation to list rank-deficient tetrads, sextads, octads, and higher-order N-tads in a dataset or model-implied covariance matrix, reporting estimated ranks and p-values in an interactive table.
 
+1. Added an **Adjustment & Total Effects** regression tool in the Regression box that uses recursive adjustment to enumerate valid adjustment sets and compute linear-regression total effects, supporting both pairwise X–Y effects and joint interventions \(p(Y \mid do(X))\).
+
 Bug fixes / Technical improvements:
 
 1. Graph save/load methods for the PCALG amat.pag and amag.cpdag formats were buggy; this has been fixed.
@@ -31,3 +35,5 @@ Bug fixes / Technical improvements:
 1. Refactored and enhanced Bayes Estimator likelihood calculation to fix p-values for estimated Bayes models.
 
 1. Fixed a rare bug in the CPDAG to DAG method, affecting scoring for FGES, among other methods.
+
+1. Fixed several long-standing issues in the Data box editor: column and row deletion now behave consistently, single-cell edits work reliably, and copy/paste of wide blocks (including more than 30 columns and between different data boxes) preserves alignment between variable names and data and expands the table as needed.
