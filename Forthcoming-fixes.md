@@ -26,6 +26,10 @@ New features:
 
 1. Added an **Adjustment & Total Effects** regression tool in the Regression box that uses recursive adjustment to enumerate valid adjustment sets and compute linear-regression total effects, supporting both pairwise X–Y effects and joint interventions \(p(Y \mid do(X))\).
 
+1. Updated the IDA Check panel in the Regression box with an improved UI and clearer reporting of IDA candidates and effect estimates.
+
+1. Replaced the prototype GIN code with a paper-accurate implementation that correctly identifies latent clusters and their causal ordering.
+
 Bug fixes / Technical improvements:
 
 1. Graph save/load methods for the PCALG amat.pag and amag.cpdag formats were buggy; this has been fixed.
