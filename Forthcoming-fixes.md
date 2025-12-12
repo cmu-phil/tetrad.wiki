@@ -30,6 +30,10 @@ New features:
 
 1. Replaced the prototype GIN code with a paper-accurate implementation that correctly identifies latent clusters and their causal ordering.
 
+1. Renamed Additive Noise Model to General Noise Model and added a (correct) Additive Noise Model simulator.
+
+1. Fixed the Basis Function LRT and Blocks tests so that they can do random subsampling per test in the Markov Checker.
+
 Bug fixes / Technical improvements:
 
 1. Graph save/load methods for the PCALG amat.pag and amag.cpdag formats were buggy; this has been fixed.
@@ -43,5 +47,3 @@ Bug fixes / Technical improvements:
 1. Fixed several long-standing issues in the Data box editor: column and row deletion now behave consistently, single-cell edits work reliably, and copy/paste of wide blocks (including more than 30 columns and between different data boxes) preserves alignment between variable names and data and expands the table as needed.
 
 1. Made several fixes to the Markov Checker component to fix some interface issues.
-
-1. Renamed Additive Noise Model to General Noise Model and added a (correct) Additive Noise Model simulator.
