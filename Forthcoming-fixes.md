@@ -48,6 +48,6 @@ Bug fixes / Technical improvements:
 
 1. Made several fixes to the Markov Checker component to fix some interface issues.
 
-1. Removed the Gaussian Process SEM option, as it is much slower than other simulation models, which perform better, such as Additive Noise, General Noise, or Additive Nonlinear.
+1. Removed the Gaussian Process SEM option from the interface, as it is much slower than other simulation models, which perform better, such as Additive Noise, General Noise, or Additive Nonlinear.
 
-1. Removed the CCI option, as it struggles to produce Markov results.
+1. Removed the CCI test from the interface, as it struggles to produce Markov results.
