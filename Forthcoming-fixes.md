@@ -41,3 +41,7 @@ Bug fixes / Technical improvements:
 1. Fixed a rare bug in the CPDAG to DAG method, affecting scoring for FGES, among other methods.
 
 1. Fixed several long-standing issues in the Data box editor: column and row deletion now behave consistently, single-cell edits work reliably, and copy/paste of wide blocks (including more than 30 columns and between different data boxes) preserves alignment between variable names and data and expands the table as needed.
+
+1. Made several fixes to the Markov Checker component to fix some interface issues.
+
+1. Renamed Additive Noise Model to General Noise Model and added a (correct) Additive Noise Model simulator.
