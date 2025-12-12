@@ -50,4 +50,4 @@ Bug fixes / Technical improvements:
 
 1. Removed the Gaussian Process SEM option from the interface, as it is much slower than other simulation models, which perform better, such as Additive Noise, General Noise, or Additive Nonlinear.
 
-1. Removed the CCI test from the interface, as it struggles to produce Markov results.
+1. Removed the CCI test from the interface, as it struggles to produce Markov results. Users are encouraged to use KCI, RCIT, BF-LRT, or BF-Blocks instead.
