@@ -47,3 +47,7 @@ Bug fixes / Technical improvements:
 1. Fixed several long-standing issues in the Data box editor: column and row deletion now behave consistently, single-cell edits work reliably, and copy/paste of wide blocks (including more than 30 columns and between different data boxes) preserves alignment between variable names and data and expands the table as needed.
 
 1. Made several fixes to the Markov Checker component to fix some interface issues.
+
+1. Removed the Gaussian Process SEM option, as it is much slower than other simulation models, which perform better, such as Additive Noise, General Noise, or Additive Nonlinear.
+
+1. Removed the CCI option, as it struggles to produce Markov results.
