@@ -32,7 +32,7 @@ New features:
 
 1. Renamed Additive Noise Model to General Noise Model and added a (correct) Additive Noise Model simulator.
 
-1. Fixed the Basis Function LRT and Blocks tests so that they can do random subsampling per test in the Markov Checker.
+1. Fixed the DG-LRT, Basis Function LRT and Blocks tests so that they can do random subsampling per test in the Markov Checker.
 
 Bug fixes / Technical improvements:
 
