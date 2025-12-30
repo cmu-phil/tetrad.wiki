@@ -34,6 +34,20 @@ New features:
 
 1. Fixed the DG-LRT, Basis Function LRT and Blocks tests so that they can do random subsampling per test in the Markov Checker.
 
+1. Added full support for RCIT (Random Conditional Independence Test) as a scalable nonparametric conditional independence test, translated from causal-learn and suitable for large samples where KCI may be slow.
+
+1. Improved handling and reporting of amenability in the Adjustment & Total Effects tool, including explicit indication of non-amenable pairs, discrete-variable limitations, and zero total effects implied by the graphical structure.
+
+1. Added joint-intervention support to the Adjustment & Total Effects regression tool, allowing estimation of p(Y \mid do(X)) for multivariate treatment sets using recursive adjustment.
+
+1. Added a comprehensive bootstrapping workflow for graph-search algorithms, including configurable resampling size, replacement options, reproducible seeding, and per-edge frequency summaries.
+
+1. Added edge-type frequency tables for bootstrap analyses, reporting the empirical distribution of edge types (directed, undirected, bidirected, etc.) across resampled graphs.
+
+1. Improved Grid Search usability and diagnostics, including clearer Markov-check reporting, improved sorting by utility, and more stable default settings for resampling-based evaluations.
+
+1. Changed the link in the Help -> Launch Manual menu item to the new manual.
+
 Bug fixes / Technical improvements:
 
 1. Graph save/load methods for the PCALG amat.pag and amag.cpdag formats were buggy; this has been fixed.
@@ -51,3 +65,15 @@ Bug fixes / Technical improvements:
 1. Removed the Gaussian Process SEM option from the interface, as it is much slower than other simulation models, which perform better, such as Additive Noise, General Noise, or Additive Nonlinear.
 
 1. Removed the CCI test from the interface, as it struggles to produce Markov results. Users are encouraged to use KCI, RCIT, BF-LRT, or BF-Blocks instead.
+
+1. Fixed multiple issues in the Adjustment & Total Effects table rendering, including correct display of empty adjustment sets, discrete-variable indicators, zero-valued effects, and improved numeric formatting.
+
+1. Improved consistency of recursive adjustment behavior across DAGs, CPDAGs, MAGs, and PAGs, aligning implementation details more closely with the Generalized Adjustment Criterion (Perković et al.).
+
+1. Fixed several UI issues in the Grid Search Comparison tab, including column selection persistence, scrolling behavior, and parameter synchronization.
+
+1. Improved numerical stability and reproducibility of bootstrap-based searches by standardizing random-seed handling across algorithms.
+
+1. Refactored ensemble-graph construction code to ensure consistent interpretation of edge frequencies and endpoint types across different algorithms.
+
+1. Cleaned up outdated or misleading algorithm labels and documentation references (e.g., removal of hybrid-method mischaracterizations and deprecated tests).
