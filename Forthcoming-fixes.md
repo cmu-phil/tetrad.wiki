@@ -68,8 +68,4 @@ Bug fixes / Technical improvements:
 
 1. Fixed several UI issues in the Grid Search Comparison tab, including column selection persistence, scrolling behavior, and parameter synchronization.
 
-1. Improved numerical stability and reproducibility of bootstrap-based searches by standardizing random-seed handling across algorithms.
-
-1. Refactored ensemble-graph construction code to ensure consistent interpretation of edge frequencies and endpoint types across different algorithms.
-
 1. Cleaned up outdated or misleading algorithm labels and documentation references (e.g., removal of hybrid-method mischaracterizations and deprecated tests).
