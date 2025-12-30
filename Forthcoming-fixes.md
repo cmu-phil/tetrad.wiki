@@ -40,10 +40,6 @@ New features:
 
 1. Added joint-intervention support to the Adjustment & Total Effects regression tool, allowing estimation of p(Y \mid do(X)) for multivariate treatment sets using recursive adjustment.
 
-1. Added a comprehensive bootstrapping workflow for graph-search algorithms, including configurable resampling size, replacement options, reproducible seeding, and per-edge frequency summaries.
-
-1. Added edge-type frequency tables for bootstrap analyses, reporting the empirical distribution of edge types (directed, undirected, bidirected, etc.) across resampled graphs.
-
 1. Improved Grid Search usability and diagnostics, including clearer Markov-check reporting, improved sorting by utility, and more stable default settings for resampling-based evaluations.
 
 1. Changed the link in the Help -> Launch Manual menu item to the new manual.
