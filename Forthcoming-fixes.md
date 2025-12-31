@@ -44,6 +44,8 @@ New features:
 
 1. Changed the link in the Help -> Launch Manual menu item to the new manual.
 
+1. Added a new GAC Total Effect Eligibility utility in tetrad-lib to centralize graph-based checks for total effect estimation, ensuring that effects are not estimated when the graph is not amenable or when no potentially directed paths exist.
+
 Bug fixes / Technical improvements:
 
 1. Graph save/load methods for the PCALG amat.pag and amag.cpdag formats were buggy; this has been fixed.
