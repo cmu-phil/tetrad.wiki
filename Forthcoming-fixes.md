@@ -71,3 +71,7 @@ Bug fixes / Technical improvements:
 1. Fixed several UI issues in the Grid Search Comparison tab, including column selection persistence, scrolling behavior, and parameter synchronization.
 
 1. Cleaned up outdated or misleading algorithm labels and documentation references (e.g., removal of hybrid-method mischaracterizations and deprecated tests).
+
+1. Fixed the circle layout for the individual edges tab in the Knowledge editor so that it is a circle again.
+
+1. Fixed the Hybrid CG PM so that you can give it a graph and a dataset as input, so it can make a PM using the variable definitions in the data.
