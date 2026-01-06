@@ -1,4 +1,4 @@
-Changes for forthcoming version 7.6.10
+Changes for version 7.6.10
 
 Interim up-to-date beta versions of the Tetrad launch jar with updates listed below can be downloaded using this link in py-tetrad:
 
