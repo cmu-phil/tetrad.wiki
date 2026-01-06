@@ -77,3 +77,5 @@ Bug fixes / Technical improvements:
 1. Fixed the Hybrid CG PM so that you can give it a graph and a dataset as input, so it can make a PM using the variable definitions in the data.
 
 1. Removed experimental FCIT variant that could produce invalid PAGs.
+
+1. Updated IDA Check and Adjustment and Total Effect manual page to reflect the revised interface and behavior.
