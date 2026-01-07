@@ -2,7 +2,7 @@ First, click [here if you're already an **expert** at installing Java and want s
 
 If you are a non-expert, this page will explain how to install Java for Tetrad (if you need to).
 
-Note that as of January 2024, we will post all Tetrad jars using Corretto's Java JDK 21 and target language level 21 in the code.
+Note that as of January 2024, we will post all Tetrad jars using Corretto's Java JDK 25 and target language level 21 in the code.
 
 Some interesting background that might help you understand:
 
@@ -13,7 +13,7 @@ Some interesting background that might help you understand:
 * Major versions for Java range start at 8 (also called "1.8") and go up to 25. Earlier versions of Java are no longer available.
 * You might have a Mac, Windows, or Linux machine; the installation instructions will differ depending on your operating system.
 
-We encourage you to use version 21 or later of the Java JDK.
+We encourage you to use version 25 or later of the Java JDK.
 
 ### You may already have a JDK with major version 25 or higher installed on your machine from one of these companies; in this case, you only need to do a further installation if you want to update your Java.
 
