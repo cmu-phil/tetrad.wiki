@@ -10,23 +10,15 @@ To download the beta version, click the link above and then click the button wit
 
 ### New features
 
-1. **Adjusted RCIT implementation and added RCoT.**  
-   The RCIT (Randomized Conditional Independence Test) code has been revised, and a true RCoT (Randomized Conditional Correlation Test) has been added as a general conditional independence test.
-
-2. **Added experimental general scores.**  
-   Two experimental score functions have been added:
-   - **KCV BIC score**
-   - **RFF BIC score**  
+1. Adjusted RCIT implementation and added RCoT. The RCIT (Randomized Conditional Independence Test) code has been revised, and a true RCoT (Randomized Conditional Correlation Test) has been added as a general conditional independence test.
+2. Added experimental general scores.  Two experimental score functions have been added:
+   - KCV BIC score
+   - RFF BIC score
    These are experimental and may be revised or removed prior to the next official release.
 
 ---
 
 ### Bug fixes / Technical improvements
 
-1. **Changed default behavior for KCI conditional independence.**  
-   The default KCI conditional independence test has been changed from using joint \((X,Z)\) kernel features to using symmetrized, residualized features, improving stability in causal search. This change responds to a user-reported issue:  
-   https://github.com/cmu-phil/tetrad/issues/1946
-
-2. **Fixed required-knowledge handling in FCI.**  
-   A bug affecting the handling of required background knowledge in the FCI algorithm has been fixed, in response to:  
-   https://github.com/cmu-phil/tetrad/issues/1947
+1. Changed default behavior for KCI conditional independence. The default KCI conditional independence test has been changed from using joint \((X,Z)\) kernel features to using symmetrized, residualized features, improving stability in causal search. This change responds to a user-reported issue: https://github.com/cmu-phil/tetrad/issues/1946
+2. Fixed required-knowledge handling in FCI. A bug affecting the handling of required background knowledge in the FCI algorithm has been fixed in response to:  https://github.com/cmu-phil/tetrad/issues/1947
