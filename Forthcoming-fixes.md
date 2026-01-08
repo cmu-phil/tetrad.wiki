@@ -12,9 +12,10 @@ To download the beta version, click the link above and then click the button wit
 
 1. Adjusted RCIT implementation and added RCoT. The RCIT (Randomized Conditional Independence Test) code has been revised, and a true RCoT (Randomized Conditional Correlation Test) has been added as a general conditional independence test.
 2. Added experimental general scores.  Two experimental score functions have been added:
-   - KCV BIC score
-   - RFF BIC score
-   These are experimental and may be revised or removed prior to the next official release.
+   - KCV BIC score - Full Graham matrix-based. Slow; small sample sizes are helpful.
+   - RFF BIC score - Random Fourier Function-based. Faster.
+
+These are experimental and may be revised or removed prior to the next official release.
 
 ---
 
