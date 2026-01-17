@@ -8,18 +8,49 @@ To download the beta version, click the link above and then click the button wit
 
 ---
 
-### New features
+## New features
 
-1. Adjusted RCIT implementation and added RCoT. The RCIT (Randomized Conditional Independence Test) code has been revised, and a true RCoT (Randomized Conditional Correlation Test) has been added as a general conditional independence test.
-1. Added experimental general scores.  Two experimental score functions have been added. These are experimental and may be revised or removed prior to the next official release.
-   - KCV BIC score - Full Graham matrix-based. Slow; small sample sizes are helpful. 
-   - RFF BIC score - Random Fourier Function-based. Faster.
+1. **Added KFF-RCIT conditional independence test.**  
+   A new fast, general conditional independence test, **KFF-RCIT**, has been added. This test combines the RCIT testing framework with the same Random Fourier Feature kernel approximation used in the KFF-ML score, providing a well-matched test/score pair for hybrid causal discovery algorithms.
+
+2. **Added KFF-ML score.**  
+   A new nonlinear likelihood-based score, **KFF-ML (Kernel Fourier Features – Maximum Likelihood)**, has been added. This score approximates Gaussian-process marginal likelihood using random Fourier features and scales well to moderate and large sample sizes.
+
+3. **General BIC scores exposed for additive noise models.**  
+   The general BIC scores **KCV-BIC** and **RFF-BIC** remain available for users who wish to orient *all edges* in a DAG under additive noise assumptions.  
+   - These scores are intended for DAG-search methods (not FGES).  
+   - They are useful when full orientation is desired rather than a CPDAG.
+
+4. **Improved PC-Max performance and robustness.**  
+   PC-Max has been substantially improved when used with modern nonlinear tests (e.g., KFF-RCIT), often matching or exceeding the performance of score-based methods in simulation while remaining fast.
+
+5. **Added cycle-prevention checks during collider orientation.**  
+   PC now explicitly forbids collider orientations that would introduce directed cycles, improving correctness and stability in finite-sample settings.
+
+6. **Expanded MAX-P collider orientation options.**  
+   MAX-P collider orientation now supports global and depth-stratified variants, improved tie handling, and optional logging for diagnostics.
+
+7. **New tool for detecting nonlinear and additive relationships.**  
+   A new analysis tool has been added to the **Tools menu of the Data box**, allowing users to detect nonlinear and additive relationships directly from data.
 
 ---
 
-### Bug fixes / Technical improvements
+## Bug fixes / Technical improvements
 
-1. Changed default behavior for KCI conditional independence. The default KCI conditional independence test has been changed from using joint \((X,Z)\) kernel features to using symmetrized, residualized features, improving stability in causal search. This change responds to a user-reported issue: https://github.com/cmu-phil/tetrad/issues/1946
-1. Fixed required-knowledge handling in FCI. A bug affecting the handling of required background knowledge in the FCI algorithm has been fixed in response to:  https://github.com/cmu-phil/tetrad/issues/1947
-1. Added option for SP to output a DAG instead of a CPDAG.
-1. Added printing of all the highest scoring permutations to the console for SP.
+1. **Fixed a concurrency bug in RCIT p-value handling.**  
+   A bug was fixed where RCIT stored p-values in a shared class-level field, which could lead to incorrect independence decisions in concurrent or parallel searches.
+
+2. **Corrected ridge regularization scaling in kernel-based tests and scores.**  
+   The default regularization scaling was corrected to avoid unintended over-regularization, substantially improving the behavior of KFF-RCIT and KFF-ML.
+
+3. **Improved numerical stability of kernel-based likelihood computations.**  
+   Additional numerical safeguards were added to stabilize likelihood and test statistic calculations.
+
+4. **GridSearch tool fixes for general tests and scores.**  
+   Multiple bugs in the GridSearch tool were fixed to allow reliable use of general conditional independence tests and general scores.
+
+5. **Updated defaults and behavior for RCIT and KCI.**  
+   Default parameterizations and internal handling were revisited to improve robustness and practical performance in nonlinear and non-Gaussian settings.
+
+6. **General improvements to hybrid score/test workflows.**  
+   Hybrid workflows combining fast nonlinear tests and scores were refined to ensure consistency between test and score assumptions.
