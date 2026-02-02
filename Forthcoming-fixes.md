@@ -83,6 +83,6 @@ To download the beta version, click the link above and then click the button wit
 10. **Standardization added to additive noise simulator.**  
     The additive noise simulator now standardizes data internally so that scale-related parameters behave consistently with the general noise simulator.
 
-11. **Required knowledge handling fixed for PC.**
-    A recent rewrite omitted some logic for enforcing required background knowledge during edge orientation; this has now been restored. In addition, the MeekRules implementation has been hardened to ensure that required orientations are never reversed or lost during propagation.
-    
+11. **Required knowledge handling fixed for PC.**  
+   A recent rewrite omitted some logic for enforcing required background knowledge during edge orientation; this has now been restored. In addition, the MeekRules implementation has been hardened to ensure that required orientations are never reversed or lost during propagation
+
