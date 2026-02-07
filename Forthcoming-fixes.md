@@ -4,85 +4,112 @@ Interim up-to-date beta versions of the Tetrad launch JAR with the updates liste
 
 https://github.com/cmu-phil/py-tetrad/blob/main/pytetrad/resources/tetrad-current.jar
 
-To download the beta version, click the link above and then click the button with the downward-pointing arrow in the upper-right corner of the page. This will save a file called **`tetrad-current.jar`**, which is a launchable Tetrad interface JAR. You may rename this file if you wish to distinguish versions.
+To download the beta version, click the link above and then click the button with the downward-pointing arrow in the upper-right corner of the page. This will save a file called **tetrad-current.jar**, which is a launchable Tetrad interface JAR. You may rename this file if you wish to distinguish versions.
 
 ---
 
 ## New features
 
-1. **Renamed and unified FF tests and scores (formerly KFF).**  
-   The previously named *KFF* tests and scores have been renamed to **FF (Fourier Features)** tests and scores to better reflect their underlying methodology. Naming, defaults, and parameterization have been unified across tests and scores, improving clarity and consistency in hybrid workflows.
+1. Renamed and unified FF tests and scores (formerly KFF).
 
-2. **Added FF-CI conditional independence test.**  
-   A new fast, general conditional independence test, **FF-CI**, has been added. FF-CI uses random Fourier feature approximations to perform nonlinear conditional independence testing efficiently and is designed to scale to moderate and large sample sizes.
+The previously named KFF tests and scores have been renamed to FF (Fourier Features) tests and scores to better reflect their underlying methodology. Naming, defaults, and parameterization have been unified across tests and scores, improving clarity and consistency in hybrid workflows.
 
-3. **Added FF-ML score.**  
-   A new nonlinear likelihood-based score, **FF-ML (Fourier Features – Maximum Likelihood)**, has been added. FF-ML approximates Gaussian-process marginal likelihood using random Fourier features and scales well to larger datasets. A slower full-Gram-matrix version remains available as **KML (Kernel Maximum Likelihood)**. These scores are optimizations of the Gaussian-process score introduced in Huang, Zhang, Schölkopf, and Zhang (2018).
+2. Added FF-CI conditional independence test.
 
-4. **Added mixed versions of FF-CI and FF-ML.**  
-   Mixed-data variants of both the **FF-CI test** and the **FF-ML score** have been added to support datasets containing both continuous and discrete variables. Discrete variables are handled natively through appropriate feature encodings, allowing nonlinear causal discovery to be applied directly to mixed datasets.
+A new fast, general conditional independence test, FF-CI, has been added. FF-CI uses random Fourier feature approximations to perform nonlinear conditional independence testing efficiently and is designed to scale to moderate and large sample sizes.
 
-5. **General BIC scores exposed for additive noise models.**  
-   The general BIC scores **KCV-BIC** (full-Gram-matrix, slower) and **RFF-BIC** (Fourier feature approximation, faster) remain available for users who wish to orient *all edges* in a DAG under additive noise assumptions.
-   - These scores are intended for DAG-search methods (not FGES).
-   - They are useful when full orientation is desired rather than a CPDAG.
+3. Added FF-ML score.
 
-6. **Improved PC-Max performance and robustness.**  
-   PC-Max has been substantially improved when used with FF-CI, often matching or exceeding the performance of score-based methods in simulation for moderate-density nonlinear models, while remaining fast.
+A new nonlinear likelihood-based score, FF-ML (Fourier Features – Maximum Likelihood), has been added. FF-ML approximates Gaussian-process marginal likelihood using random Fourier features and scales well to larger datasets. A slower full-Gram-matrix version remains available as KML (Kernel Maximum Likelihood). These scores are optimizations of the Gaussian-process score introduced in Huang, Zhang, Schölkopf, and Zhang (2018).
 
-7. **Added cycle-prevention checks during collider orientation.**  
-   PC now explicitly forbids collider orientations that would introduce directed cycles, improving correctness and stability in finite-sample settings.
+4. Added mixed versions of FF-CI and FF-ML.
 
-8. **Expanded MAX-P collider orientation options.**  
-   MAX-P collider orientation now supports global and depth-stratified variants, improved tie handling, and optional logging for diagnostics.
+Mixed-data variants of both the FF-CI test and the FF-ML score have been added to support datasets containing both continuous and discrete variables. Discrete variables are handled natively through appropriate feature encodings, allowing nonlinear causal discovery to be applied directly to mixed datasets.
 
-9. **New tool for detecting nonlinear and additive relationships.**  
-   A new analysis tool has been added to the Tools menu of the Data box, allowing users to detect nonlinear and additive relationships directly from data. This tool is intended to help users choose appropriate causal discovery algorithms.
+5. General BIC scores exposed for additive noise models.
 
-10. **Added Vertex Checker for local Markov diagnostics.**  
-    A new **Vertex Checker** tool has been added for diagnosing violations of local Markov properties in an estimated graph. For each vertex, the tool checks whether conditional independencies implied by the graph are supported by the data, using a selected conditional independence test. The Vertex Checker is intended as a diagnostic tool rather than a search algorithm.
+The general BIC scores KCV-BIC (full-Gram-matrix, slower) and RFF-BIC (Fourier feature approximation, faster) remain available for users who wish to orient all edges in a DAG under additive noise assumptions. These scores are intended for DAG-search methods (not FGES) and are useful when full orientation is desired rather than a CPDAG.
 
-11. **Added Trained DAG Simulator (mixed data).**  
-    A new **Trained DAG Simulator** has been added to the Simulation box. The simulator learns variable-wise mechanisms from a supplied dataset (supporting mixed continuous and discrete variables) and generates new synthetic datasets by simulating forward along a supplied DAG.
+6. Improved PC-Max performance and robustness.
+
+PC-Max has been substantially improved when used with FF-CI, often matching or exceeding the performance of score-based methods in simulation for moderate-density nonlinear models, while remaining fast.
+
+7. Added cycle-prevention checks during collider orientation.
+
+PC now explicitly forbids collider orientations that would introduce directed cycles, improving correctness and stability in finite-sample settings.
+
+8. Expanded MAX-P collider orientation options.
+
+MAX-P collider orientation now supports global and depth-stratified variants, improved tie handling, and optional logging for diagnostics.
+
+9. New tool for detecting nonlinear and additive relationships.
+
+A new analysis tool has been added to the Tools menu of the Data box, allowing users to detect nonlinear and additive relationships directly from data. This tool is intended to help users choose appropriate causal discovery algorithms.
+
+10. Added Vertex Checker for local Markov diagnostics.
+
+A new Vertex Checker tool has been added for diagnosing violations of local Markov properties in an estimated graph. For each vertex, the tool checks whether conditional independencies implied by the graph are supported by the data, using a selected conditional independence test. The Vertex Checker is intended as a diagnostic tool rather than a search algorithm.
+
+11. Added Trained DAG Simulator (mixed data).
+
+A new Trained DAG Simulator has been added to the Simulation box. The simulator learns variable-wise mechanisms from a supplied dataset (supporting mixed continuous and discrete variables) and generates new synthetic datasets by simulating forward along a supplied DAG.
+
+12. Added Minimax CI Test.
+
+The minimax test is a conditional independence test that discretizes variables within conditioning strata and evaluates dependence using likelihood-based statistics combined across strata by a worst-case (maximum) aggregation. Statistical significance is assessed via permutation, with the test calibrated to detect the strongest conditional dependence that can arise under any admissible stratification. This design makes the test conservative and robust, prioritizing reliable detection of real dependencies in the presence of nonlinearity, heterogeneity, and mixed variable types.
+
+13. Added Minimax BIC Score.
+
+The minimax score is a fully local, robust BIC-style score that fits conditional models using heavy-tailed Student-t likelihoods and nonlinear random-feature representations, yielding conservative worst-case–oriented likelihood estimates. Continuous and discrete parents are handled jointly via random Fourier features and one-hot encodings, with parameters estimated by ridge-regularized IRLS and effective degrees of freedom used for penalization. The resulting score favors structures that remain stable under heterogeneous noise, nonlinear effects, and outliers, making it well suited for causal discovery in mixed and non-Gaussian settings.
+
+14. Added GCM CI Test.
+
+GCM (Generalized Covariance Measure) tests conditional independence by first fitting flexible regressions for X given Z and for Y given Z, then forming residuals rX and rY. Under X ⟂ Y | Z, the residuals should be mean-independent, so GCM uses a simple dependence measure like the average of rX·rY and standardizes it to get a test statistic. In practice it is powerful when the regressions remove most Z-structure, and its runtime is dominated by the two regression fits rather than any n×n kernel operations.
 
 ---
 
-## Bug fixes / Technical improvements
+## Bug fixes and technical improvements
 
-1. **Unified independence testing and p-value caching for vertex diagnostics.**  
-   Independence testing, result caching, and p-value caching used by the Vertex Checker and Vertex Repair tools have been consolidated into a single shared component. This eliminates redundant evaluations, improves performance, and ensures consistent p-values across diagnostics and repair workflows.
+1. Unified independence testing and p-value caching for vertex diagnostics.
 
-2. **Improved consistency of Markov and vertex-level diagnostics.**  
-   Model-wide Markov p-values and per-vertex diagnostic p-values are now computed from the same cached independence facts, eliminating inconsistencies where identical models previously reported different p-values in different panels.
+Independence testing, result caching, and p-value caching used by the Vertex Checker and Vertex Repair tools have been consolidated into a single shared component. This eliminates redundant evaluations, improves performance, and ensures consistent p-values across diagnostics and repair workflows.
 
-3. **Locality-based speedups for Vertex Repair.**  
-   Vertex Repair now avoids recomputing implied independences for vertices unaffected by a candidate single-edge edit. Cached results are reused where possible, leading to substantial speed improvements for moderate-size graphs (e.g., 20 nodes, average degree ≈ 4).
+2. Improved consistency of Markov and vertex-level diagnostics.
 
-4. **Improved ranking and filtering of Vertex Repair candidates.**  
-   The Vertex Repair results table now:
-   - allows filtering of candidate repairs by a minimum model-wide Markov p-value,
-   - and consistently ranks remaining candidates by better Markov fit (higher KS p-value), then by sparsity, with simple tie-breakers.
+Model-wide Markov p-values and per-vertex diagnostic p-values are now computed from the same cached independence facts, eliminating inconsistencies where identical models previously reported different p-values in different panels.
 
-   Only **single-edge edits** are considered at present; the tool is designed to suggest local, interpretable adjustments rather than multi-edge rewrites.
+3. Locality-based speedups for Vertex Repair.
 
-5. **FF-CI p-value approximation options fixed and clarified.**  
-   A bug was fixed where the FF-CI p-value approximation option was not being passed correctly. Davies–Imhof, Saddlepoint, and permutation-based approximations are now handled correctly. Davies–Imhof is now the default due to its sensitivity to higher moments and improved uniformity of p-values.
+Vertex Repair now avoids recomputing implied independences for vertices unaffected by a candidate single-edge edit. Cached results are reused where possible, leading to substantial speed improvements for moderate-size graphs.
 
-6. **Improved defaults for FF-ML bandwidth estimation.**  
-   The default number of rows used for estimating mean bandwidth in FF-ML was increased, improving stability and empirical performance on smaller datasets.
+4. Improved ranking and filtering of Vertex Repair candidates.
 
-7. **Fixed a BOSS non-termination bug under background knowledge.**  
-   A bug was fixed where BOSS could fail to terminate on certain nonlinear problems when background knowledge was present. Iterative mutations are now required to improve the score beyond machine precision.
+The Vertex Repair results table now allows filtering of candidate repairs by a minimum model-wide Markov p-value and consistently ranks remaining candidates by better Markov fit, then by sparsity, with simple tie-breakers. Only single-edge edits are considered.
 
-8. **Fixed a concurrency bug in RCIT p-value handling.**  
-   RCIT previously stored p-values in a shared class-level field, which could lead to incorrect results in concurrent or parallel searches. This has been corrected.
+5. FF-CI p-value approximation options fixed and clarified.
 
-9. **GridSearch reliability improvements for general tests and scores.**  
-   Multiple bugs were fixed in the GridSearch tool to ensure reliable use of general conditional independence tests and nonlinear scores.
+A bug was fixed where the FF-CI p-value approximation option was not being passed correctly. Davies–Imhof, saddlepoint, and permutation-based approximations are now handled correctly, with Davies–Imhof the default.
 
-10. **Standardization added to additive noise simulator.**  
-    The additive noise simulator now standardizes data internally so that scale-related parameters behave consistently with the general noise simulator.
+6. Improved defaults for FF-ML bandwidth estimation.
 
-11. **Required knowledge handling fixed for PC.**  
-   A recent rewrite omitted some logic for enforcing required background knowledge during edge orientation; this has now been restored. In addition, the MeekRules implementation has been hardened to ensure that required orientations are never reversed or lost during propagation
+The default number of rows used for estimating mean bandwidth in FF-ML was increased, improving stability and empirical performance on smaller datasets.
 
+7. Fixed a BOSS non-termination bug under background knowledge.
+
+A bug was fixed where BOSS could fail to terminate on certain nonlinear problems when background knowledge was present. Iterative mutations are now required to improve the score beyond machine precision.
+
+8. Fixed a concurrency bug in RCIT p-value handling.
+
+RCIT previously stored p-values in a shared class-level field, which could lead to incorrect results in concurrent or parallel searches. This has been corrected.
+
+9. GridSearch reliability improvements for general tests and scores.
+
+Multiple bugs were fixed in the GridSearch tool to ensure reliable use of general conditional independence tests and nonlinear scores.
+
+10. Standardization added to additive noise simulator.
+
+The additive noise simulator now standardizes data internally so that scale-related parameters behave consistently with the general noise simulator.
+
+11. Required knowledge handling fixed for PC.
+
+A recent rewrite omitted logic for enforcing required background knowledge during edge orientation; this has now been restored. The Meek rules implementation has been hardened to ensure required orientations are never reversed or lost.
