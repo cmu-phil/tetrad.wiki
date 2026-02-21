@@ -68,6 +68,8 @@ GCM (Generalized Covariance Measure) tests conditional independence by first fit
 
 15. Added a new text-based Bayes Updater interface, replacing the old ones.
 
+The old interface was a bit hard to use and not LLM-friendly; this gives a tool that allows for text-based input for all parameters and gives a table with updated marginals, with a button to display detailed results for selected lines.
+
 ---
 
 ## Bug fixes and technical improvements
@@ -117,3 +119,5 @@ The additive noise simulator now standardizes data internally so that scale-rela
 A recent rewrite omitted logic for enforcing required background knowledge during edge orientation; this has now been restored. The Meek rules implementation has been hardened to ensure required orientations are never reversed or lost.
 
 12. Fixed the Junction Tree and Row Summing Exact updaters so that they give the same results.
+
+Some discrepancies between the two implementations had come up; this fixes that, so that the only choice point is speed for large graphs, where Junction Tree should win.
