@@ -66,6 +66,8 @@ The minimax score is a fully local, robust BIC-style score that fits conditional
 
 GCM (Generalized Covariance Measure) tests conditional independence by first fitting flexible regressions for X given Z and for Y given Z, then forming residuals rX and rY. Under X ⟂ Y | Z, the residuals should be mean-independent, so GCM uses a simple dependence measure like the average of rX·rY and standardizes it to get a test statistic. In practice it is powerful when the regressions remove most Z-structure, and its runtime is dominated by the two regression fits rather than any n×n kernel operations.
 
+15. Added a new text-based Bayes Updater interface, replacing the old ones.
+
 ---
 
 ## Bug fixes and technical improvements
@@ -113,3 +115,5 @@ The additive noise simulator now standardizes data internally so that scale-rela
 11. Required knowledge handling fixed for PC.
 
 A recent rewrite omitted logic for enforcing required background knowledge during edge orientation; this has now been restored. The Meek rules implementation has been hardened to ensure required orientations are never reversed or lost.
+
+12. Fixed the Junction Tree and Row Summing Exact updaters so that they give the same results.
