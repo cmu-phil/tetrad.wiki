@@ -8,6 +8,8 @@ To download the beta version, click the link above and then click the button wit
 
 ---
 
+This release substantially expands Tetrad’s support for nonlinear, mixed, and heavy-tailed data, while strengthening diagnostic and exact-inference capabilities.
+
 ## New features
 
 1. Renamed and unified FF tests and scores (formerly KFF).
@@ -70,6 +72,14 @@ GCM (Generalized Covariance Measure) tests conditional independence by first fit
 
 The old interface was a bit hard to use and not LLM-friendly; this gives a tool that allows for text-based input for all parameters and gives a table with updated marginals, with a button to display detailed results for selected lines.
 
+16. Added an experimental tool for calculating doubly robust average treatment effects (ATEs).
+
+This may not stay in the interface, but we are testing it out. It's in the Regression box and takes a mixed data set and a graph (DAG, CPDAG, PAG) as input. Treatment and outcome variables can be specified. The treatments all need to be binary; a tool is provided to binarize selected columns for use as treatments.
+
+17. Unified mixed-data nonlinear causal discovery workflow.
+
+Nonlinear tests, scores, simulation, and ATE estimation now consistently support mixed continuous and discrete data across the interface.
+
 ---
 
 ## Bug fixes and technical improvements
@@ -121,3 +131,7 @@ A recent rewrite omitted logic for enforcing required background knowledge durin
 12. Fixed the Junction Tree and Row Summing Exact updaters so that they give the same results.
 
 Some discrepancies between the two implementations had come up; this fixes that, so that the only choice point is speed for large graphs, where Junction Tree should win.
+
+13. Improved numerical stability of BOSS under background knowledge.
+
+Score-improvement thresholds now require improvement beyond machine precision to prevent oscillatory mutations and non-termination. This fixes a bug in the use of required knowledge for BOSS.
