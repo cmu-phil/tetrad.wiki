@@ -56,6 +56,7 @@ This tool extends the global Markov checking framework by localizing discrepanci
 
 The Vertex Checker and repair workflow are intended as diagnostic and model-comparison tools rather than standalone search algorithms, supporting principled refinement and comparison of competing models for the same dataset.
 
+The Vertex Checker transforms Markov checking from a global goodness-of-fit statistic into a localized model-debugging framework, helping users identify which parts of a model are statistically inconsistent with the data and how nearby models may improve fit.
 
 11. Added Trained DAG Simulator (mixed data).
 
