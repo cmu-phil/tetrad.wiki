@@ -102,7 +102,7 @@ A new visualization tool has been added for assessing how well a DAG-based facto
 
 21. Added DAG Model Scores panel.
 
-A new model-scoring panel has been added for evaluating a proposed DAG against a dataset using a growing collection of scores and fit metrics. The panel takes a dataset and a DAG as input and reports a table of metrics such as linear-Gaussian SEM fit measures (e.g., BIC, χ², CFI, Model P-value, RMSEA) alongside general nonlinear/mixed-data scores (e.g., FF-ML, Legendre BIC, Minimax t-RFF BIC) and distributional discrepancy measures (e.g., MMD²). This provides a single place to compare multiple notions of model fit and will expand as additional metrics are added.
+A new model-scoring panel has been added for evaluating a proposed DAG against a dataset using a growing collection of scores and fit metrics. The panel takes a dataset and a DAG as input and reports a table of metrics such as linear-Gaussian SEM fit measures (e.g., BIC, χ², CFI, Model P-value, RMSEA) alongside general nonlinear/mixed-data scores (e.g., FF-ML, Legendre BIC, Minimax t-RFF BIC). This provides a single place to compare multiple notions of model fit and will expand as additional metrics are added.
 
 22. Experimental integration of causal-learn CI tests (Python bridge).
 
