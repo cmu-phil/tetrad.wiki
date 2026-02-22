@@ -48,9 +48,14 @@ MAX-P collider orientation now supports global and depth-stratified variants, im
 
 A new analysis tool has been added to the Tools menu of the Data box, allowing users to detect nonlinear and additive relationships directly from data. This tool is intended to help users choose appropriate causal discovery algorithms.
 
-10. Added Vertex Checker for local Markov diagnostics.
+10. Added Vertex Checker and Local Model Repair for Markov diagnostics.
 
-A new Vertex Checker tool has been added for diagnosing violations of local Markov properties in an estimated graph. For each vertex, the tool checks whether conditional independencies implied by the graph are supported by the data, using a selected conditional independence test. The Vertex Checker is intended as a diagnostic tool rather than a search algorithm.
+A new Vertex Checker tool has been added for diagnosing local violations of the Markov property in an estimated graph. For each vertex, the tool evaluates whether the conditional independencies implied by the graph (given its Markov blanket) are supported by the data, using a selected conditional independence test. The resulting p-values are aggregated into per-vertex diagnostics, allowing users to identify specific variables where the model appears mis-specified.
+
+This tool extends the global Markov checking framework by localizing discrepancies to individual vertices, enabling targeted model evaluation rather than only model-wide assessment. In addition to reporting vertex-level and model-wide uniformity statistics, the tool includes a model repair option, which explores nearby graphs (via single-edge edits) and ranks candidate modifications according to improvements in vertex-level and overall Markov fit. This allows users to investigate where structural adjustments may improve statistical consistency with the data.
+
+The Vertex Checker and repair workflow are intended as diagnostic and model-comparison tools rather than standalone search algorithms, supporting principled refinement and comparison of competing models for the same dataset.
+
 
 11. Added Trained DAG Simulator (mixed data).
 
