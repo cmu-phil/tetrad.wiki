@@ -80,6 +80,14 @@ This may not stay in the interface, but we are testing it out. It's in the Regre
 
 Nonlinear tests, scores, simulation, and ATE estimation now consistently support mixed continuous and discrete data across the interface.
 
+18. Added DAG Factorization Comparison tool.
+
+A new visualization tool has been added for assessing how well a DAG-based factorized decoding recovers the marginal structure of a dataset. The tool takes a dataset and a DAG as input and displays two synchronized plot matrices: the original data on the left, and an encoded–decoded reconstruction on the right, where the decode step is factorized according to the supplied DAG. A shared controller keeps the same variable pair and plot type in view across both panels, making it easy to visually compare recovered scatterplots and marginal histograms.
+
+19. Added DAG Model Scores panel.
+
+A new model-scoring panel has been added for evaluating a proposed DAG against a dataset using a growing collection of scores and fit metrics. The panel takes a dataset and a DAG as input and reports a table of metrics such as linear-Gaussian SEM fit measures (e.g., BIC, χ², CFI, Model P-value, RMSEA) alongside general nonlinear/mixed-data scores (e.g., FF-ML, Legendre BIC, Minimax t-RFF BIC) and distributional discrepancy measures (e.g., MMD²). This provides a single place to compare multiple notions of model fit and will expand as additional metrics are added.
+
 ---
 
 ## Bug fixes and technical improvements
