@@ -112,6 +112,10 @@ The integration is designed to use a user-specified Python virtual environment (
 
 This integration is currently experimental and available primarily for advanced users. Additional methods from causal-learn (e.g., RFCI) may be exposed in future updates.
 
+23. Experimental: causal-learn KCI (Python bridge).
+
+Tetrad can optionally call the KCI conditional independence test from the Python causal-learn library via a lightweight subprocess bridge. Users configure this by supplying (i) a Python executable path and (ii) a path to the bridge server script. This is currently experimental and intended for power users; future updates will streamline setup and may expose additional causal-learn methods (e.g., RFCI).
+
 ---
 
 ## Bug fixes and technical improvements
