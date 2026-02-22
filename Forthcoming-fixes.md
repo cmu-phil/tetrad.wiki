@@ -104,6 +104,14 @@ A new visualization tool has been added for assessing how well a DAG-based facto
 
 A new model-scoring panel has been added for evaluating a proposed DAG against a dataset using a growing collection of scores and fit metrics. The panel takes a dataset and a DAG as input and reports a table of metrics such as linear-Gaussian SEM fit measures (e.g., BIC, χ², CFI, Model P-value, RMSEA) alongside general nonlinear/mixed-data scores (e.g., FF-ML, Legendre BIC, Minimax t-RFF BIC) and distributional discrepancy measures (e.g., MMD²). This provides a single place to compare multiple notions of model fit and will expand as additional metrics are added.
 
+22. Experimental integration of causal-learn CI tests (Python bridge).
+
+An experimental integration has been developed allowing Tetrad to call selected conditional independence tests from the Python causal-learn library (currently KCI). This enables users to compare Tetrad’s native CI tests with widely used kernel-based implementations from the Python ecosystem.
+
+The integration is designed to use a user-specified Python virtual environment (venv) containing causal-learn and its dependencies. Documentation has been added describing how to configure such an environment. Future updates will simplify setup by allowing users to specify the venv path directly within Tetrad and by bundling the required Python bridge scripts with the Tetrad distribution.
+
+This integration is currently experimental and available primarily for advanced users. Additional methods from causal-learn (e.g., RFCI) may be exposed in future updates.
+
 ---
 
 ## Bug fixes and technical improvements
