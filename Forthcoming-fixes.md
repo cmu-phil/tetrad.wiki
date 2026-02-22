@@ -8,7 +8,7 @@ To download the beta version, click the link above and then click the button wit
 
 ---
 
-This release substantially expands Tetrad’s support for nonlinear, mixed, and heavy-tailed data, while strengthening diagnostic and exact-inference capabilities.
+This release transforms Tetrad’s nonlinear and mixed-data workflow by introducing orthogonal polynomial (Legendre) and random Fourier feature (RFF) modeling frameworks with heavy-tailed likelihoods, alongside strengthened diagnostics and exact discrete inference.
 
 ## New features
 
