@@ -56,9 +56,11 @@ A new Vertex Checker tool has been added for diagnosing violations of local Mark
 
 A new Trained DAG Simulator has been added to the Simulation box. The simulator learns variable-wise mechanisms from a supplied dataset (supporting mixed continuous and discrete variables) and generates new synthetic datasets by simulating forward along a supplied DAG.
 
-12. Added Minimax CI Test.
+12. Added Minimax t-RFF CI Test.
 
-The minimax test is a conditional independence test that discretizes variables within conditioning strata and evaluates dependence using likelihood-based statistics combined across strata by a worst-case (maximum) aggregation. Statistical significance is assessed via permutation, with the test calibrated to detect the strongest conditional dependence that can arise under any admissible stratification. This design makes the test conservative and robust, prioritizing reliable detection of real dependencies in the presence of nonlinearity, heterogeneity, and mixed variable types.
+A new robust conditional independence test, Minimax t-RFF, has been added. The test models nonlinear relationships using random Fourier feature (RFF) representations and evaluates conditional dependence using heavy-tailed (Student-t–based) regression residuals. A worst-case (minimax) aggregation strategy is used to guard against heterogeneous effects and local violations of model assumptions, while permutation or asymptotic calibration provides p-values.
+
+Compared to the earlier stratified minimax CI test (now deprecated due to low empirical power), Minimax t-RFF retains robustness to nonlinearity, heavy tails, and mixed variable types while substantially improving sensitivity. The test is particularly useful in settings with heterogeneous noise, nonlinear functional relationships, or outliers.
 
 13. Added Minimax BIC Score.
 
