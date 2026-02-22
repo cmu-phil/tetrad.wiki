@@ -18,15 +18,15 @@ The previously named KFF tests and scores have been renamed to FF (Fourier Featu
 
 2. Added FFCI conditional independence test.
 
-A new fast, general conditional independence test, FF-CI, has been added. FF-CI uses random Fourier feature approximations to perform nonlinear conditional independence testing efficiently and is designed to scale to moderate and large sample sizes.
+A new fast, general conditional independence test, FFCI, has been added. FFCI uses random Fourier feature approximations to perform nonlinear conditional independence testing efficiently and is designed to scale to moderate and large sample sizes.
 
 3. Added FFML score.
 
-A new nonlinear likelihood-based score, FF-ML (Fourier Features – Maximum Likelihood), has been added. FF-ML approximates Gaussian-process marginal likelihood using random Fourier features and scales well to larger datasets. A slower full-Gram-matrix version remains available as KML (Kernel Maximum Likelihood). These scores are optimizations of the Gaussian-process score introduced in Huang, Zhang, Schölkopf, and Zhang (2018).
+A new nonlinear likelihood-based score, FFML (Fourier Features – Maximum Likelihood), has been added. FFML approximates Gaussian-process marginal likelihood using random Fourier features and scales well to larger datasets. A slower full-Gram-matrix version remains available as KML (Kernel Maximum Likelihood). These scores are optimizations of the Gaussian-process score introduced in Huang, Zhang, Schölkopf, and Zhang (2018).
 
 4. Added mixed versions of FFCI and FFML.
 
-Mixed-data variants of both the FF-CI test and the FF-ML score have been added to support datasets containing both continuous and discrete variables. Discrete variables are handled natively through appropriate feature encodings, allowing nonlinear causal discovery to be applied directly to mixed datasets.
+Mixed-data variants of both the FFCI test and the FFML score have been added to support datasets containing both continuous and discrete variables. Discrete variables are handled natively through appropriate feature encodings, allowing nonlinear causal discovery to be applied directly to mixed datasets.
 
 5. General BIC scores exposed for additive noise models.
 
