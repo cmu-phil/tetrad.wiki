@@ -114,7 +114,13 @@ This integration is currently experimental and available primarily for advanced 
 
 23. Experimental: causal-learn KCI (Python bridge).
 
-Tetrad can optionally call the KCI conditional independence test from the Python causal-learn library via a lightweight subprocess bridge. Users configure this by supplying (i) a Python executable path and (ii) a path to the bridge server script. This is currently experimental and intended for power users; future updates will streamline setup and may expose additional causal-learn methods (e.g., RFCI).
+Tetrad can optionally call the Kernel-based Conditional Independence (KCI) test from the Python causal-learn library via a lightweight subprocess bridge. This enables users to run causal-learn’s kernel-based CI implementation directly within Tetrad’s search algorithms (e.g., PC and PC-Max), facilitating cross-ecosystem comparisons and expanded nonlinear testing options.
+
+The integration uses a user-specified Python executable (typically from a virtual environment containing causal-learn and its dependencies). By default, Tetrad uses a bundled server script included with the distribution; advanced users may optionally override this with a custom script path. Detailed setup instructions for configuring the required Python virtual environment are available here:
+
+https://github.com/cmu-phil/tetrad/wiki/Setup-for-CL-KCI-in-Tetrad
+
+This feature is currently experimental and intended primarily for advanced users. Early empirical results have been encouraging, particularly in nonlinear settings. Future updates may streamline configuration further and expose additional causal-learn methods (e.g., RFCI) through the same interface.
 
 ---
 
