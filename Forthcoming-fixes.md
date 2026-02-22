@@ -16,15 +16,15 @@ This release substantially expands Tetrad’s support for nonlinear, mixed, and 
 
 The previously named KFF tests and scores have been renamed to FF (Fourier Features) tests and scores to better reflect their underlying methodology. Naming, defaults, and parameterization have been unified across tests and scores, improving clarity and consistency in hybrid workflows.
 
-2. Added FF-CI conditional independence test.
+2. Added FFCI conditional independence test.
 
 A new fast, general conditional independence test, FF-CI, has been added. FF-CI uses random Fourier feature approximations to perform nonlinear conditional independence testing efficiently and is designed to scale to moderate and large sample sizes.
 
-3. Added FF-ML score.
+3. Added FFML score.
 
 A new nonlinear likelihood-based score, FF-ML (Fourier Features – Maximum Likelihood), has been added. FF-ML approximates Gaussian-process marginal likelihood using random Fourier features and scales well to larger datasets. A slower full-Gram-matrix version remains available as KML (Kernel Maximum Likelihood). These scores are optimizations of the Gaussian-process score introduced in Huang, Zhang, Schölkopf, and Zhang (2018).
 
-4. Added mixed versions of FF-CI and FF-ML.
+4. Added mixed versions of FFCI and FFML.
 
 Mixed-data variants of both the FF-CI test and the FF-ML score have been added to support datasets containing both continuous and discrete variables. Discrete variables are handled natively through appropriate feature encodings, allowing nonlinear causal discovery to be applied directly to mixed datasets.
 
@@ -58,35 +58,43 @@ A new Trained DAG Simulator has been added to the Simulation box. The simulator 
 
 12. Added Minimax t-RFF CI Test.
 
-A new robust conditional independence test, Minimax t-RFF, has been added. The test models nonlinear relationships using random Fourier feature (RFF) representations and evaluates conditional dependence using heavy-tailed (Student-t–based) regression residuals. A worst-case (minimax) aggregation strategy is used to guard against heterogeneous effects and local violations of model assumptions, while permutation or asymptotic calibration provides p-values.
+A new robust conditional independence test, Minimax t-RFF, has been added. The test models nonlinear relationships using random Fourier feature representations and evaluates conditional dependence via heavy-tailed regression residuals. A minimax aggregation principle guards against heterogeneous effects and local violations of modeling assumptions. Compared to the earlier stratified minimax CI test (now deprecated due to low power), Minimax t-RFF substantially improves sensitivity while retaining robustness to nonlinearity, heavy tails, and mixed variable types.
 
-Compared to the earlier stratified minimax CI test (now deprecated due to low empirical power), Minimax t-RFF retains robustness to nonlinearity, heavy tails, and mixed variable types while substantially improving sensitivity. The test is particularly useful in settings with heterogeneous noise, nonlinear functional relationships, or outliers.
+13. Added Minimax Legendre BIC Score (replacing BF Blocks / BF LRT BIC).
 
-13. Added Minimax BIC Score.
+A new nonlinear BIC-style score, Minimax Legendre BIC, has been added and replaces the earlier BF Blocks and BF LRT BIC scores. The score represents conditional response functions using an orthogonal Legendre polynomial basis, enabling stable estimation of nonlinear effects while preserving good numerical conditioning. Interaction terms between parents are optionally included, improving performance in settings with multiplicative or synergistic relationships.
 
-The minimax score is a fully local, robust BIC-style score that fits conditional models using heavy-tailed Student-t likelihoods and nonlinear random-feature representations, yielding conservative worst-case–oriented likelihood estimates. Continuous and discrete parents are handled jointly via random Fourier features and one-hot encodings, with parameters estimated by ridge-regularized IRLS and effective degrees of freedom used for penalization. The resulting score favors structures that remain stable under heterogeneous noise, nonlinear effects, and outliers, making it well suited for causal discovery in mixed and non-Gaussian settings.
+Model fitting uses a robust, heavy-tailed likelihood and a worst-case (minimax) aggregation principle to guard against heterogeneity and local model misspecification. This score is well suited for nonlinear mixed-data causal discovery and provides a principled alternative to kernel-based likelihood scores.
 
-14. Added GCM CI Test.
+14. Added Minimax t-RFF BIC Score.
+
+A complementary nonlinear score, Minimax t-RFF BIC, has been added. This score represents conditional response functions using random Fourier feature (RFF) expansions, combined with a heavy-tailed (Student-t) likelihood and a minimax aggregation strategy. It scales well to larger datasets and, in many cases, competes in accuracy with FF-ML. Empirically, FF-ML often performs better in smaller-sample regimes, while Minimax t-RFF BIC provides a robust alternative under heterogeneous noise and nonlinear interactions.
+
+15. Added Minimax Legendre LR Test.
+
+A likelihood-ratio–based conditional independence test corresponding to the Minimax Legendre BIC score has been added. The Minimax Legendre LR Test models conditional relationships using orthogonal Legendre polynomial expansions (with optional interaction terms) and evaluates nested models via a likelihood ratio statistic under a robust heavy-tailed likelihood. This test is particularly effective when nonlinear structure is smooth and well approximated by low-degree orthogonal polynomial expansions.
+
+16. Added GCM CI Test.
 
 GCM (Generalized Covariance Measure) tests conditional independence by first fitting flexible regressions for X given Z and for Y given Z, then forming residuals rX and rY. Under X ⟂ Y | Z, the residuals should be mean-independent, so GCM uses a simple dependence measure like the average of rX·rY and standardizes it to get a test statistic. In practice it is powerful when the regressions remove most Z-structure, and its runtime is dominated by the two regression fits rather than any n×n kernel operations.
 
-15. Added a new text-based Bayes Updater interface, replacing the old ones.
+17. Added a new text-based Bayes Updater interface, replacing the old ones.
 
 The old interface was a bit hard to use and not LLM-friendly; this gives a tool that allows for text-based input for all parameters and gives a table with updated marginals, with a button to display detailed results for selected lines.
 
-16. Added an experimental tool for calculating doubly robust average treatment effects (ATEs).
+18. Added an experimental tool for calculating doubly robust average treatment effects (ATEs).
 
 This may not stay in the interface, but we are testing it out. It's in the Regression box and takes a mixed data set and a graph (DAG, CPDAG, PAG) as input. Treatment and outcome variables can be specified. The treatments all need to be binary; a tool is provided to binarize selected columns for use as treatments.
 
-17. Unified mixed-data nonlinear causal discovery workflow.
+19. Unified mixed-data nonlinear causal discovery workflow.
 
 Nonlinear tests, scores, simulation, and ATE estimation now consistently support mixed continuous and discrete data across the interface.
 
-18. Added DAG Factorization Comparison tool.
+20. Added DAG Factorization Comparison tool.
 
 A new visualization tool has been added for assessing how well a DAG-based factorized decoding recovers the marginal structure of a dataset. The tool takes a dataset and a DAG as input and displays two synchronized plot matrices: the original data on the left, and an encoded–decoded reconstruction on the right, where the decode step is factorized according to the supplied DAG. A shared controller keeps the same variable pair and plot type in view across both panels, making it easy to visually compare recovered scatterplots and marginal histograms.
 
-19. Added DAG Model Scores panel.
+21. Added DAG Model Scores panel.
 
 A new model-scoring panel has been added for evaluating a proposed DAG against a dataset using a growing collection of scores and fit metrics. The panel takes a dataset and a DAG as input and reports a table of metrics such as linear-Gaussian SEM fit measures (e.g., BIC, χ², CFI, Model P-value, RMSEA) alongside general nonlinear/mixed-data scores (e.g., FF-ML, Legendre BIC, Minimax t-RFF BIC) and distributional discrepancy measures (e.g., MMD²). This provides a single place to compare multiple notions of model fit and will expand as additional metrics are added.
 
