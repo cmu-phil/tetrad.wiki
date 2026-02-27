@@ -48,7 +48,7 @@ MAX-P collider orientation now supports global and depth-stratified variants, im
 
 A new analysis tool has been added to the Tools menu of the Data box, allowing users to detect nonlinear and additive relationships directly from data. This tool is intended to help users choose appropriate causal discovery algorithms.
 
-10. Added Vertex Checker and Local Model Repair for Markov diagnostics.
+10. Added Vertex Checker and Markov diagnostics.
 
 A new Vertex Checker tool has been added for diagnosing local violations of the Markov property in an estimated graph. For each vertex, the tool evaluates whether the conditional independencies implied by the graph (given its Markov blanket) are supported by the data, using a selected conditional independence test. The resulting p-values are aggregated into per-vertex diagnostics, allowing users to identify specific variables where the model appears mis-specified.
 
