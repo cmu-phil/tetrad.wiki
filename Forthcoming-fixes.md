@@ -296,16 +296,12 @@ configurable from the interface.
 
 ------------------------------------------------------------------------
 
-## 24. Added DM-Merge latent structure discovery algorithm.
+## 24. Added DM latent structure discovery algorithm.
 
-**DM-Merge** has been added to the search interface as a second MIMIC-
+**DM** has been added to the search interface as a second MIMIC-
 style latent structure discovery algorithm. Unlike Trek-MIMIC, DM-Merge
 does not assume linearity and accepts a user-supplied independence test,
-making it applicable to nonlinear and mixed-data settings. The algorithm
-clusters measured outputs by shared input structure using a Jaccard
-similarity threshold, constructs latent variables for each cluster, and
-refines the latent graph using conditional independence tests. The merge
-threshold is configurable from the interface.
+making it applicable to nonlinear and mixed-data settings.
 
 ------------------------------------------------------------------------
 
