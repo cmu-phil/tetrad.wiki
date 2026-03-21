@@ -283,6 +283,45 @@ This feature is currently experimental.
 
 ------------------------------------------------------------------------
 
+## 23. Added Trek-MIMIC latent structure discovery algorithm.
+
+**Trek-MIMIC** has been added to the search interface as a new latent
+structure discovery algorithm targeting Multiple Indicators Multiple
+Causes (MIMIC) models. Trek-MIMIC assumes linearity and uses rank-based
+tests to identify clusters of indicators sharing a common latent cause,
+recover measured input variables that drive those latents, and orient
+and prune the latent-latent structure. Parameters controlling latent
+subset size, higher-rank expansion, and orient-and-prune behavior are
+configurable from the interface.
+
+------------------------------------------------------------------------
+
+## 24. Added DM-Merge latent structure discovery algorithm.
+
+**DM-Merge** has been added to the search interface as a second MIMIC-
+style latent structure discovery algorithm. Unlike Trek-MIMIC, DM-Merge
+does not assume linearity and accepts a user-supplied independence test,
+making it applicable to nonlinear and mixed-data settings. The algorithm
+clusters measured outputs by shared input structure using a Jaccard
+similarity threshold, constructs latent variables for each cluster, and
+refines the latent graph using conditional independence tests. The merge
+threshold is configurable from the interface.
+
+------------------------------------------------------------------------
+
+## 25. Added Random MIMIC graph generator.
+
+A new **Random MIMIC** graph generator has been added for simulation
+and benchmarking of MIMIC-style models. Each group in the generated
+graph has a single latent factor with private measured cause nodes
+(parents of the latent) and measured indicator nodes (children of the
+latent). A random meta-DAG is built over the latents, with optional
+shared measured parents wired across pairs of latents and optional
+impurities including cross-loadings, directed edges among measured
+nodes, and bidirected associations.
+
+------------------------------------------------------------------------
+
 # Bug fixes and technical improvements
 
 1.  Unified independence testing and p-value caching for vertex
@@ -319,3 +358,7 @@ The **general additive model, additive noise model, and generalized
 noise model simulators** were updated to improve consistency of scaling,
 parameter interpretation, and benchmarking behavior across simulation
 regimes.
+
+15. Improvements to the infrastructure of the Tetrad interface,
+    addressing long-standing issues in session node lifecycle management,
+    event dispatch, and UI state consistency.
