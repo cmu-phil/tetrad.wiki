@@ -185,9 +185,9 @@ fit.
 
 ------------------------------------------------------------------------
 
-## 14. Added Minimax t-RFF CI Test.
+## 14. Added TRFF CI Test.
 
-A new robust conditional independence test, **Minimax t-RFF**, has been
+A new robust conditional independence test, **TRFF**, has been
 added. The test models nonlinear relationships using random Fourier
 feature representations and evaluates conditional dependence via
 heavy-tailed regression residuals.
@@ -197,9 +197,9 @@ local violations of modeling assumptions.
 
 ------------------------------------------------------------------------
 
-## 15. Added Minimax Legendre BIC Score.
+## 15. Added Legendre BIC Score.
 
-A new nonlinear BIC-style score, **Minimax Legendre BIC**, replaces the
+A new nonlinear BIC-style score, **Legendre BIC**, replaces the
 earlier BF Blocks and BF LRT BIC scores.
 
 The score represents conditional response functions using an orthogonal
@@ -213,9 +213,9 @@ misspecification.
 
 ------------------------------------------------------------------------
 
-## 16. Added Minimax t-RFF BIC Score.
+## 16. Added TRFF BIC Score.
 
-A complementary nonlinear score, **Minimax t-RFF BIC**, represents
+A complementary nonlinear score, **TRFF BIC**, represents
 conditional response functions using random Fourier feature expansions
 combined with a heavy-tailed likelihood and minimax aggregation.
 
@@ -224,7 +224,7 @@ FF-ML.
 
 ------------------------------------------------------------------------
 
-## 17. Added Minimax Legendre LR Test.
+## 17. Added Legendre LR Test.
 
 A likelihood-ratio conditional independence test corresponding to the
 Minimax Legendre BIC score has been added. The test models conditional
@@ -278,8 +278,6 @@ containing causal-learn.
 
 Setup instructions:\
 https://github.com/cmu-phil/tetrad/wiki/Setup-for-CL-KCI-in-Tetrad
-
-This feature is currently experimental.
 
 ------------------------------------------------------------------------
 
