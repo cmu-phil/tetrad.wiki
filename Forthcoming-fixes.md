@@ -296,16 +296,7 @@ configurable from the interface.
 
 ------------------------------------------------------------------------
 
-## 24. Added DM latent structure discovery algorithm.
-
-**DM** has been added to the search interface as a second MIMIC-
-style latent structure discovery algorithm. Unlike Trek-MIMIC, DM-Merge
-does not assume linearity and accepts a user-supplied independence test,
-making it applicable to nonlinear and mixed-data settings.
-
-------------------------------------------------------------------------
-
-## 25. Added Random MIMIC graph generator.
+## 24. Added Random MIMIC graph generator.
 
 A new **Random MIMIC** graph generator has been added for simulation
 and benchmarking of MIMIC-style models. Each group in the generated
