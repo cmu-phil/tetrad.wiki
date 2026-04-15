@@ -305,6 +305,11 @@ shared measured parents wired across pairs of latents and optional
 impurities including cross-loadings, directed edges among measured
 nodes, and bidirected associations.
 
+## 25. Added DAO simulation.
+
+A linear simulation type that avoid VAR-Sortability issues.
+https://arxiv.org/pdf/2405.13100
+
 ------------------------------------------------------------------------
 
 # Bug fixes and technical improvements
@@ -342,3 +347,21 @@ nodes, and bidirected associations.
 15. Improvements to the infrastructure of the Tetrad interface,
     addressing long-standing issues in session node lifecycle management,
     event dispatch, and UI state consistency.
+
+16. Switched to natural sorting through out the code, so that X10 doesn't get sorted before X2 alphabetically, e.g.
+
+17. Moved algorithms flowchart dialog to inside the Tetrad codebase.
+
+18. Scaled up Chi Square test by improving the AD Tree implementation.
+
+19. Fixed bugs relating to identification of target and source graphs for stats list comparison and related tools.
+
+20. Fixed issues with replicating graph support for BOSS and other algorithms.
+
+21. Fixed buggy knowledge layouts in the interface.
+
+22. Fixed issues for Vertex Checker and Markov Checker (including Vertex Repair) related to coordination across tools and default parameterization handling.
+
+23. Added simulation study for Vertex Repair.
+
+24. Fixed bug in data loader where if an Excel file with blank columns was loaded the interface would hang; an error message is now shown.
