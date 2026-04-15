@@ -18,7 +18,9 @@ workflow, introducing orthogonal polynomial (Legendre) and random
 Fourier feature (RFF) modeling frameworks with heavy-tailed likelihoods,
 alongside strengthened diagnostics, improved simulation tools, exact
 discrete inference improvements, and a new dark-mode--compatible
-interface.
+interface. In addition, all identified bugs in the Tetrad interface
+have been fixed and the py-tetrad Python wrapper updated to the latest 
+version.
 
 ------------------------------------------------------------------------
 
