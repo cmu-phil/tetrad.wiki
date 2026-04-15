@@ -339,11 +339,6 @@ nodes, and bidirected associations.
 
 14. Improved simulator consistency across nonlinear model families.
 
-The **general additive model, additive noise model, and generalized
-noise model simulators** were updated to improve consistency of scaling,
-parameter interpretation, and benchmarking behavior across simulation
-regimes.
-
 15. Improvements to the infrastructure of the Tetrad interface,
     addressing long-standing issues in session node lifecycle management,
     event dispatch, and UI state consistency.
