@@ -1,4 +1,4 @@
-# New fixes
+# Updates for Version 7.6.11
 
 Interim up-to-date beta versions of the Tetrad launch JAR with the
 updates listed below can be downloaded using this link in **py-tetrad**:
