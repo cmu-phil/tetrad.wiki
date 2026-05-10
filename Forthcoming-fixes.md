@@ -312,6 +312,13 @@ nodes, and bidirected associations.
 A linear simulation type that avoid VAR-Sortability issues.
 https://arxiv.org/pdf/2405.13100
 
+## 26. Added efficient compositional graphoid singleton closure.
+
+A new method has been added to GraphoidAxioms for efficiently computing singleton
+conditional independencies implied by the compositional graphoid axiom. The method
+runs efficiently and correctly recovers the additional CIs found by the All Subsets
+option in the Markov Checker.
+
 ------------------------------------------------------------------------
 
 # Bug fixes and technical improvements
@@ -331,39 +338,49 @@ https://arxiv.org/pdf/2405.13100
 
 7.  Fixed BOSS non-termination bug under background knowledge.
 
-8.  Fixed concurrency bug in RCIT p-value handling.
+8.  GridSearch reliability improvements.
 
-9.  GridSearch reliability improvements.
+9. Standardization added to additive noise simulator.
 
-10. Standardization added to additive noise simulator.
+10. Required knowledge handling fixed for PC.
 
-11. Required knowledge handling fixed for PC.
-
-12. Junction Tree and Row Summing Exact updaters now produce identical
+11. Junction Tree and Row Summing Exact updaters now produce identical
     results.
 
-13. Improved numerical stability of BOSS under background knowledge.
+12. Improved numerical stability of BOSS under background knowledge.
 
-14. Improved simulator consistency across nonlinear model families.
+13. Improved simulator consistency across nonlinear model families.
 
-15. Improvements to the infrastructure of the Tetrad interface,
+14. Improvements to the infrastructure of the Tetrad interface,
     addressing long-standing issues in session node lifecycle management,
     event dispatch, and UI state consistency.
 
-16. Switched to natural sorting through out the code, so that X10 doesn't get sorted before X2 alphabetically, e.g.
+15. Switched to natural sorting through out the code, so that X10 doesn't get sorted before X2 alphabetically, e.g.
 
-17. Moved algorithms flowchart dialog to inside the Tetrad codebase.
+16. Moved algorithms flowchart dialog to inside the Tetrad codebase.
 
-18. Scaled up Chi Square test by improving the AD Tree implementation.
+17. Scaled up Chi Square test by improving the AD Tree implementation.
 
-19. Fixed bugs relating to identification of target and source graphs for stats list comparison and related tools.
+18. Fixed bugs relating to identification of target and source graphs for stats list comparison and related tools.
 
-20. Fixed issues with replicating graph support for BOSS and other algorithms.
+19. Fixed issues with replicating graph support for BOSS and other algorithms.
 
-21. Fixed buggy knowledge layouts in the interface.
+20. Fixed buggy knowledge layouts in the interface.
 
-22. Fixed issues for Vertex Checker and Markov Checker (including Vertex Repair) related to coordination across tools and default parameterization handling.
+21. Fixed issues for Vertex Checker and Markov Checker (including Vertex Repair) related to coordination across tools and default parameterization handling.
 
-23. Added simulation study for Vertex Repair.
+22. Added simulation study for Vertex Repair.
 
-24. Fixed bug in data loader where if an Excel file with blank columns was loaded the interface would hang; an error message is now shown.
+23. Fixed bug in data loader where if an Excel file with blank columns was loaded the interface would hang; an error message is now shown.
+
+24. Fixed directed cycles introduced by revertToUnshieldedColliders in MeekRules.
+
+25. Fixed non-standard implementation of Meek Rule R4.
+
+26. Added Fisher Z causal-learn Python bridge test.
+
+27. Deprecated Rcit.java; FFCI documented as RCIT variant.
+
+Rcit.java has been deprecated to avoid confusion with the published RCIT method. Users
+requiring RCIT as a baseline are directed to the causal-learn implementation via the
+Python bridge. FFCI is now documented as a variant of RCIT.
