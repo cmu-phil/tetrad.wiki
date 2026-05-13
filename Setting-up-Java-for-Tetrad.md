@@ -2,7 +2,7 @@ First, click [here if you're already an **expert** at installing Java and want s
 
 If you are a non-expert, this page will explain how to install Java for Tetrad (if you need to).
 
-Note that as of January 2024, we will post all Tetrad jars using Corretto's Java JDK 25 and target language level 21 in the code.
+Note that as of January 2024, we will post all Tetrad jars using Corretto's Java JDK 21 and target language level 21 in the code.
 
 Some interesting background that might help you understand:
 
@@ -15,11 +15,11 @@ Some interesting background that might help you understand:
 
 We encourage you to use version 25 or later of the Java JDK.
 
-### You may already have a JDK with major version 25 or higher installed on your machine from one of these companies; in this case, you only need to do a further installation if you want to update your Java.
+### You may already have a JDK with major version 21 or higher installed on your machine from one of these companies; in this case, you only need to do a further installation if you want to update your Java.
 
 So...
 
-### First, check the version to see if you already have Java with a major version greater than or equal to 25
+### First, check the version to see if you already have Java with a major version greater than or equal to 21
 
 Open a [Terminal window on Mac](https://support.apple.com/guide/terminal/open-or-quit-terminal-apd5265185d-f365-44cb-8b09-71a064a42125/mac#:~:text=Terminal%20for%20me-,Open%20Terminal,%2C%20then%20double%2Dclick%20Terminal.) or [Linux](https://www.makeuseof.com/how-to-open-terminal-in-linux/#:~:text=Use%20Keyboard%20Shortcuts%20to%20Open,use%20on%20your%20Linux%20desktop.) or a [Command prompt on Windows](https://www.howtogeek.com/235101/10-ways-to-open-the-command-prompt-in-windows-10/).
 
