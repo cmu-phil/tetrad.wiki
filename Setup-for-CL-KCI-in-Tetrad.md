@@ -49,13 +49,13 @@ Pick a stable location that will not move or be deleted accidentally.
 Recommended:
 
 ``` bash
-~/venvs/tetrad-clkci/
+~/venvs/kci/
 ```
 
 We assume:
 
 ``` bash
-VENV_DIR="$HOME/venvs/tetrad-clkci"
+VENV_DIR="$HOME/venvs/kci"
 ```
 
 Create the parent directory if needed:
@@ -94,7 +94,7 @@ which python
 python --version
 ```
 
-It should point inside `~/venvs/tetrad-clkci`.
+It should point inside `~/venvs/kci`.
 
 ------------------------------------------------------------------------
 
@@ -159,7 +159,7 @@ you will configure two parameters:
 
 Full path to your venv Python:
 
-    /Users/yourname/venvs/tetrad-clkci/bin/python
+    /Users/yourname/venvs/kci/bin/python
 
 ### 2. `pythonCiServer`
 
@@ -179,7 +179,7 @@ overriding the bundled script (advanced use).
 Before launching Tetrad, you can confirm the environment works:
 
 ``` bash
-source ~/venvs/tetrad-clkci/bin/activate
+source ~/venvs/kci/bin/activate
 python -c "import causallearn; print('causal-learn ok')"
 ```
 
@@ -195,7 +195,7 @@ successfully.
 Check the exact path:
 
 ``` bash
-ls -l ~/venvs/tetrad-clkci/bin/python
+ls -l ~/venvs/kci/bin/python
 ```
 
 ------------------------------------------------------------------------
@@ -211,7 +211,7 @@ This usually means:
 Test directly:
 
 ``` bash
-~/venvs/tetrad-clkci/bin/python -c "import causallearn"
+~/venvs/kci/bin/python -c "import causallearn"
 ```
 
 If that fails, fix the Python environment first.
@@ -246,7 +246,7 @@ It is currently experimental and not required for normal Tetrad usage.
 After setup:
 
 ``` bash
-source ~/venvs/tetrad-clkci/bin/activate
+source ~/venvs/kci/bin/activate
 python -c "import causallearn; print('ok')"
 ```
 
