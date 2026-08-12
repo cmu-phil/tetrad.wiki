@@ -321,6 +321,233 @@ option in the Markov Checker.
 
 ------------------------------------------------------------------------
 
+## 27. Added a comprehensive missing-data handling framework.
+
+Missing-data handling is now explicit and configurable throughout
+Tetrad. A new **MissingDataPolicy** framework (LISTWISE, TESTWISE,
+EM_COVARIANCE, MULTIPLE_IMPUTATION, FAIL) has been wired into the core
+tests and scores, including Fisher Z, SEM-BIC, BDeu, Discrete BIC,
+Conditional Gaussian, Degenerate Gaussian, and MVP. Supporting
+components include:
+
+-   **EmCovarianceEstimator** for maximum-likelihood covariance
+    estimation under missingness via the EM algorithm
+-   **MvnImputer** and **MiceLiteImputer** (predictive mean matching for
+    mixed data) behind a common **MultipleImputer** interface, with
+    **ImputationSearch** for running searches over multiply imputed
+    datasets
+-   **MissingDataAudit** for auditing missingness patterns (including
+    Little's MCAR test)
+-   **TestwiseRows**, a shared cached row-subset utility that
+    substantially speeds up testwise deletion
+
+Tests and scores now report which missing-data policies they support
+via new `getMissingValueSupport` methods, and all policies are
+documented in the parameter manual.
+
+------------------------------------------------------------------------
+
+## 28. Added a pre-search Data Audit tool.
+
+A new **Data Audit** tool (Tools menu of the Data box) runs a battery
+of pre-search checks on a dataset and reports coded findings, including
+variable typing problems, discrete cardinality and small-cell issues,
+missing data, high correlation, near-determinism, non-Gaussianity,
+constant columns, serial (row-order) dependence, and sample-size
+adequacy. Exactly constant columns are detected first and excluded from
+downstream checks so they cannot mask other findings. The serial
+dependence check uses Ljung-Box tests over short lags, reports an AR(1)
+effective sample size, and can optionally be computed within groups
+defined by a chosen discrete grouping variable. Findings are shown in a
+sortable audit table in the interface. The audit reports findings only;
+interpretation and recommendations are left to the user or to
+LLM-assisted workflows.
+
+------------------------------------------------------------------------
+
+## 29. Added Wild Bootstrap Markov checking.
+
+A new **wild-bootstrap Markov check** provides joint calibration of the
+dependencies tested by the Markov Checker using omnibus statistics with
+per-observation bootstrap weights. Uniformity testing in the Markov and
+Vertex checkers can now be performed in KS, AD, or WB modes, and wild
+bootstrap p-values are available in the Vertex Checker and Vertex
+Repair tools. A new **MarkovCheckFdrCutoffP** statistic reports the FDR
+cutoff p-value, displayed in the interface.
+
+------------------------------------------------------------------------
+
+## 30. Added a modular parameter-sweep and stability-selection framework.
+
+**ParameterSweep** and **StARS** have been refactored around a new
+**SweepResult** abstraction for modular parameter tuning with adjacency
+instability metrics, and **StabilitySelection** has been updated
+accordingly. Sweeps are now seed-reproducible.
+
+------------------------------------------------------------------------
+
+## 31. Major FCIT overhaul.
+
+FCIT has been substantially reworked for correctness, speed, and
+configurability. Changes include memoized and shallow variants of
+recursive blocking, cached separation sets reused across sweeps,
+per-operation timeouts, configurable recursive depth and discriminating
+path length, spurious-edge detection with legality validation, a
+COMPLETE_GRAPH start mode, conflict-driven mark-flip escalation in
+separator search, a saturating step for stalled removals, and detailed
+thoroughness parameters exposing speed--completeness tradeoffs. The
+algorithm's behavior has been validated against exhaustive
+enumerations of true PAG spaces using a new family of internal
+correctness harnesses.
+
+------------------------------------------------------------------------
+
+## 32. Added FCIT-ZM and FCIT-SL variants.
+
+Two new FCIT variants have been added: **FCIT-ZM**, which routes
+commits through MAG legality gates (with configurable PAG/MAG commit
+routes) and tracks interim PAGs during search, and **FCIT-SL**, a
+Step-Lemma-guided representative search with closure-cover and
+class-walk candidate generation. Both are aimed at improving the
+soundness of PAG output under latent confounding.
+
+------------------------------------------------------------------------
+
+## 33. Improved *-FCI legality gating and determinism.
+
+The Star-FCI framework now performs PAG legality gating by default
+(**StarFciGuaranteePag**, with a `doLegalityGating` parameter), applies
+Possible-D-SEP removal with a configurable `maxPossibleDsepPathLength`,
+and includes full GFCI-style reorientation. Nondeterminism in BFCI and
+GFCI traced to global RNG usage and random edge shuffling has been
+removed, and a `parallelized` parameter now gives explicit control over
+parallel stream processing. `BossFci` has been renamed **Bfci** for
+naming consistency, and the original GFCI implementation is retained as
+`GfciOld` for reproducibility.
+
+------------------------------------------------------------------------
+
+## 34. Preserved background-knowledge orientations in *-FCI PAGs.
+
+A new **StarFciKeepKnowledgeOrientations** base class ensures that
+orientations induced by background knowledge (e.g., tiers) are
+preserved in the output PAGs of GFCI, SP-FCI, FCIT, FCIT-SL, and
+FCIT-ZM, while maintaining legality checks. This addresses cases where
+knowledge-induced orientations were previously lost or overridden
+during final orientation.
+
+------------------------------------------------------------------------
+
+## 35. Added ICD algorithm.
+
+The **ICD (Iterative Causal Discovery)** algorithm has been added to
+the search interface for learning PAGs in the presence of latent
+confounders.
+
+------------------------------------------------------------------------
+
+## 36. Added CORD conditional independence test.
+
+A new conditional independence test, **CORD**, has been ported from its
+Python reference implementation. The current engine supports m-fold
+rotation, repeated cross-fitting, adaptive variance flooring,
+GLS-weighted mean and max statistics, and a refined calibration method.
+
+------------------------------------------------------------------------
+
+## 37. Added new RCIT implementation.
+
+A new implementation of the **Randomized Conditional Independence Test
+(RCIT)** has been added, with feature-based kernel approximations and
+configurable hyperparameters, replacing the previously deprecated
+version.
+
+------------------------------------------------------------------------
+
+## 38. Added per-edge prior support.
+
+New **EdgePriors**, **EdgePriorScore**, and **EdgePriorTest** classes
+allow per-edge priors on adjacency presence to be combined with
+existing scores and tests. Priors can be constructed from annotations
+or log-odds, restricted to variable subsets, and anchored at a chosen
+significance level. A Python-friendly **EdgePriorFacade** supports use
+from py-tetrad, and a worked usage example is included.
+
+------------------------------------------------------------------------
+
+## 39. Added experimental BOSS-Top-K and PC-AR algorithms.
+
+**BossTopK** returns a top-k pool of Best Order Score Search results
+with CPDAG de-duplication, split-threshold options, and optional
+cross-branch pooling. **PcAr** is an adjacency-rescue variant of PC
+with tier-1 clash detection (CPC-ambiguous and bidirected clashes) and
+posterior-odds-based recovery options. Both are marked experimental.
+
+------------------------------------------------------------------------
+
+## 40. Added CD-NOD-BOSS wrapper.
+
+A **CdnodBoss** wrapper has been added for the CD-NOD-BOSS algorithm,
+using BOSS for backbone handling with constraint-based collider
+orientation, and supporting sepset logic, collider styles, and context
+exclusions.
+
+------------------------------------------------------------------------
+
+## 41. Improved adjustment and effect estimation.
+
+**RecursiveAdjustment** and path amenability logic have been revised to
+align strictly with Perkovic et al. (JMLR 2018), including visibility
+checks for MAGs, with comprehensive unit tests over DAG, MAG, and PAG
+scenarios. The doubly robust ATE estimator now skips degenerate
+bootstrap resamples, handles non-finite estimates, and uses ridge
+regression with configurable regularization.
+
+------------------------------------------------------------------------
+
+## 42. Extended KML score to mixed parents.
+
+The Kernel Marginal Likelihood (KML) score now supports mixed
+continuous and discrete parents via a product-kernel approach with a
+configurable categorical kernel parameter.
+
+------------------------------------------------------------------------
+
+## 43. Added undo/redo and live text editing in the Graph editor.
+
+The Graph editor now supports undo/redo with full state management, and
+a text editor mode supports live graph updates.
+
+------------------------------------------------------------------------
+
+## 44. Added new data transforms.
+
+New data transforms include per-variable logarithmic transformations
+(with safe offset computation and round-trip consistency), a **Thin
+Rows** transform for thinning rows by interval and offset (useful for
+serially dependent data), and a source-column option in **Concatenate
+Datasets** recording concatenation provenance.
+
+------------------------------------------------------------------------
+
+## 45. Added new graph comparison statistics.
+
+**AncestorPrecision** and **AncestorRecall** have been added to the
+graph comparison statistics, along with a statistic for bidirected
+edges corresponding to an existing latent common cause.
+
+------------------------------------------------------------------------
+
+## 46. Improved data-selection and table interactions.
+
+The data subsetter now starts with all variables in the Selected list
+(so subsetting is a one-step removal) and provides Sort/Restore acting
+on both lists. Table copying across the interface now handles empty
+selections properly, uses platform shortcut conventions (Command on
+macOS, Control elsewhere), and offers "Select All Cells" menu options.
+
+------------------------------------------------------------------------
+
 # Bug fixes and technical improvements
 
 1.  Unified independence testing and p-value caching for vertex
@@ -384,3 +611,67 @@ option in the Markov Checker.
 Rcit.java has been deprecated to avoid confusion with the published RCIT method. Users
 requiring RCIT as a baseline are directed to the causal-learn implementation via the
 Python bridge. FFCI is now documented as a variant of RCIT.
+
+28. Fixed a systematic miscalibration in Anderson-Darling uniformity tests
+used by the Markov and Vertex checkers. The tests incorrectly applied an
+inflated A-squared-star statistic; the uninflated A-squared statistic is
+now used, restoring correct rejection rates. Markov check results
+computed with earlier betas should be re-run.
+
+29. Fixed several issues in the Basis Function (BF-BIC) score and BF-LRT
+test: chain-rule conditioning has been restored so that the score is
+equivalent across Markov-equivalent DAGs; the BF-LRT wrapper has been
+rerouted to a Wilks block test (with the old trace-averaged LRT
+deprecated); block-size truncation has been removed from the Wilks test;
+basis orthonormalization now uses rank-revealing modified Gram-Schmidt
+instead of QR decomposition; and effective sample size now persists
+correctly across row-subset changes.
+
+30. Fixed bugs in the nonlinearity diagnostic tests: regressions were fit
+without an intercept on uncentered data, and one test ignored its seed.
+The additive-vs-RFF cross-validation test has been redesigned with
+nested model comparisons, GCV-tuned ridge penalties, and signed-rank
+inference, substantially improving power while retaining correct size.
+The interface panel now includes a "Notes..." dialog with full
+interpretation guidance.
+
+31. Withdrew the Legendre BIC score and Legendre LR test from the search
+interface after real-data evaluation showed them clearly inferior to
+alternative nonlinear scores and tests; the implementations are
+retained in the codebase. (Note that items 15 and 17 under New Features
+above no longer apply to the current beta.)
+
+32. Switched the wild-bootstrap omnibus statistic to max-|T|, which
+retains power under sparse alternatives where sum-type statistics lose
+power as the number of tested facts grows; also enforced all-continuous
+dataset requirements for the wild bootstrap checks.
+
+33. Fixed possible thread-collision issues in the Fisher Z test when used
+in parallel searches, and fixed a delegation bug in the caching
+independence test wrapper so base-test properties (alpha, sample size,
+covariance, data) are exposed correctly and the cache stays consistent
+when alpha changes.
+
+34. Added a warning when BOSS reaches its maximum iteration limit, and
+ensured thread pools are shut down properly.
+
+35. Fixed a GRaSP blind spot in handling tiered background knowledge, and
+expanded Knowledge validation to handle undirected edges, with stricter
+knowledge-consistency checks in Vertex Repair.
+
+36. Replaced permutation-based Gamma p-value estimation in KCI and FF-CI
+with analytic moment-matching approaches, improving speed and
+reproducibility.
+
+37. Guarded Markov check statistics against invalid alpha thresholds;
+dependency fractions and binomial p-values now return NaN rather than
+misleading values when the threshold is unusable.
+
+38. Fixed the data loader to treat columns containing non-numeric values
+as discrete, preventing downstream parsing errors.
+
+39. Migrated JSON handling from com.fasterxml.jackson to the tools.jackson
+library across all modules.
+
+40. The Save Session dialog now defaults to the session name when
+available, with improved overwrite handling.
