@@ -179,8 +179,8 @@ table of metrics such as:
 
 -   linear-Gaussian SEM fit measures (BIC, χ², CFI, model p-value,
     RMSEA)
--   nonlinear and mixed-data scores such as **FF-ML**, **Legendre BIC**,
-    and **Minimax t-RFF BIC**
+-   nonlinear and mixed-data scores such as **FF-ML** and **Minimax
+    t-RFF BIC**
 
 This provides a single location for comparing multiple notions of model
 fit.
@@ -199,23 +199,8 @@ local violations of modeling assumptions.
 
 ------------------------------------------------------------------------
 
-## 15. Added Legendre BIC Score.
 
-A new nonlinear BIC-style score, **Legendre BIC**, replaces the
-earlier BF Blocks and BF LRT BIC scores.
-
-The score represents conditional response functions using an orthogonal
-Legendre polynomial basis, enabling stable estimation of nonlinear
-effects while preserving good numerical conditioning. Interaction terms
-between parents are optionally included.
-
-Model fitting uses a robust heavy-tailed likelihood and a minimax
-aggregation principle to guard against heterogeneity and local
-misspecification.
-
-------------------------------------------------------------------------
-
-## 16. Added TRFF BIC Score.
+## 15. Added TRFF BIC Score.
 
 A complementary nonlinear score, **TRFF BIC**, represents
 conditional response functions using random Fourier feature expansions
@@ -226,16 +211,8 @@ FF-ML.
 
 ------------------------------------------------------------------------
 
-## 17. Added Legendre LR Test.
 
-A likelihood-ratio conditional independence test corresponding to the
-Minimax Legendre BIC score has been added. The test models conditional
-relationships using orthogonal Legendre polynomial expansions and
-evaluates nested models under a robust heavy-tailed likelihood.
-
-------------------------------------------------------------------------
-
-## 18. Added GCM CI Test.
+## 16. Added GCM CI Test.
 
 The **Generalized Covariance Measure (GCM)** test fits regressions for
 X\|Z and Y\|Z, computes residuals, and tests independence between
@@ -244,7 +221,7 @@ is dominated by the regression fits rather than kernel operations.
 
 ------------------------------------------------------------------------
 
-## 19. Added a new text-based Bayes Updater interface.
+## 17. Added a new text-based Bayes Updater interface.
 
 The previous interface has been replaced with a simpler text-based
 interface designed to be easier to use and more compatible with
@@ -252,21 +229,21 @@ LLM-based workflows.
 
 ------------------------------------------------------------------------
 
-## 20. Added experimental doubly robust ATE tool.
+## 18. Added experimental doubly robust ATE tool.
 
 An experimental tool for computing **doubly robust average treatment
 effects (ATEs)** has been added in the Regression box.
 
 ------------------------------------------------------------------------
 
-## 21. Unified mixed-data nonlinear causal discovery workflow.
+## 19. Unified mixed-data nonlinear causal discovery workflow.
 
 Nonlinear tests, scores, simulation, and ATE estimation now consistently
 support **mixed continuous and discrete datasets** across the interface.
 
 ------------------------------------------------------------------------
 
-## 22. Experimental: causal-learn KCI integration via Python bridge.
+## 20. Experimental: causal-learn KCI integration via Python bridge.
 
 Tetrad can optionally call the **Kernel-based Conditional Independence
 (KCI)** test from the Python **causal-learn** library via a lightweight
@@ -283,7 +260,7 @@ https://github.com/cmu-phil/tetrad/wiki/Setup-for-CL-KCI-in-Tetrad
 
 ------------------------------------------------------------------------
 
-## 23. Added Trek-MIMIC latent structure discovery algorithm.
+## 21. Added Trek-MIMIC latent structure discovery algorithm.
 
 **Trek-MIMIC** has been added to the search interface as a new latent
 structure discovery algorithm targeting Multiple Indicators Multiple
@@ -296,7 +273,7 @@ configurable from the interface.
 
 ------------------------------------------------------------------------
 
-## 24. Added Random MIMIC graph generator.
+## 22. Added Random MIMIC graph generator.
 
 A new **Random MIMIC** graph generator has been added for simulation
 and benchmarking of MIMIC-style models. Each group in the generated
@@ -307,12 +284,12 @@ shared measured parents wired across pairs of latents and optional
 impurities including cross-loadings, directed edges among measured
 nodes, and bidirected associations.
 
-## 25. Added DAO simulation.
+## 23. Added DAO simulation.
 
 A linear simulation type that avoid VAR-Sortability issues.
 https://arxiv.org/pdf/2405.13100
 
-## 26. Added efficient compositional graphoid singleton closure.
+## 24. Added efficient compositional graphoid singleton closure.
 
 A new method has been added to GraphoidAxioms for efficiently computing singleton
 conditional independencies implied by the compositional graphoid axiom. The method
@@ -321,7 +298,7 @@ option in the Markov Checker.
 
 ------------------------------------------------------------------------
 
-## 27. Added a comprehensive missing-data handling framework.
+## 25. Added a comprehensive missing-data handling framework.
 
 Missing-data handling is now explicit and configurable throughout
 Tetrad. A new **MissingDataPolicy** framework (LISTWISE, TESTWISE,
@@ -347,7 +324,7 @@ documented in the parameter manual.
 
 ------------------------------------------------------------------------
 
-## 28. Added a pre-search Data Audit tool.
+## 26. Added a pre-search Data Audit tool.
 
 A new **Data Audit** tool (Tools menu of the Data box) runs a battery
 of pre-search checks on a dataset and reports coded findings, including
@@ -365,7 +342,7 @@ LLM-assisted workflows.
 
 ------------------------------------------------------------------------
 
-## 29. Added Wild Bootstrap Markov checking.
+## 27. Added Wild Bootstrap Markov checking.
 
 A new **wild-bootstrap Markov check** provides joint calibration of the
 dependencies tested by the Markov Checker using omnibus statistics with
@@ -377,7 +354,7 @@ cutoff p-value, displayed in the interface.
 
 ------------------------------------------------------------------------
 
-## 30. Added a modular parameter-sweep and stability-selection framework.
+## 28. Added a modular parameter-sweep and stability-selection framework.
 
 **ParameterSweep** and **StARS** have been refactored around a new
 **SweepResult** abstraction for modular parameter tuning with adjacency
@@ -386,7 +363,7 @@ accordingly. Sweeps are now seed-reproducible.
 
 ------------------------------------------------------------------------
 
-## 31. Major FCIT overhaul.
+## 29. Major FCIT overhaul.
 
 FCIT has been substantially reworked for correctness, speed, and
 configurability. Changes include memoized and shallow variants of
@@ -402,7 +379,7 @@ correctness harnesses.
 
 ------------------------------------------------------------------------
 
-## 32. Added FCIT-ZM and FCIT-SL variants.
+## 30. Added FCIT-ZM and FCIT-SL variants.
 
 Two new FCIT variants have been added: **FCIT-ZM**, which routes
 commits through MAG legality gates (with configurable PAG/MAG commit
@@ -413,7 +390,7 @@ soundness of PAG output under latent confounding.
 
 ------------------------------------------------------------------------
 
-## 33. Improved *-FCI legality gating and determinism.
+## 31. Improved *-FCI legality gating and determinism.
 
 The Star-FCI framework now performs PAG legality gating by default
 (**StarFciGuaranteePag**, with a `doLegalityGating` parameter), applies
@@ -427,7 +404,7 @@ naming consistency, and the original GFCI implementation is retained as
 
 ------------------------------------------------------------------------
 
-## 34. Preserved background-knowledge orientations in *-FCI PAGs.
+## 32. Preserved background-knowledge orientations in *-FCI PAGs.
 
 A new **StarFciKeepKnowledgeOrientations** base class ensures that
 orientations induced by background knowledge (e.g., tiers) are
@@ -438,7 +415,7 @@ during final orientation.
 
 ------------------------------------------------------------------------
 
-## 35. Added ICD algorithm.
+## 33. Added ICD algorithm.
 
 The **ICD (Iterative Causal Discovery)** algorithm has been added to
 the search interface for learning PAGs in the presence of latent
@@ -446,16 +423,8 @@ confounders.
 
 ------------------------------------------------------------------------
 
-## 36. Added CORD conditional independence test.
 
-A new conditional independence test, **CORD**, has been ported from its
-Python reference implementation. The current engine supports m-fold
-rotation, repeated cross-fitting, adaptive variance flooring,
-GLS-weighted mean and max statistics, and a refined calibration method.
-
-------------------------------------------------------------------------
-
-## 37. Added new RCIT implementation.
+## 34. Added new RCIT implementation.
 
 A new implementation of the **Randomized Conditional Independence Test
 (RCIT)** has been added, with feature-based kernel approximations and
@@ -464,7 +433,7 @@ version.
 
 ------------------------------------------------------------------------
 
-## 38. Added per-edge prior support.
+## 35. Added per-edge prior support.
 
 New **EdgePriors**, **EdgePriorScore**, and **EdgePriorTest** classes
 allow per-edge priors on adjacency presence to be combined with
@@ -475,7 +444,7 @@ from py-tetrad, and a worked usage example is included.
 
 ------------------------------------------------------------------------
 
-## 39. Added experimental BOSS-Top-K and PC-AR algorithms.
+## 36. Added experimental BOSS-Top-K and PC-AR algorithms.
 
 **BossTopK** returns a top-k pool of Best Order Score Search results
 with CPDAG de-duplication, split-threshold options, and optional
@@ -485,7 +454,7 @@ posterior-odds-based recovery options. Both are marked experimental.
 
 ------------------------------------------------------------------------
 
-## 40. Added CD-NOD-BOSS wrapper.
+## 37. Added CD-NOD-BOSS wrapper.
 
 A **CdnodBoss** wrapper has been added for the CD-NOD-BOSS algorithm,
 using BOSS for backbone handling with constraint-based collider
@@ -494,7 +463,7 @@ exclusions.
 
 ------------------------------------------------------------------------
 
-## 41. Improved adjustment and effect estimation.
+## 38. Improved adjustment and effect estimation.
 
 **RecursiveAdjustment** and path amenability logic have been revised to
 align strictly with Perkovic et al. (JMLR 2018), including visibility
@@ -505,7 +474,7 @@ regression with configurable regularization.
 
 ------------------------------------------------------------------------
 
-## 42. Extended KML score to mixed parents.
+## 39. Extended KML score to mixed parents.
 
 The Kernel Marginal Likelihood (KML) score now supports mixed
 continuous and discrete parents via a product-kernel approach with a
@@ -513,14 +482,14 @@ configurable categorical kernel parameter.
 
 ------------------------------------------------------------------------
 
-## 43. Added undo/redo and live text editing in the Graph editor.
+## 40. Added undo/redo and live text editing in the Graph editor.
 
 The Graph editor now supports undo/redo with full state management, and
 a text editor mode supports live graph updates.
 
 ------------------------------------------------------------------------
 
-## 44. Added new data transforms.
+## 41. Added new data transforms.
 
 New data transforms include per-variable logarithmic transformations
 (with safe offset computation and round-trip consistency), a **Thin
@@ -530,7 +499,7 @@ Datasets** recording concatenation provenance.
 
 ------------------------------------------------------------------------
 
-## 45. Added new graph comparison statistics.
+## 42. Added new graph comparison statistics.
 
 **AncestorPrecision** and **AncestorRecall** have been added to the
 graph comparison statistics, along with a statistic for bidirected
@@ -538,7 +507,7 @@ edges corresponding to an existing latent common cause.
 
 ------------------------------------------------------------------------
 
-## 46. Improved data-selection and table interactions.
+## 43. Improved data-selection and table interactions.
 
 The data subsetter now starts with all variables in the Selected list
 (so subsetting is a one-step removal) and provides Sort/Restore acting
@@ -635,43 +604,37 @@ inference, substantially improving power while retaining correct size.
 The interface panel now includes a "Notes..." dialog with full
 interpretation guidance.
 
-31. Withdrew the Legendre BIC score and Legendre LR test from the search
-interface after real-data evaluation showed them clearly inferior to
-alternative nonlinear scores and tests; the implementations are
-retained in the codebase. (Note that items 15 and 17 under New Features
-above no longer apply to the current beta.)
-
-32. Switched the wild-bootstrap omnibus statistic to max-|T|, which
+31. Switched the wild-bootstrap omnibus statistic to max-|T|, which
 retains power under sparse alternatives where sum-type statistics lose
 power as the number of tested facts grows; also enforced all-continuous
 dataset requirements for the wild bootstrap checks.
 
-33. Fixed possible thread-collision issues in the Fisher Z test when used
+32. Fixed possible thread-collision issues in the Fisher Z test when used
 in parallel searches, and fixed a delegation bug in the caching
 independence test wrapper so base-test properties (alpha, sample size,
 covariance, data) are exposed correctly and the cache stays consistent
 when alpha changes.
 
-34. Added a warning when BOSS reaches its maximum iteration limit, and
+33. Added a warning when BOSS reaches its maximum iteration limit, and
 ensured thread pools are shut down properly.
 
-35. Fixed a GRaSP blind spot in handling tiered background knowledge, and
+34. Fixed a GRaSP blind spot in handling tiered background knowledge, and
 expanded Knowledge validation to handle undirected edges, with stricter
 knowledge-consistency checks in Vertex Repair.
 
-36. Replaced permutation-based Gamma p-value estimation in KCI and FF-CI
+35. Replaced permutation-based Gamma p-value estimation in KCI and FF-CI
 with analytic moment-matching approaches, improving speed and
 reproducibility.
 
-37. Guarded Markov check statistics against invalid alpha thresholds;
+36. Guarded Markov check statistics against invalid alpha thresholds;
 dependency fractions and binomial p-values now return NaN rather than
 misleading values when the threshold is unusable.
 
-38. Fixed the data loader to treat columns containing non-numeric values
+37. Fixed the data loader to treat columns containing non-numeric values
 as discrete, preventing downstream parsing errors.
 
-39. Migrated JSON handling from com.fasterxml.jackson to the tools.jackson
+38. Migrated JSON handling from com.fasterxml.jackson to the tools.jackson
 library across all modules.
 
-40. The Save Session dialog now defaults to the session name when
+39. The Save Session dialog now defaults to the session name when
 available, with improved overwrite handling.
