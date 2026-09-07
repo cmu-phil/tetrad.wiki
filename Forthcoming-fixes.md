@@ -1,5 +1,7 @@
 # Updates for Version 7.6.11
 
+*Page last updated: September 7, 2026.*
+
 Interim up-to-date beta versions of the Tetrad launch JAR with the
 updates listed below can be downloaded using this link in **py-tetrad**:
 
@@ -14,13 +16,13 @@ distinguish versions.
 ------------------------------------------------------------------------
 
 This release substantially expands Tetrad's nonlinear and mixed-data
-workflow, introducing orthogonal polynomial (Legendre) and random
-Fourier feature (RFF) modeling frameworks with heavy-tailed likelihoods,
-alongside strengthened diagnostics, improved simulation tools, exact
-discrete inference improvements, and a new dark-mode--compatible
-interface. In addition, all identified bugs in the Tetrad interface
-have been fixed and the py-tetrad Python wrapper updated to the latest 
-version.
+workflow, introducing random Fourier feature (RFF) modeling frameworks
+with heavy-tailed likelihoods, alongside strengthened diagnostics,
+pre-search data auditing, calibration tooling, improved simulation
+tools, exact discrete inference improvements, and a new dark-mode--
+compatible interface. In addition, all identified bugs in the Tetrad
+interface have been fixed and the py-tetrad Python wrapper updated to
+the latest version.
 
 ------------------------------------------------------------------------
 
@@ -320,7 +322,10 @@ components include:
 
 Tests and scores now report which missing-data policies they support
 via new `getMissingValueSupport` methods, and all policies are
-documented in the parameter manual.
+documented in the parameter manual. Policy enforcement has since been
+extended across the remaining tests and scores (see Bug Fixes), so that
+every affected test and score either honors an explicit policy or fails
+loudly rather than silently dropping rows.
 
 ------------------------------------------------------------------------
 
@@ -386,7 +391,9 @@ commits through MAG legality gates (with configurable PAG/MAG commit
 routes) and tracks interim PAGs during search, and **FCIT-SL**, a
 Step-Lemma-guided representative search with closure-cover and
 class-walk candidate generation. Both are aimed at improving the
-soundness of PAG output under latent confounding.
+soundness of PAG output under latent confounding. FCIT-ZM now certifies
+that its final output is a legal PAG, falling back to the canonical PAG
+of the certified MAG when the interim graph does not conform.
 
 ------------------------------------------------------------------------
 
@@ -440,7 +447,10 @@ allow per-edge priors on adjacency presence to be combined with
 existing scores and tests. Priors can be constructed from annotations
 or log-odds, restricted to variable subsets, and anchored at a chosen
 significance level. A Python-friendly **EdgePriorFacade** supports use
-from py-tetrad, and a worked usage example is included.
+from py-tetrad, and a worked usage example is included. A companion
+**EdgePriorScoreFacade** provides the same convenience construction for
+score-based searches, including scaling of priors to toll penalties and
+notes on score equivalence and thread safety.
 
 ------------------------------------------------------------------------
 
@@ -503,7 +513,10 @@ Datasets** recording concatenation provenance.
 
 **AncestorPrecision** and **AncestorRecall** have been added to the
 graph comparison statistics, along with a statistic for bidirected
-edges corresponding to an existing latent common cause.
+edges corresponding to an existing latent common cause. Two further
+statistics, **NumVisibleEdges** and **NumCorrectVisibleEdges**, report
+the number of visible edges in an estimated PAG and how many of those
+are correct.
 
 ------------------------------------------------------------------------
 
@@ -514,6 +527,425 @@ The data subsetter now starts with all variables in the Selected list
 on both lists. Table copying across the interface now handles empty
 selections properly, uses platform shortcut conventions (Command on
 macOS, Control elsewhere), and offers "Select All Cells" menu options.
+The subsetter additionally supports **condition-based row filtering**,
+with discrete and continuous constraints entered in a condition field
+and a live row count; condition specifications are persisted and
+restored with the session.
+
+------------------------------------------------------------------------
+
+## 44. Added a Guided Algorithm Card.
+
+A new **Guided Algorithm Card** replaces the previous algorithm card as
+the default algorithm-selection interface (the old card is retained for
+backward compatibility). The new card is structured around a common
+`AlgorithmChooser` interface and guides selection by data
+characteristics -- data type, latent confounding, cyclicity, linearity,
+and so on -- using filter-based narrowing rather than requiring users to
+recognize algorithm names in a flat list. The card also exposes methods
+for programmatically toggling experimental mode, selecting an
+algorithm, and listing the tests and scores compatible with it, which
+makes it scriptable from tests and from LLM-assisted workflows.
+
+------------------------------------------------------------------------
+
+## 45. Added a local "Include experimental" toggle.
+
+Editors now carry a local **Include experimental** checkbox in addition
+to the global "Show experimental" preference. The two settings are
+independent: the card's local switch governs what that editor shows,
+while the global preference sets the default. The previous requirement
+to restart Tetrad after changing the global preference has been removed,
+and the algorithm, test, and score registries now maintain dual
+instances so that experimental and non-experimental views stay
+consistent. `BasisFunctionBicScore` is no longer marked experimental.
+
+------------------------------------------------------------------------
+
+## 46. Added pooled multi-dataset search (IMaGES-style).
+
+Score- and test-based algorithms can now be run over several datasets
+at once by pooling rather than by averaging scores. A new
+`poolDataSets` parameter, together with **PooledIndependenceWrapper**
+and **PooledScoreWrapper**, allows any test or score to be applied to a
+collection of datasets. For pooled independence testing, a
+`pooledTestMethod` parameter selects the combining rule, with
+**Fisher's method** as the default and **Tippett's method** available as
+an alternative. Both are supported from the interface and documented in
+the parameter manual.
+
+------------------------------------------------------------------------
+
+## 47. Added shared adaptive basis selection across datasets.
+
+A new **MultiDataSetScoreWrapper** interface lets a score construct a
+single shared embedding across several datasets, and
+`BasisFunctionBicScore` implements it so that IMaGES-style searches use
+one common basis rather than a separately fitted basis per dataset. This
+removes a source of incomparability between per-dataset scores. A
+companion `adaptiveBasisSelection` parameter prunes uninformative basis
+columns, with backward-compatible defaults, and
+`basisRankTransform` adds a rank-based embedding option.
+
+------------------------------------------------------------------------
+
+## 48. Added text import and export of parameter settings.
+
+Algorithm and simulation parameter settings can now be exported as
+plain text and pasted back in. A **Settings as Text...** button renders
+a copyable summary of the current parameterization (including the
+selected simulation and graph types), and a **Paste Settings...** button
+parses such a summary back into the interface, with validation and
+dropdown restoration. This makes parameterizations reproducible across
+sessions, easy to include in bug reports, and easy to move between the
+interface and py-tetrad or LLM-assisted workflows.
+
+------------------------------------------------------------------------
+
+## 49. Added the BE-GCM conditional independence test.
+
+A **Basis-Expanded Generalized Covariance Measure (BE-GCM)** test has
+been added, extending the GCM test with basis-expanded regressions.
+Configurable parameters include `gcmMultiplierSamples`,
+`gcmZTruncationLimit`, and `gcmControlFunction`. Row filtering is
+supported, calibration at small sample sizes has been improved, and
+p-value handling at degenerate edge cases has been refined.
+
+------------------------------------------------------------------------
+
+## 50. Added median ensemble graphs for bootstrap searches.
+
+Bootstrap searches can now report a **median** ensemble graph, which is
+constructed so as to be a legal graph of the appropriate type. The
+median graph is now the default display for bootstrap searches, and the
+ensemble menu has been updated for consistency.
+
+------------------------------------------------------------------------
+
+## 51. Added block resampling and time-lag-aware bootstrapping.
+
+**ParameterSweep** now supports group-based (block) resampling with a
+configurable grouping variable, so that resampling respects clustered or
+repeated-measures structure rather than treating rows as exchangeable.
+Separately, bootstrap resampling for time-lagged datasets has been fixed
+so that lagging occurs *before* resampling, preserving temporal
+structure; a helper class and unit tests support this ordering across
+the core algorithms.
+
+------------------------------------------------------------------------
+
+## 52. Added BOSS-CCD for cyclic causal discovery.
+
+A new **BossCcd** class implements BOSS-CCD, combining BOSS backbone
+search with CCD-style handling of cyclic structure. The algorithm is
+available from the search interface, with a usage harness and manual
+entry. Relatedly, CCD Step D now accepts a `parallelized` flag for
+optional parallel execution, and a new **Select 2-Cycles** action in the
+graph workbench highlight menu makes 2-cycles easy to inspect in
+directed cyclic graphs.
+
+------------------------------------------------------------------------
+
+## 53. Added Gaussian copula correlation estimation.
+
+A **Gaussian Copula Correlation** model has been added to the interface,
+backed by new copula-correlation estimation in `DataTransforms`. This
+provides a rank-based correlation estimate suitable for continuous data
+with non-Gaussian marginals, usable as input wherever a correlation or
+covariance matrix is accepted.
+
+------------------------------------------------------------------------
+
+## 54. Added the FLOP algorithm and ILS restarts for BOSS.
+
+**FLOP (Fast Learning of Order and Parents)** has been added, comprising
+`FlopInitialOrder` for computing an initial order, `FlopCore` for the
+correlation-matrix-based core algorithm, and a `Flop` wrapper for Tetrad
+compatibility. FLOP provides an efficient order-based alternative that
+can also supply initial orders to order-based searches such as BOSS.
+
+In parallel, BOSS has gained a `useIlsRestarts` parameter implementing
+an **iterated local search** restart strategy for escaping local optima,
+together with optional randomization of candidate visit order and tie
+acceptance during grow-shrink phases, all seed-reproducible. A
+`BossIlsFlopStudy` harness is included for comparing BOSS and FLOP
+search variants.
+
+------------------------------------------------------------------------
+
+## 55. Added BGe scores, including degenerate-Gaussian and basis-function variants.
+
+A **BGe (Bayesian Gaussian equivalent)** score has been added, with
+hyperparameters `bgeAlphaMu` and `bgeAlphaWOffset`. Two extensions
+follow the same pattern used for the BIC-family scores: **DG-BGe**,
+which applies BGe over a degenerate-Gaussian embedding, and **BF-BGe**,
+which applies it over a basis-function embedding, both governed by
+`truncationLimit`. A `discreteInteractionOrder` parameter controls
+interaction columns among discrete parents in the two embedded variants.
+
+Because BGe integrates over parameters rather than penalizing them,
+these scores remove the penalty-discount tuning question entirely, which
+makes them a useful reference point when calibrating BIC-family
+penalties on a given dataset.
+
+------------------------------------------------------------------------
+
+## 56. Added a Calibration Calculator tool.
+
+A new **Calibration Calculator** (replacing the earlier standalone
+penalty-discount calculator) provides a single place to reason about the
+two calibration knobs that most affect search results: the significance
+level **alpha** for constraint-based methods and the **penalty
+discount** for BIC-family scores. Backing this are new methods on
+`SemBicScore` -- `penaltyDiscountForAlpha`,
+`penaltyDiscountForExpectedFalseEdges`,
+`penaltyDiscountForFalseDiscoveryRate`, and
+`minDetectablePartialCorrelation` -- which express the penalty discount
+in terms of interpretable quantities (a target test size, an expected
+number of false edges, a target FDR given an expected degree, or a
+minimum detectable partial correlation) rather than as an ad hoc
+multiplier. An `AlphaReport` provides the corresponding calibration
+report for constraint-based methods, using the LRT-family noncentral
+chi-square.
+
+A third **Explanation** tab gives a plain-language account of what each
+quantity means, what it assumes, and how the two interact. Calculated
+values are deliberately *not* applied automatically: the user copies
+them into the parameter fields, which keeps the choice of calibration an
+explicit modeling decision rather than a hidden default.
+
+------------------------------------------------------------------------
+
+## 57. Added a parametric-bootstrap null reference for the Markov check.
+
+A new **MarkovCheckNullReference** supplies a simulated null reference
+for the Markov check, so that a failing uniformity result can be
+attributed to model inadequacy rather than to miscalibration of the
+test itself. Reference distributions can be generated from a trained-DAG
+simulator or from a linear SEM simulator fit to the data. This addresses
+the common situation in which a test's own finite-sample behavior on a
+given dataset -- not the graph -- is what drives the rejection.
+
+------------------------------------------------------------------------
+
+## 58. Added per-fact effective sample size for block-structured data.
+
+A new **PerFactEss** utility computes an effective sample size for each
+tested conditional independence fact, accounting for block structure in
+the rows. Block-aware ESS has been wired into `MarkovCheck` and
+`IndTestFisherZ`, with ESS options exposed in the Vertex Checker
+interface, and effective sample size is now also supported in
+`ConditionalGaussianScore` and `IndTestConditionalGaussianLrt`.
+
+This matters because row dependence -- from repeated measures, panel
+structure, or serial correlation -- inflates apparent evidence and is a
+frequent cause of Markov check failures that have nothing to do with
+structural misspecification.
+
+------------------------------------------------------------------------
+
+## 59. Added block-based data transforms.
+
+Two new transforms in the Data box support datasets with grouped rows:
+**Add Block ID Column**, which derives a block identifier from one or
+more key columns, and **Center Within Blocks**, which removes
+block-level means. Together with grouped serial-dependence findings in
+the Data Audit, these support the distinction between *nuisance block
+structure*, which within-block centering can remove, and *genuine time
+series*, which requires lag modeling instead.
+
+------------------------------------------------------------------------
+
+## 60. Expanded the Data Audit with new checks and a notes channel.
+
+The pre-search Data Audit has gained several new findings:
+
+-   **SENTINEL_VALUE** -- detects sentinel codes (e.g., 0, -1, -999)
+    masquerading as legitimate values in continuous variables, with
+    configurable thresholds and an optional recoding action
+-   **cell determinism** -- flags deterministic relations among cells
+-   **explaining subsets for near-determinism** -- for
+    NEAR_DETERMINISM_CONTINUOUS findings, the audit now identifies the
+    small subset of predictors that accounts for the dependence, and
+    reports separately when the dependence is diffuse rather than
+    localized
+-   **duplicate columns**
+-   **non-positive-semidefinite pairwise correlation matrix**
+-   **complete-case singularity**
+-   **group-constant variables**
+
+A new `notes()` API adds a separate cross-reference channel: where a
+finding is ambiguous, the audit can point to related diagnostics
+without issuing a recommendation. This preserves the audit's
+findings-only contract while making the connections between findings
+visible. Notes are rendered as a footer in the audit interface and are
+included in the JSON serialization.
+
+------------------------------------------------------------------------
+
+## 61. Added a covariance matrix audit.
+
+A new **CovarianceAudit** extends pre-search auditing to datasets
+supplied as covariance matrices rather than raw data, checking variances,
+symmetry (with correction), eigenvalue structure, correlation findings,
+and sample-size adequacy. It is surfaced through the same Data Audit
+action, with its own findings and report. Relatedly, the covariance file
+loader now reports parsing warnings through a new `getWarnings` method
+on the `CovarianceData` interface.
+
+------------------------------------------------------------------------
+
+## 62. Added G-Regression for total effect estimation on MPDAGs.
+
+A new **GRegression** class estimates total causal effects on MPDAGs
+following Guo and Perković (2022), with validation checks, bootstrap
+support, and an interface model and editor. The implementation has been
+cross-checked against the R package **eff2** using generated adjacency
+and data files and a supporting R script, and the identification and
+effect-estimation results agree.
+
+The editor supports background knowledge with Meek-rule closure,
+detecting conflicts between supplied knowledge and the input graph, and
+displays witness paths and structural equations. A **Joint Parents**
+intervention mode estimates the effect of intervening on all parents of
+a target, `do(parents(y))`.
+
+------------------------------------------------------------------------
+
+## 63. Added Observational Study, Designed Experiment, and Backbone SEM simulations.
+
+Three new simulation types have been added, aimed at generating data
+whose structure resembles that of real studies rather than generic
+random SEMs:
+
+-   **Observational Study** -- generates variables with distinct roles
+    (system, exposure, outcome, confounder, proxy, and so on), with
+    configurable serial and panel structure. Parameters cover graph and
+    role structure (`osGraph`, `osType`, `osForm`, `osDegrade`),
+    serial and panel structure (`osSerial`, `osPanel`,
+    `osPanelNumSubjects`, `osPanelEmitSubjectColumn`,
+    `osPanelEmitSubjectsAsDataSets`), and discrete system variables
+    (`osTypePropSystemDiscrete`) for mixed-data evaluation.
+-   **Designed Experiment** -- generates data with randomized
+    assignment structure.
+-   **Backbone SEM** -- generates standardized strong and weak edges
+    with monotone margins.
+
+A new **ProvidesKnowledge** interface lets a simulation publish the
+background knowledge implied by its design (for example, role-based
+tiers), and `KnowledgeBoxModel` initializes from it. This closes a gap
+in which the knowledge a design obviously licenses had to be re-entered
+by hand before search.
+
+------------------------------------------------------------------------
+
+## 64. Added text editing of background knowledge.
+
+The Knowledge box now has a **Text** tab showing knowledge in monospaced
+form, with **Apply** and **Revert** buttons and dynamic parsing, so
+knowledge can be edited directly as text rather than only through the
+graphical editor. `SimpleDataLoader` now supports loading knowledge from
+character streams to make this possible. Parentless knowledge boxes
+include an explanatory header and syntax guide.
+
+------------------------------------------------------------------------
+
+## 65. Added background-knowledge support to PAG legality checking.
+
+A new `isLegalPagModuloKnowledge` check performs tier-aware PAG
+validation, and `fciOrientbk` re-applies knowledge marks after
+re-orientation, so that knowledge-refined graphs are certified as legal
+rather than rejected for orientations that knowledge itself forced.
+`StarFciGuaranteePag` and its dependents (`Gfci`, `Bfci`, `SpFci`,
+`GraspFci`) have been refactored to preserve both invariant and
+knowledge-forced marks through candidate handling. `TestKnowledge` has
+been split into `testKnowledgeCpdag` and `testKnowledgePag` to separate
+CPDAG and PAG semantics, which differ in what tier knowledge implies
+about edge legality.
+
+------------------------------------------------------------------------
+
+## 66. Added calibrated p-value reporting from scores.
+
+A new **ProvidesCalibratedPValue** interface allows a score to report a
+calibrated p-value alongside its score difference, implemented first for
+the SEM BIC score. A `scoreTestCalibratedPValues` parameter enables use
+of these p-values in Markov check diagnostics, and
+`scoreCheckPenaltyDiscount` exposes the penalty discount used for score
+checking as an independent parameter. This makes score-based
+independence decisions comparable to test-based ones on a common
+p-value scale.
+
+------------------------------------------------------------------------
+
+## 67. Improved discriminating-path separator search.
+
+The recursive discriminating-path search in `R0R4StrategyTestBased` now
+supports **max-p** selection (via `setDdpMaxP`) and a **GREEDY**
+optimization mode alongside the existing recursive mode, with harness
+tests comparing the two. Independence tests incorporate direction-aware
+strength calculations, and separating-set selection now prefers the
+strongest independence rather than the first one found. `GREEDY` is now
+the default blocking type in `StarFciGuaranteePag` and `GfciOld`.
+
+------------------------------------------------------------------------
+
+## 68. Added BOSS-based initial skeletons for FASK.
+
+A `useBossAdjacencies` parameter has been added to FASK, allowing the
+initial skeleton to be taken from a BOSS search rather than from the
+default adjacency procedure.
+
+------------------------------------------------------------------------
+
+## 69. Added a symmetrized option for the TRFF LR Test.
+
+A `trffSymmetrized` parameter makes the TRFF LR test invariant to the
+order of the tested pair, with caching of symmetrized p-values and a
+`nestedFitCache` for fit reuse. Documentation for the TRFF LR Test and
+the Minimax Conditional Independence Test has been added to the manual.
+
+------------------------------------------------------------------------
+
+## 70. Integrated Plot Matrix with the nonlinearity checks.
+
+The nonlinearity checks table now has a **Plot Matrix** button that
+opens a plot matrix restricted to the variables in the selected row, so
+that a flagged nonlinear relationship can be inspected visually without
+manually reconstructing the variable selection. `PlotMatrix` supports
+variable preselection and subset listing to make this possible. A **Copy
+Table** action has also been added to the nonlinearity checks panel.
+
+------------------------------------------------------------------------
+
+## 71. Improved logging of final FCI orientations.
+
+A new `logFinalOrientations` parameter produces rule-by-rule output from
+the FCI orientation engine across the *-FCI algorithms, making it
+possible to see which rule produced each mark in a final PAG. Verbose
+logging in `StarFciGuaranteePag` has been expanded to show p-values for
+failed removals, batch formatting for joint removals, and clearer
+reporting of saturating steps.
+
+------------------------------------------------------------------------
+
+## 72. Removed superseded methods.
+
+Several methods that have been superseded or that did not survive
+evaluation have been removed to reduce confusion:
+
+-   **LegendreBicScore** and **LegendreLrIndTest** (orthogonal
+    polynomial mixed-data methods) have been removed, along with their
+    supporting utilities and documentation entries.
+-   Legacy **Minimax CI** implementations (`MinimaxTRffIndTest`,
+    `MinimaxTRffTest`, `NeykovMinimaxCITest`) have been removed in
+    favor of the current implementation.
+-   **LvBoss** and its related latent-variable MAG-BIC search classes
+    have been removed. Their design goals are carried forward by GMAS,
+    which has been refined to enforce background knowledge in both
+    stages (`refineWithKnowledge`), to support a `triangleEscapeOnly`
+    two-move escape option, and to evaluate MAG maximality lazily for
+    speed.
 
 ------------------------------------------------------------------------
 
@@ -602,12 +1034,16 @@ The additive-vs-RFF cross-validation test has been redesigned with
 nested model comparisons, GCV-tuned ridge penalties, and signed-rank
 inference, substantially improving power while retaining correct size.
 The interface panel now includes a "Notes..." dialog with full
-interpretation guidance.
+interpretation guidance, and per-test tooltips have been expanded to
+cover the RESET, CV, Moment, Additive, and Additivity (Parents) tests.
 
 31. Switched the wild-bootstrap omnibus statistic to max-|T|, which
 retains power under sparse alternatives where sum-type statistics lose
 power as the number of tested facts grows; also enforced all-continuous
-dataset requirements for the wild bootstrap checks.
+dataset requirements for the wild bootstrap checks. Dependence-aware
+wild bootstrap-t methods (cluster and kernel) have since been added to
+`WildBootstrapMarkovCheck` to calibrate under row dependence, with a
+`DependentWildBootstrapUsage` example harness.
 
 32. Fixed possible thread-collision issues in the Fisher Z test when used
 in parallel searches, and fixed a delegation bug in the caching
@@ -616,7 +1052,10 @@ covariance, data) are exposed correctly and the cache stays consistent
 when alpha changes.
 
 33. Added a warning when BOSS reaches its maximum iteration limit, and
-ensured thread pools are shut down properly.
+ensured thread pools are shut down properly. The warning is now issued
+only when score-improving moves remain at the iteration cap, and
+`PermutationSearch` skips empty tiers, avoiding both wasted computation
+and spurious warnings.
 
 34. Fixed a GRaSP blind spot in handling tiered background knowledge, and
 expanded Knowledge validation to handle undirected edges, with stricter
@@ -628,7 +1067,9 @@ reproducibility.
 
 36. Guarded Markov check statistics against invalid alpha thresholds;
 dependency fractions and binomial p-values now return NaN rather than
-misleading values when the threshold is unusable.
+misleading values when the threshold is unusable. The Markov Checker
+also handles undefined p-values more robustly, counting test verdicts
+accurately even when calibrated p-values are unavailable.
 
 37. Fixed the data loader to treat columns containing non-numeric values
 as discrete, preventing downstream parsing errors.
@@ -638,3 +1079,174 @@ library across all modules.
 
 39. The Save Session dialog now defaults to the session name when
 available, with improved overwrite handling.
+
+40. Capped Anderson-Darling p-values for extreme statistics. Very large
+A-squared values (≥ 10) previously produced p-value overflow; a hard
+floor has been introduced, aligned with R's `nortest::ad.test`, in
+`AndersonDarlingTest`, `GeneralAndersonDarlingTest`, and
+`MultiGeneralAndersonDarlingTest`. Regression tests check p-value
+continuity and correct handling of strongly non-Gaussian data at large
+n. This is a second calibration correction to the Anderson-Darling path
+and, like item 28, invalidates earlier results computed at the extremes.
+
+41. Fixed thread safety and degrees of freedom in the Conditional
+Gaussian likelihood. `ConditionalGaussianLikelihood` and
+`IndTestConditionalGaussianLrt` previously carried mutable state via
+`setRows`, which could be corrupted in parallel searches; row support is
+now passed explicitly. A new `getLikelihoodRatio` method computes nested
+likelihood-ratio statistics on a common support, which is required for
+correct LRT calibration under pruning and discrete-target
+configurations, and degrees-of-freedom calculation has been refined for
+sparse-table edge cases. Calibration and score harnesses
+(`CgCalibrationHarness`, `CgScoreHarness`) were added to validate the
+behavior across scenarios including rare-parent false attachment,
+true-parent detection, and integer-valued targets under bootstrap
+resampling.
+
+42. Enforced consistent background knowledge semantics in FCI: removed
+the forbidden-edge veto on collider arrowheads, ensured tier knowledge is
+applied regardless of the selection-bias flag, and restricted
+possible-D-SEP conditioning to knowledge-admissible sets, with
+regression tests.
+
+43. Guarded collider orientation in `GfciOld`, enforcing the
+unshieldedness precondition per the published R0' rule, with explicit
+safeguards and invariant logging. Possible-D-SEP handling in
+`StarFciGuaranteePag` was likewise clarified so that gated and ungated
+paths behave consistently.
+
+44. Fixed a stall in BFCI arising from `ApplyFinalFciRules` using the
+true PAG as the R4 reference, which produced different orientations than
+using the graph itself to find a separating set. The user is now
+prompted to select an oracle graph, with reference-graph support and
+m-separation queries in R4.
+
+45. Optimized Vertex Repair. Baseline computations are memoized in a
+`BaselineBundle` keyed by a `graphVersion`, an affected-only
+invalidation mode recomputes only candidates touched by the last edit,
+and graph-level MAG preparation avoids redundant legality checks and
+conversions per vertex. A `VertexRepairSpeedBenchmark` compares full and
+affected-only invalidation and confirms that fixed-point convergence
+quality is unchanged.
+
+46. Corrected graph handling in Vertex Repair: selection bias is now
+excluded (biased inputs are rejected and selection-only edge types
+disallowed for MAG and PAG), PAG candidates are canonicalized
+consistently with CPDAG handling, and knowledge-compelled orientations
+are restored during PAG refinement using FCI-based orientation logic.
+The default repair strategy has changed from `LOCAL_SWEEP` to
+`GLOBAL_QUEUE` to align with the memoization-based features.
+
+47. Generalized seed selection for Vertex Repair. Seed handling was
+previously specific to PcAR; it now uses search-agnostic Markov audit
+seeds via a new `MarkovAuditUtils` providing FDR-controlled
+(Benjamini-Hochberg) failure detection, implicated-vertex derivation,
+and seed stamping. This makes targeted repair available for any input
+graph, with on-demand audits from the interface.
+
+48. Restored knowledge-compelled orientations in CPDAG canonicalization
+via a new `applyKnowledgeOrientations`, addressing prior
+under-orientation of knowledge-consistent CPDAGs.
+
+49. Fixed knowledge propagation and lagging logic in `ImagesFges`, and
+added a `TIME_LAG_REPLICATING_GRAPH` parameter; lagged graph layout logic
+was corrected at the same time. Time-lag-replicating graph support was
+also extended to `StarFci` and `StarFciGuaranteePag`, with improved edge
+mirroring in `ReplicatingGraph`.
+
+50. Refined the serial dependence check to distinguish periodic
+dependence from AR(1) approximations, with corrected messages and
+values, and tests covering both cases.
+
+51. Completed missing-data policy enforcement. Phases 2 and 3 extend
+`MissingDataUtils.gate` across the remaining tests and scores, enforce
+the "testwise" policy where required, route the Poisson Prior Test
+through the EM covariance path, set native policies for discrete and
+CG-BIC scores, and add AD-tree handling under missingness, with
+comprehensive test coverage of the explicit-policy contract.
+
+52. Sped up chi-squared CDF computation by replacing repeated
+`ChiSquaredDistribution` instantiation with a concurrent cache, which
+materially affects independence and likelihood-ratio tests in large
+searches.
+
+53. Determined bootstrapping capability by inheritance from
+`AbstractBootstrapAlgorithm` rather than by the `@Bootstrapping`
+annotation, correcting inconsistent parameter display across algorithms;
+`Images` and `ImagesFges` now extend `AbstractMultiBootstrapAlgorithm`.
+
+54. Fixed a determinism hazard in the adjacency phase of `Fas` by
+declining contaminated separating sets, tracking blocked deletions, and
+reporting them diagnostically. `PcAR` gained tiered recovery modes,
+Markov audit integration, corroboration-based rescues, and a
+discriminating test-based odds estimator.
+
+55. Fixed image loading in the session workbench: `ImageUtils` now
+decodes and caches synchronously rather than asynchronously, correcting
+icon rendering on interrupted threads, and `SessionEditorNode` respects
+the Swing event dispatch thread.
+
+56. Fixed stuck parameter popup menus by introducing
+`resolveModelClassQuietly` and `hasEditableParameters`, so that a model
+whose class cannot be resolved no longer leaves a popup open.
+
+57. Restricted old-model binding in constructor arguments to the exact
+class, preventing unintended reflection matches from affecting node
+behavior.
+
+58. Guarded covariance-backed test selection in the interface.
+`IndependenceFactsDslEditor` now uses `safeGetEvaluatorFromSelection`
+and filters models that require row data or block specs, and
+`VertexCheckEditor`, `VertexRepairSearch`, and `VertexCheckIndTestModel`
+skip invalid row assignments so that covariance-backed tests no longer
+produce NaN outputs or `ClassCastException`.
+
+59. Fixed the target graph name assignment in
+`EdgewiseComparisonParamsEditor`, which used `getString` where `set` was
+required.
+
+60. Ensured symmetry in correlation matrix calculations and removed
+redundant row/column index checks.
+
+61. Synchronized algorithm parameter fields via `ParameterFieldSync` so
+that dependent fields update consistently.
+
+62. Updated several parameter defaults in the documentation and code:
+`faskLeftRightRule` to 2, `twoCycleAlpha` to 0.05, `applyR1` to false,
+`excludeSelectionBias` to true, and `randomSelectionSize` to 0 with a
+lower bound of 0.
+
+63. Corrected the `CdnodPag` annotation to allow latent common causes
+rather than forbidding them.
+
+64. Renamed the CPW algorithm to **Cyclic Pairwise** and revised its
+documentation and Javadoc to clarify PAG-based interpretation of cyclic
+graphs.
+
+65. Refactored `DataSubsetModel` and `DataSubsetEditor` around a
+centralized `DataSubsetter` for row parsing, sampling, and subsetting,
+with improved spec-based subset propagation and validation for legacy
+subsets.
+
+66. Improved tooltip behavior and error reporting: tooltip display timing
+was adjusted, exception and edge tooltips now report errors usefully,
+parameter tooltips were refactored, and edge gloss descriptions were
+added.
+
+67. Added keyboard navigation and clearer window titles. An
+`ArrowKeyNavigation` utility provides consistent arrow-key navigation in
+tabbed panes and combo boxes across editors, and a `DataWindowTitles`
+utility gives tool windows titles that name the associated dataset,
+which matters in multi-dataset sessions.
+
+68. Updated the manual with descriptions, parameters, and references for
+algorithms and tests added since the last release (including BFCI, GMAS,
+Mimbuild, BE-GCM, and CORD), with improved naming consistency and
+expanded documentation of statistical tests and scores. Javadoc coverage
+was expanded across new and recently modified classes, with particular
+attention to constructors, threading behavior, and parameter semantics.
+
+69. Reordered the Tools menu items in `DataEditor` and
+`SimulationEditor` for more logical grouping, and moved the "Settings as
+Text..." and "Paste Settings..." buttons to their own row in
+`ParameterTab`.
