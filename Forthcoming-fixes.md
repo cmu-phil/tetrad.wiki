@@ -1,6 +1,6 @@
 # Updates for Version 7.6.11
 
-*Page last updated: September 7, 2026.*
+*Page last updated: September 8, 2026.*
 
 Interim up-to-date beta versions of the Tetrad launch JAR with the
 updates listed below can be downloaded using this link in **py-tetrad**:
@@ -499,6 +499,7 @@ a text editor mode supports live graph updates.
 
 ------------------------------------------------------------------------
 
+
 ## 41. Added new data transforms.
 
 New data transforms include per-variable logarithmic transformations
@@ -744,6 +745,7 @@ structural misspecification.
 
 ------------------------------------------------------------------------
 
+
 ## 59. Added block-based data transforms.
 
 Two new transforms in the Data box support datasets with grouped rows:
@@ -949,6 +951,99 @@ evaluation have been removed to reduce confusion:
 
 ------------------------------------------------------------------------
 
+## 73. Added wildcard batch moves in the Knowledge editor.
+
+The **Tiers** and **Other Groups** tabs of the Knowledge box now include
+wildcard pattern fields for batch variable management. Patterns use `*`
+to match any string of characters and `?` to match a single character,
+with comma-separated alternatives; matching is whole-name and case
+sensitive. All variables matching a pattern can be moved to a chosen
+tier, or added to a knowledge group slot, in a single action. This is
+especially useful for large variable sets such as lagged data, where a
+pattern selects a whole lag at once. A new **VariableGlob** utility
+performs the matching, and the previous non-functional "Find" buttons
+have been removed.
+
+------------------------------------------------------------------------
+
+## 74. Redesigned the Calculator editor and expanded the expression language.
+
+The **Calculator** editor has been cleaned up: the number pad has been
+replaced with a compact operator strip, the function list has been
+widened to show full signatures, the expression area has been enlarged,
+and expressions are now validated when focus leaves the field, with
+visual feedback for invalid input. Several parsing bugs were fixed along
+the way.
+
+The expression language itself has gained ten new functions -- `log`,
+`log2`, `log1p`, `logit`, `cbrt`, `asinh`, `acosh`, `atanh`, and `mod`
+-- and two new distributions, **Bernoulli** and **Binomial**. All
+expression descriptors have been migrated to declared arities, so that
+functions report and enforce the number of arguments they accept.
+
+------------------------------------------------------------------------
+
+## 75. Session node input dialogs are now generated from the model constructors.
+
+Double-clicking a session node whose parent boxes are not correctly
+configured previously showed hand-written messages that had drifted out
+of sync with the code and were often wrong or misleading. These dialogs
+are now generated dynamically from the model constructors themselves.
+The generated message identifies parent boxes that do not yet contain a
+model, lists what the current parents provide, and lists the valid input
+combinations for the box, so the user can see exactly what is missing.
+
+------------------------------------------------------------------------
+
+## 76. Added a parameterization editor for the Hybrid CG parametric model.
+
+A new parameter editor for the **Hybrid CG PM** lets the user choose how
+variables are typed when the parametric model is constructed from a
+graph: using the types recorded in the graph's variables (the default),
+all continuous, all discrete, or a fixed-proportion mixture. For
+discrete variables, minimum and maximum category counts are
+configurable.
+
+------------------------------------------------------------------------
+
+## 77. Added a nonlinear near-determinism check to the Data Audit.
+
+A new **NEAR_DETERMINISM_NONLINEAR** finding flags continuous variables
+that are nearly smooth -- generally nonlinear -- functions of small sets
+of other continuous variables, which the linear multiple-R-squared check
+cannot see. For each continuous target, a determining subset is grown
+greedily, scoring each candidate set by the leave-one-out
+cross-validated R-squared of a natural-cubic-spline regression of the
+target on the set. Because the reported R-squared is out of sample, it
+cannot be inflated by basis flexibility alone; on independent data it
+stays near zero even after greedy selection. The motivating case is the
+Algerian forest fires dataset, where the fire-weather indices ISI and
+FWI are exact nonlinear functions of other columns, invisible to both
+the linear check and the cell-inspection check. Near-determinism of any
+functional form is a near-faithfulness hazard that destabilizes
+conditional independence judgments, so surfacing it before search
+matters.
+
+------------------------------------------------------------------------
+
+## 78. Added the ION algorithm for searches over overlapping variable sets.
+
+**ION (Integration of Overlapping Networks)**, due to Tillman and
+Danks, has been moved out of work-in-progress and into the search
+interface. The wrapper now runs **BFCI** for the per-dataset searches,
+since ION requires legal PAG inputs and FCI does not guarantee legality.
+The algorithm has also been made robust to noisy, mutually inconsistent
+inputs -- the situation that arises whenever the per-dataset searches
+make finite-sample errors -- via majority voting over conflicting
+independence facts, best-effort fallbacks when the constraint set is
+jointly unsatisfiable, and corrected trek-elimination accounting. On
+simulated overlapping datasets that previously returned empty graphs,
+the revised algorithm now recovers most true edges at high precision.
+Related fixes to the companion **IOD** algorithm are listed under Bug
+Fixes below.
+
+------------------------------------------------------------------------
+
 # Bug fixes and technical improvements
 
 1.  Unified independence testing and p-value caching for vertex
@@ -973,15 +1068,15 @@ evaluation have been removed to reduce confusion:
 10. Required knowledge handling fixed for PC.
 
 11. Junction Tree and Row Summing Exact updaters now produce identical
-    results.
+results.
 
 12. Improved numerical stability of BOSS under background knowledge.
 
 13. Improved simulator consistency across nonlinear model families.
 
 14. Improvements to the infrastructure of the Tetrad interface,
-    addressing long-standing issues in session node lifecycle management,
-    event dispatch, and UI state consistency.
+addressing long-standing issues in session node lifecycle management,
+event dispatch, and UI state consistency.
 
 15. Switched to natural sorting through out the code, so that X10 doesn't get sorted before X2 alphabetically, e.g.
 
@@ -1250,3 +1345,69 @@ attention to constructors, threading behavior, and parameter semantics.
 `SimulationEditor` for more logical grouping, and moved the "Settings as
 Text..." and "Paste Settings..." buttons to their own row in
 `ParameterTab`.
+
+70. Fixed a long-standing bug in `RandomUtil.nextGaussian(mean, sd)`.
+Since an April 2026 refactor, the two-argument form had been returning
+an unscaled standard normal draw, silently ignoring both the mean and
+the standard deviation. This affected subject intercepts in the
+Observational Study simulation, error draws in `StandardizedSemIm`,
+`SemIm.simulateDataRecursive` and `simulateTimeSeries`,
+`LargeScaleSimulation` shocks, `LinearFisherModel`, `GpSemSimulation`,
+and the `util.dist` distribution classes. The default SEM simulation
+path (the reduced form via Cholesky) was unaffected because it draws
+standard normals and scales afterward. Simulations run through the
+affected paths since April had larger-than-declared noise, so results
+that depended on the declared scale should be re-run. Relatedly, the
+subject shift standard deviation in the Observational Study panel
+simulation is now exposed as an `osPanelSubjectShiftSd` parameter
+(default 0.5) rather than being hardcoded.
+
+71. Cleaned up the SEM Estimator editor and fixed propagation error
+dialogs. Fixes include a dead Report button, a broken node edit dialog,
+a `setValueAt` index bug affecting models with fixed parameters, a
+consolidated bottom control bar with contextual enabling of the Score
+and Restarts controls, preservation of view state across re-estimation,
+an aligned monospaced report, and a semantic-rank default sort on the
+parameter Type column. Separately, downstream session propagation
+failures that previously produced blank or hanging dialogs are now
+routed through EDT-safe error dialogs that report the actual error.
+
+72. Fixed missing-value handling in scatter plots and Q-Q plots. Rows
+with missing x or y values are now excluded from plotted points, the
+displayed correlation is computed from the same complete pairs as the
+points, and Q-Q plot construction was rewritten to compute quantile
+positions over the non-missing count only, replacing a quadratic sort
+and a recursive quantile search.
+
+73. Fixed interaction bugs across the Bayes editors. Click-to-select
+now works in all Bayes wizards (selection is gated separately from
+structural mutations in the shared workbench), panel-stacking and
+model-bar visibility bugs were fixed, informational text areas are now
+read-only, and deleting a cell in an otherwise complete probability row
+immediately fills it with the complement of the remaining cells,
+clamped at zero for rounding.
+
+74. Fixed `osTypePropContextDiscrete` to select a fixed count of
+discrete context variables via seeded sampling, matching the
+discrete-system convention, rather than flipping a per-variable coin
+that could produce fully continuous data at moderate proportions.
+
+75. Sped up Vertex Repair with two-phase PAG scoring and added a live
+repair display. Candidate edits are now screened using only the cheap
+MAG-side half of canonicalization, with full certification (PAG
+conversion, knowledge refinement, and legality checking) performed only
+when a candidate is actually committed; a canonicalization memo caches
+results across sweeps. The Show Graph window in the Vertex Checker now
+updates live as repair edits are applied, with coalesced,
+EDT-safe rendering and the source layout preserved. Along the way,
+repair events now hand listeners a defensive copy of the working graph,
+and a duplicated undo-history entry was removed.
+
+76. Fixed six issues in the IOD algorithm (`FciIod`): the algorithm
+annotation incorrectly forbade latent common causes; the comparison
+graph was the raw DAG rather than the true PAG; pairs of variables
+never jointly measured in any dataset received confident bidirected
+orientations, which are now reset to circle endpoints; time-lag
+knowledge is now merged across all datasets rather than taken from the
+last; a null test guard was added to `getParameters`; and `IndTestIod`
+no longer reports NaN as its score and now logs when verbose.
