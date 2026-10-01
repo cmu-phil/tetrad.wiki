@@ -4,7 +4,7 @@ If you're not an expert, see our [page for non-experts](https://github.com/cmu-p
 
 Some notes:
 
-* The important thing is that you install a JDK with major version 17 or higher; the vendor is unimportant, though starting January 2024, all published jars will be compiled under Corretto's JDK 17, which is an optimized OpenJDK build with some additional features (which we don't use).
+* The important thing is that you install a JDK with major version 21 or higher; the vendor is unimportant, though starting January 2024, all published jars will be compiled under Corretto's JDK 21, which is an optimized OpenJDK build with some additional features (which we don't use).
 * You may prefer some other build of OpenJDK, such as [Microsoft's](https://learn.microsoft.com/en-us/java/openjdk) or [Redhat's](https://developers.redhat.com/products/openjdk/download), or [IBM's](https://developer.ibm.com/components/open-jdk/), or [Oracle's](https://www.oracle.com/java/technologies/downloads/), or [Amazon's Corretto](https://aws.amazon.com/corretto/?filtered-posts.sort-by=item.additionalFields.createdDate&filtered-posts.sort-order=desc), or [Adoptium's Eclipse Temurin](https://adoptium.net/temurin/releases/)
 * You may prefer a build that _enforces OpenJDK standards with nothing extra_. [Microsoft's](https://learn.microsoft.com/en-us/java/openjdk) build, for instance, does this.
 * If you use [_brew_](https://brew.sh/) on a Mac, you may install Java through brew, though be sure to install version 17 or higher.
