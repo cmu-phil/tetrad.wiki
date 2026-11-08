@@ -1,6 +1,6 @@
 # Updates for Version 7.6.11
 
-*Page last updated: September 8, 2026.*
+*Page last updated: November 8, 2026.*
 
 Interim up-to-date beta versions of the Tetrad launch JAR with the
 updates listed below can be downloaded using this link in **py-tetrad**:
@@ -20,9 +20,27 @@ workflow, introducing random Fourier feature (RFF) modeling frameworks
 with heavy-tailed likelihoods, alongside strengthened diagnostics,
 pre-search data auditing, calibration tooling, improved simulation
 tools, exact discrete inference improvements, and a new dark-mode--
-compatible interface. In addition, all identified bugs in the Tetrad
-interface have been fixed and the py-tetrad Python wrapper updated to
-the latest version.
+compatible interface.
+
+It also adds a substantial body of work on latent-variable discovery,
+missing data, and usability. New in this area are the RLCD family of
+rank-based latent causal discovery methods, with background knowledge,
+missing-data and ceiling-censoring support, and a stability report;
+stratified rank tests for data gathered under several regimes; the
+BFCI-Bryan algorithms and a reorganized correctness contract for FCIT;
+pooled multi-dataset methods for the LiNGAM and FASK families; robust
+and pooled SEM estimation; an extended missing-data framework with its
+own family of evaluation harnesses; and a broad set of interface changes
+aimed at real data analysis -- graph layout, curved edge routing, zoom
+and font scaling, multi-target graph comparison, dataset selection in the
+estimator editors, and the plot matrix made reachable wherever it is
+useful.
+
+In addition, all identified bugs in the Tetrad interface have been fixed
+and the py-tetrad Python wrapper updated to the latest version. One
+correctness fix deserves attention before results are relied on: an
+inverted definite-noncollider test invalidated adjustment sets computed
+from PAGs, described as item 77 under Bug Fixes below.
 
 ------------------------------------------------------------------------
 
@@ -1044,6 +1062,630 @@ Fixes below.
 
 ------------------------------------------------------------------------
 
+## 79. Added the RLCD algorithm for rank-based latent causal discovery.
+
+**RLCD (Rank-based Latent Causal Discovery)**, following Dong et al.
+(2024), has been added to the search interface. RLCD searches for latent
+variables and the structure among them using rank constraints on the
+covariance matrix, rather than by testing conditional independence among
+measured variables alone. The core components were translated from the
+**causal-learn** Python implementation and then extended.
+
+The algorithm runs in two stages. Stage 1 estimates a skeleton with BOSS
+(the default), FGES, or not at all, and partitions it into cliques.
+Stage 2 searches each partition with a canonical-correlation
+chi-squared rank test, growing covers of indicators that share a latent
+cause, merging overlapping clusters, and unfolding latents over latents.
+Latent-to-indicator edges are directed by convention; edges among
+latents, and edges between an observed variable and a latent, are
+directed only when the constraints identify a direction and are left
+undirected otherwise.
+
+Configurable behavior includes the stage-1 method and penalty discount,
+the clique threshold for partitioning, the maximum rank searched, a
+latent gate restricting stage-2 search to partitions that meet
+rank-deficiency conditions, a no-collider check, and an option to skip
+stage 1 entirely so that stage 2 runs unconstrained.
+
+Several features have no counterpart in the reference implementations:
+background knowledge (tiers, including ancestry constraints that pass
+through latents, with an option to withhold tiers from stage 1 so that
+the partition is unaffected); resolution of two-indicator latents using
+third-order cumulants, which can distinguish a direct edge between two
+indicators from an additional latent; qualification of observed-to-latent
+edges, which uses a directed observed parent and the chain-versus-collider
+signature to decide a direction that rank constraints alone cannot fix;
+and an observed-explanation guard that drops clusters whose rank
+deficiency is explained by other observed variables.
+
+Known limits are worth stating plainly. The clique-based stage 1 and the
+merge and finish rules are departures from the paper, inherited from the
+reference code, so the paper's identifiability theorem does not transfer
+to the implementation as written. The observed-explanation guard cannot
+see a saturated triangle of observed variables. Several of the newer
+options are unit-tested but not yet measured at scale.
+
+------------------------------------------------------------------------
+
+## 80. Added missing-data, censoring, and stability support to RLCD.
+
+RLCD now accepts data with missing values under an explicit policy
+rather than failing or silently dropping rows. Supported paths are
+listwise deletion, test-wise deletion with per-query complete rows and
+guards on sample size, EM or pairwise-complete covariance with a
+per-query effective sample size, and pooling over multiple imputations.
+Asked to run on data with missing values and no policy, the algorithm
+refuses and reports which policies exist and what each is for.
+
+For data with a measurement ceiling, a new censored EM covariance
+estimator treats cells at a known bound as right-censored and cells that
+are absent as missing at random, using a deterministic expectation step
+based on truncated-normal moments by default, with optional Gibbs draws.
+This matters because a ceiling is a form of missingness that is not at
+random: in simulation, a ceiling defeats both EM covariance and pooling
+over imputations, while the censored estimator recovers.
+
+A new stability summary optionally reruns RLCD on bootstrap resamples
+after the main run, bounded by a run count, a wall-clock budget, and the
+stop button. It tallies how often variables cluster together, how often
+observed pairs are adjacent, and how many latents each run found, all
+expressed in terms of observed variables. A one-line summary is attached
+to the output graph as an attribute and the full report is written to the
+log.
+
+------------------------------------------------------------------------
+
+## 81. Added stratified (domain-pooled) rank tests for nonstationary data.
+
+A new **Stratified Rank** test, following phase 1 of the LCD-NOD method
+of Dong et al. (2026), pools rank decisions across strata defined by a
+domain column, so that structure can be recovered from data gathered
+under several regimes without assuming that the covariance is the same
+in each. Two engines are provided: a stratified chi-squared rank test
+that pools per-domain statistics, and a permutation version for
+non-Gaussian data. The test is selected like any other, with a
+`domainColumn` parameter naming the stratifying variable, and is wired
+into PC, FOFC, TSC, and RLCD. The manual documents its use and its
+limitations.
+
+------------------------------------------------------------------------
+
+## 82. Folded the Latent Structure box into the Search box.
+
+The separate "Latent Structure" session node has been removed and its
+functionality moved into the ordinary **Search** box, which now accepts
+latent cluster parents and runs block-based searches directly. The
+algorithm chooser filters by box mode so that the options offered match
+what the box can actually do. Block discovery algorithms (TSC, FOFC,
+FTFC, and relatives) additionally accept a pooled covariance matrix
+derived from multiple imputations, with the effective sample size
+estimated automatically.
+
+------------------------------------------------------------------------
+
+## 83. Added the BFCI-Bryan and BFCI-Bryan-Score algorithms.
+
+Two experimental latent-variable algorithms have been added. **BFCI-Bryan**
+extends the Star-FCI framework with sepset projection and re-selection,
+so that separating sets stay faithful to the current PAG as edges are
+removed, together with an optional I-map gate that requires each
+committed state to be an I-map of the independence test at a
+configurable significance level, and an option to re-harvest sepsets.
+**BFCI-Bryan-Score** adds RICF-BIC scoring to the removal step, so that
+a removal must be both legal and score-justified, with joint removals
+available when no single removal is legal.
+
+Both algorithms memoize separating sets and legality checks across
+trials, track which trials have already failed so that redundant visits
+are skipped, and reuse precomputed Zhang MAGs rather than reconverting.
+Both now support mixed continuous and discrete data. Cost diagnostics
+for gate trials and skipped visits can be logged.
+
+------------------------------------------------------------------------
+
+## 84. Reorganized FCIT correctness into a single parameter.
+
+The several independent switches governing how strictly FCIT enforces
+correctness have been replaced by one `fcitCorrectness` parameter with
+three modes: guarantee that each committed state is an I-map of the
+test, require that no removal drops the score (using RICF BIC on the
+converted MAG), or run the saturating step for stalled removals. A
+`retrySepsetsOnRevert` option retries separator search for pairs whose
+removal was reverted, and separator search itself has been refactored
+into a resumable sweep with conflict-driven mark-flip escalation.
+Logging reports which mode is active and why a removal was gated.
+
+A companion `graspUseRaskuttiUhler` parameter selects between the
+test-based Raskutti-Uhler method and the score-based method when GRaSP
+supplies the starting graph.
+
+------------------------------------------------------------------------
+
+## 85. Consolidated the Star-FCI framework.
+
+Background-knowledge handling has been moved into the base `StarFci`
+class, so the separate knowledge-preserving subclass is no longer
+needed, and the legality check now validates PAGs modulo knowledge,
+which gives a stricter guarantee without erasing marks that knowledge
+itself forced. Two new parameters are exposed across GFCI, BFCI,
+SP-FCI, GRaSP-FCI, and FCIT: `guaranteePag`, which enforces a final
+legality check and repair, and `logCiDetails`, which logs the
+conditional independence tests with their p-values. Separators found
+during discriminating-path search are now remembered across trials,
+which materially speeds up rule R4 on large models, and a depth clamp
+bounds subset search in large possible-D-SEP pools. The unmaintained
+`StarFciOld` implementation has been removed. Two further experimental
+variants, **BFCI-C** and **BFCI-D**, explore sepset projection and a
+recursive-blocking fallback for R4.
+
+------------------------------------------------------------------------
+
+## 86. Replaced LV-BOSS with an experimental order-projection version.
+
+The earlier LV-BOSS classes have been superseded by
+**LvBossExperimental**, built on a new `MagOrderProjection` that
+projects a total order of the observed variables to a high-scoring
+ancestral graph by hill climbing with controlled plateau escapes. The
+algorithm is marked experimental and documented as such: it recovers the
+right equivalence class on oracle tests, but it remains slow enough on
+finite samples that the included comparison harness, which runs it
+against BFCI, GFCI, and FCIT, is the honest way to judge whether it is
+worth using on a given problem.
+
+------------------------------------------------------------------------
+
+## 87. Split linear SEM simulation into Gaussian and non-Gaussian versions.
+
+The former "Linear Structural Equation Model" simulation has been split
+into **Linear Gaussian SEM** and **Linear Non-Gaussian SEM**, the latter
+drawing errors from a configurable non-Gaussian family, which is what
+LiNGAM-style algorithms need in order to be evaluated at all. Parameter
+mapping preserves backward compatibility with saved sessions. The DaO
+simulation has gained a `daoErrorDistribution` parameter selecting among
+error families with matched variance, and a Laplace sampler has been
+added to the random number utilities.
+
+------------------------------------------------------------------------
+
+## 88. Improved the LiNGAM family.
+
+Several changes to the linear non-Gaussian methods:
+
+-   LiNGAM has gained an optional regression refit-and-prune step, which
+    is step 5 of Shimizu et al. (2006), with a significance level for
+    the pruning t-test.
+-   Direct-LiNGAM now approximates negentropy with the log-cosh
+    function, following Hyvärinen (1998), rather than the quadratic term
+    used previously.
+-   Direct-LiNGAM accepts background knowledge (tiers, required and
+    forbidden edges) in its parent selection, accepts several datasets
+    at once with sample-size weighting in the pairwise objective,
+    records and exposes the causal order it found, and now rejects data
+    with missing values explicitly rather than producing an answer from
+    whatever rows survive.
+-   The stability check in LiNG-D no longer depends on an eigenvector
+    decomposition that could fail outright; it uses a values-only
+    decomposition with a conservative Gelfand-norm fallback.
+
+------------------------------------------------------------------------
+
+## 89. Added FASK-Pool and mixed-data support for FASK.
+
+**FASK-Pool** performs multi-dataset causal discovery by pooling the
+FASK left-right statistic across datasets, with sample-size or
+inverse-variance weighting, bootstrap variance estimation, and
+per-edge heterogeneity statistics. A shared `PooledAdjacencySearch`
+offers five ways to estimate the common skeleton: IMaGES, pooled FAS,
+moral-graph FAS, moral-graph LiNG, their intersection, and a variant
+that restricts IMaGES to the moral-graph FAS skeleton for precision.
+Both FASK-Pool and FASK-Vote can take an external graph for the
+skeleton and for default orientations, with cross-dataset override under
+a strict consensus rule and provenance tracking for each orientation
+decision. FASK, FASK-Pool, and FASK-Vote now accept mixed data,
+conditioning the pairwise statistics on the continuous variables only
+and leaving edges at discrete variables undirected where orientation is
+not supported.
+
+------------------------------------------------------------------------
+
+## 90. Improved the cyclic algorithms.
+
+CCD has gained configurable collider rules for unshielded triples
+(greedy, conservative, and majority), which trades endpoint accuracy
+against cycle detection, and a separate configurable test for the
+adjacency phase, distinct from the test used in orientation. A new
+equivalence test based on two one-sided tests addresses the problem that
+a weak association is deleted by an ordinary test whether or not it is
+genuinely absent; it is available through `useEquivalenceRemoval` with a
+configurable margin. A new transform computes the cyclic PAG of a
+directed cyclic graph, which is what a CCD result should be compared
+against. The Cyclic Pairwise algorithm has gained two-cycle detection
+under its own alpha, and a benchmarking harness compares CCD, Cyclic
+Pairwise, FASK-Vote, and FASK-Pool on multi-subject cyclic data.
+
+------------------------------------------------------------------------
+
+## 91. Added robust standard errors and pooled estimation to SEM.
+
+The SEM estimator can now report **Satorra-Bentler robust standard
+errors** and a scaled chi-square with corrected p-values, computed by a
+sandwich estimator with a numerical Jacobian, which is the right
+correction when the data are not normal. A checkbox in the estimator
+editor turns the robust statistics on.
+
+Separately, a **Pooled Report** estimates the model on all datasets
+supplied and combines the estimates by **Rubin's rules**, reporting
+pooled standard errors and the fraction of missing information, which is
+what multiple imputation requires if its uncertainty is to be reported
+honestly rather than understated.
+
+------------------------------------------------------------------------
+
+## 92. Added covariance-estimate and residual-covariance data boxes.
+
+A new **covariance estimate** model replaces a continuous dataset by a
+single covariance matrix estimated from all rows, including incomplete
+ones, by EM, by pairwise-complete deletion, or by censored EM for data
+with a ceiling. Three effective-sample-size modes are offered, full N,
+mean pairwise, and minimum pairwise, since the full count is optimistic
+once rows are incomplete.
+
+A new **residual covariance** box takes an estimated SEM and computes
+the covariance among the measured variables that the model leaves
+unexplained, which can then be fed to any box that accepts a covariance
+matrix. When the residual matrix is not positive definite, a diagonal
+ridge is applied and the loadings of the deficient direction are logged,
+so that the misfitting block can be identified rather than merely
+smoothed over.
+
+------------------------------------------------------------------------
+
+## 93. Extended the missing-data framework.
+
+The framework introduced earlier has been extended in several
+directions:
+
+-   A **PAIRWISE_COVARIANCE** policy estimates the covariance matrix by
+    pairwise deletion, with a positive-definite adjustment and
+    rescaling, as an alternative to the EM path.
+-   The MICE-lite imputer now performs **proper** multiple imputation,
+    drawing regression coefficients from their posterior rather than
+    fixing them at their estimates, which is what makes pooled variance
+    estimates correct. It also supports polynomial terms for continuous
+    variables, treats discrete targets as genuinely categorical rather
+    than as numbers, applies a ridge penalty for collinear or
+    small-sample fits, selects predictors by correlation, and logs the
+    cases in which it fell back.
+-   Effective-sample-size modes for test-wise deletion (full N, mean
+    pairwise, minimum pairwise) are available on the SEM BIC, degenerate
+    Gaussian, and basis-function scores and on the corresponding tests,
+    with EM covariance support extended to the basis-function
+    likelihood-ratio and block tests.
+-   An **Impute Missing Data** box performs single or multiple
+    imputation from the interface, with MVN, MICE, and automatic modes;
+    single imputation is now permitted where it was previously blocked.
+-   A parameter editor configures the generation of **missingness
+    indicator** variables, with optional attachment of the knowledge
+    those indicators imply.
+-   The SEM estimator handles missing data by EM-based estimation of the
+    moments, with a warning that the resulting statistics are optimistic
+    because the sample size is overstated.
+-   FASK handles missing values by pairwise and test-wise deletion, with
+    a minimum row threshold for orientation.
+-   An experimental common-rows mode computes score differences on the
+    rows shared by the two models being compared, which is what a
+    genuine nested likelihood ratio requires under test-wise deletion.
+
+------------------------------------------------------------------------
+
+## 94. Added study harnesses for missing-data methods.
+
+A family of harnesses in a new `study.missingness` package evaluates
+missing-data handling rather than asserting that it works. They include
+a test-wise deletion study across mechanisms and effective-sample-size
+modes; a multiple-imputation study comparing graph pooling, covariance
+pooling, EM, pairwise, and mean imputation on BOSS; a replication of the
+zero-deletion methods proposed by Dai et al. (2024) under dropout
+contamination, including a cross-masking mechanism that deliberately
+violates their structural assumption; a study of the full-law
+identification boundary of Nabi et al. (2020), with identified and
+unidentified mechanisms side by side and a numerical probe of the
+identification theorem itself; a recovery harness over Gaussian, skewed,
+and lognormal errors; score diagnostics that check whether BIC still
+ranks models correctly under each policy; and a harness that applies
+missingness patterns taken from a real dataset. A missingness injector
+with calibration and mechanism-classification tests underlies them.
+
+The headline findings are documented with the harnesses: the search
+engine matters more than the missing-data method; test-wise deletion is
+sound per decision but not per objective, so score-based searches are
+affected differently from constraint-based ones; and pooling over
+imputations degrades badly as the number of variables and the
+missingness rate grow.
+
+------------------------------------------------------------------------
+
+## 95. Overhauled graph layout.
+
+Layout has been substantially reworked:
+
+-   A new **Richard's Layout** arranges nodes by causal depth, reduces
+    edge crossings by barycenter sweeps followed by a coordinate-based
+    transposition pass, and applies a rightward shear for legibility,
+    with an optional nudge step that displaces nodes to clear long edge
+    lines. Its parameters are editable from a dialog.
+-   Layouts are **chosen once and remembered**. A default layout is
+    selectable from the Layout menu and persisted across sessions, and
+    is applied automatically to graphs that arrive without positions.
+    Kamada-Kawai is among the choices, and the Fruchterman-Reingold
+    layout has a configurable natural edge length.
+-   Causal-order and knowledge-tier layouts now order tiers to reduce
+    crossings, center rows, and space nodes according to their actual
+    displayed sizes rather than fixed steps.
+-   Layouts can be **shared across workbenches**, so that the same graph
+    is positioned the same way everywhere it appears, with a distinction
+    between a local layout and one inherited from upstream and the
+    ability to reset to the inherited one. Node layout changes support
+    undo and redo.
+-   Layout dialogs are cancelable, and canceling skips the work rather
+    than applying a half-configured layout.
+-   Graphs copied into new boxes now receive detached node objects, so
+    that positioning one copy no longer moves another.
+
+------------------------------------------------------------------------
+
+## 96. Added curved edge routing.
+
+Edges are now routed as quadratic Bezier curves when a straight line
+would pass behind a node, and drawn straight otherwise, so that fan-out
+and pass-through cases stay readable without bowing every edge. Routing
+accounts for gaps between nodes and for node clearance, nodes are
+shifted to keep curves inside the canvas, and curving is disabled above
+a size threshold for performance. Node fills are slightly translucent so
+that edges passing behind them remain visible, while retaining the
+classic opaque blue appearance on white.
+
+------------------------------------------------------------------------
+
+## 97. Added workbench zoom and interface font scaling.
+
+The graph workbench now zooms, by mouse wheel and by keyboard shortcut,
+scaling nodes, fonts, strokes, and endpoint decorations together and
+adjusting the layout to the zoomed dimensions. Separately, the
+interface's own font size is configurable from the Settings dialog, and
+the hardcoded monospaced fonts throughout the interface have been
+replaced by a scaled font, so that fixed-width reports and tables scale
+with everything else.
+
+------------------------------------------------------------------------
+
+## 98. Added a centralized Settings dialog.
+
+Preferences previously scattered through the menus, including dark mode,
+display of experimental algorithms, number format, logging, and
+interface font scale, are now consolidated in a tabbed **Settings**
+dialog under a dedicated Tetrad menu, with proper integration into the
+native menu bar on macOS.
+
+------------------------------------------------------------------------
+
+## 99. Added node search and selection aids in the workbench.
+
+A search field in the workbench selects nodes by name, with wildcard
+support, and a Find Variable action has been added to the editors that
+display graphs. Dragging a group of nodes snaps the group to the grid
+while preserving the nodes' relative positions, and dual list selectors
+throughout the interface now support drag and drop between the lists.
+
+------------------------------------------------------------------------
+
+## 100. Added multi-target graph comparison and a statistics chooser.
+
+The comparison tools accept **several target graphs against one
+reference**, rather than a single pair. A shared utility centralizes how
+the reference and the targets are identified, the choice is driven by
+explicit parameters rather than inferred, and the Stats List,
+Misclassifications, and Edgewise comparison outputs all handle the
+multi-target case with a user-configurable display order.
+
+A companion **statistics chooser** lets the user select which comparison
+statistics are displayed, cataloging the available statistics by
+reflection, including those that require constructor arguments, and
+giving a curated default set so that the initial table is useful rather
+than exhaustive. Selections are stored with the session.
+
+------------------------------------------------------------------------
+
+## 101. Integrated the Plot Matrix throughout the interface.
+
+The plot matrix is now reachable wherever it is useful. A "Plot Matrix
+for Selected" button appears in the graph editors and in the estimator
+editors, plotting the variables selected in the workbench; the data
+audit offers the same for selected findings; and the nonlinearity checks
+table does likewise. Within the plot matrix, individual plots can be
+enlarged without disturbing the matrix selection, variables can be
+adjusted for the other selected variables to give added-variable plots,
+and rows incomplete on any selected variable can be excluded.
+Scatterplots now convey density where points overplot, by scaled dot
+size and logarithmic opacity.
+
+------------------------------------------------------------------------
+
+## 102. Added dataset selection in the estimation and display editors.
+
+Where a box holds several datasets, the editors now let the user choose
+which one to work with, rather than silently using the first. A shared
+dataset chooser has been added to the SEM, Bayes, Dirichlet, EM Bayes,
+Generalized SEM, Hybrid CG, and neural-network estimator editors and to
+the plot matrix and graph editors, with re-estimation on the selected
+dataset. Correspondingly, a specific **result graph** can be selected
+from a search that produced several, and that choice propagates to the
+boxes downstream.
+
+------------------------------------------------------------------------
+
+## 103. Extended the Hybrid CG workflow.
+
+The hybrid conditional-Gaussian tools have been built out
+substantially: a persistent shaded graph view with tooltips and legends,
+edge shading by coefficient with accessible color palettes, a
+significance overlay reporting per-edge likelihood-ratio results and
+per-stratum coefficient t-tests, average marginal effects and
+standardized average marginal effects in the edge table with
+non-monotone effects flagged, display of both the conditional-Gaussian
+and hybrid conditional-Gaussian BIC values, backward-elimination pruning
+with persisted proposals and reports, model import and export as JSON,
+and explicit labeling of parameters that could not be estimated and of
+edges whose cutpoints are unavailable, in place of silently blank or
+unshaded output.
+
+------------------------------------------------------------------------
+
+## 104. Extended the neural-network estimator.
+
+The neural-network estimator has gained an **Explanation** tab giving a
+plain-language account of each metric and of what the tabs do; edge
+strengths computed from observed parent configurations rather than
+simulated samples, with Monte Carlo error bars and refit-noise null
+distributions so that an edge strength can be compared against the
+variability of the procedure that produced it; tracking of the fraction
+of simulated rows that fall outside the training ranges, which is the
+extrapolation the model cannot be trusted on; a predictive pruning step
+that removes redundant parents by cross-validation, with a report and a
+revert action; and a graph tab with shading by the computed statistics.
+
+------------------------------------------------------------------------
+
+## 105. Extended the Knowledge box.
+
+The Knowledge box now supports **alternate tier structures** alongside
+the primary tiers, edited through a new editor, and knowledge can be
+saved in a comma-delimited format. The "Other Tiers" and "Other Groups"
+tabs are hidden unless the knowledge actually contains such structures,
+with Show menu items to reveal them. Parentless knowledge boxes show the
+source graph with an explanation of what can be edited.
+
+------------------------------------------------------------------------
+
+## 106. Added new data tools and transforms.
+
+-   **Join Datasets on Key** joins two datasets on a key column, with
+    explicit handling of missing and repeated keys.
+-   **Long to Wide** reshapes a long-format dataset to wide, with
+    aggregation policies, level renaming, and suggested short names for
+    the generated columns; the editor is a wizard that previews the
+    column names before transforming the data.
+-   **Data Split** splits a dataset by row conditions.
+-   A **linearizing transform** applies monotone Yeo-Johnson transforms,
+    chosen per variable from pairwise scatterplot nonlinearity, to make
+    relationships more nearly linear while preserving marginal skewness
+    so that skew-based orientation methods still apply. Fitted
+    parameters and nonlinearity diagnostics are logged.
+-   A deterministic-relation finder identifies exact linear dependencies
+    among columns on the audit side, with a shared precision matrix so
+    that it scales to wide datasets, and suggests which variables to
+    remove.
+
+------------------------------------------------------------------------
+
+## 107. Added encoding and format checks to the data loaders.
+
+The text file readers now detect files that are not UTF-8 or ASCII,
+including UTF-16, UTF-32, and zip-based formats such as spreadsheet
+files renamed to a text extension, and report a specific message with a
+suggested remedy rather than failing obscurely partway through. Byte
+order marks are skipped in the preview as well as in the load, and
+double quotes are now the default quote character, which matches what
+most spreadsheet exports produce.
+
+------------------------------------------------------------------------
+
+## 108. Allowed estimators to take a graph source directly.
+
+The estimator boxes previously required a parametric-model box upstream.
+Each now accepts a graph source directly and builds the parametric model
+internally, with a shared utility that validates the graph first: that
+its edges are directed, or bidirected where the SEM estimator allows it;
+that it is acyclic where that is required; and that the data are
+discrete for the Bayes estimators. The error message names the problem
+and, where the graph came from a search, points to the action that
+extracts a DAG from a CPDAG.
+
+------------------------------------------------------------------------
+
+## 109. Added oracle modes for BOSS and FGES.
+
+BOSS and FGES can now be run in oracle mode, scoring by m-separation in
+a supplied graph rather than from data, which makes it possible to check
+that a search recovers the right equivalence class when the input is
+correct by construction, separating structural errors from statistical
+ones.
+
+------------------------------------------------------------------------
+
+## 110. Added annotation normalization modes for edge priors.
+
+The edge-prior facades can now normalize supplied annotations through
+one of several bounded modes, so that adjustments stay within a known
+range and cannot silently overwhelm the score under toll scaling. A
+diagnostic reports the number of pairs whose adjustment was large enough
+to act as required knowledge, which is the failure mode these modes are
+meant to prevent.
+
+------------------------------------------------------------------------
+
+## 111. Improved session saving and quitting.
+
+Each session is now saved to its own file, tracked per session rather
+than through a single global save location, so that saving one session
+can no longer overwrite another or land in an unexpected directory;
+sessions with no associated file fall back to Save As. Quitting prompts
+for each unsaved session individually, can be canceled, and reports what
+was saved.
+
+------------------------------------------------------------------------
+
+## 112. Added an experimental PAG total-effect estimator (library only).
+
+A `GRegressionPag` class has been added to the library, together with a
+simulation harness, as an answer to the question of whether G-regression
+extends from MPDAGs to PAGs. The closed form of Guo and Perković (2022)
+does not transfer, because bidirected edges break the Meek-closure
+property their derivation requires and because the coefficient on an
+invisible directed edge in a MAG is not a causal parameter. What the
+class does instead is fit the Gaussian ancestral graph model by RICF to
+obtain a maximum-likelihood covariance matrix and then evaluate an
+ordinary adjustment functional at that matrix rather than at the sample
+covariance.
+
+Consistency is proved given a correct PAG, an amenable pair, and a valid
+adjustment set, and does not require Gaussian errors. Invariance to the
+choice of valid adjustment set is proved and confirmed numerically to
+machine precision. Efficiency is conjectured for the Gaussian case only;
+the distribution-free character of the original result is expected not
+to carry over. In simulation on true PAGs with Gaussian errors, the
+estimator reduced root mean squared error by about twenty-three percent
+on the pairs where it differs arithmetically from adjustment at the
+sample covariance, with the gain concentrated where several valid
+adjustment sets exist. Whether this survives the structural errors of an
+actual FCI search has not been tested.
+
+The class is deliberately **not exposed in the interface**, and the name
+should not be read as claiming more than the above. Point interventions
+only; PAGs with selection bias are refused; non-amenable pairs are
+reported with a witness path rather than estimated.
+
+------------------------------------------------------------------------
+
+## 113. Added a parallel-safe asynchronous DAG-to-PAG conversion.
+
+A new conversion method computes the PAG of a DAG with a timeout and an
+option for selection bias, so that a conversion that will not finish on
+a large graph can be abandoned rather than hanging the search or the
+interface that called it.
+
+------------------------------------------------------------------------
+
 # Bug fixes and technical improvements
 
 1.  Unified independence testing and p-value caching for vertex
@@ -1411,3 +2053,193 @@ orientations, which are now reset to circle endpoints; time-lag
 knowledge is now merged across all datasets rather than taken from the
 last; a null test guard was added to `getParameters`; and `IndTestIod`
 no longer reports NaN as its score and now logs when verbose.
+
+77. **Fixed an inverted definite-noncollider test affecting every
+adjustment set computed from a PAG.** In a PAG, a node with circle marks
+on both of its edges along a path is a definite noncollider exactly when
+its two neighbors on the path are *not* adjacent. `EdgeListGraph.isDefNoncollider`
+had this condition backwards. Because every adjustment-set search relies
+on this primitive to decide which paths must be blocked, the search could
+return a set that leaves a back-door path open, and the total effect
+computed from it was then biased, with nothing to indicate the problem.
+On random fourteen-node PAGs with three latent confounders, about fifteen
+percent of returned sets failed a population-level validity audit before
+the fix and none did after; one witness pair had an error of 0.36 on a
+true effect of 0.27. The search code itself implements the generalized
+adjustment criterion correctly given its primitives, which is why earlier
+reviews of it passed.
+
+    DAGs, CPDAGs, and MAGs are unaffected, since no circle triple arises
+    in them, and search output itself -- the PAGs -- is unaffected. What
+    is in question is anything computed *from* a PAG: results from the
+    Linear Adjustment Effects tool on FCI output, from the IDA box on PAG
+    inputs, and from `Paths.adjustmentSets` with graph type PAG, including
+    through py-tetrad. Those should be re-run. The ICD algorithm uses the
+    same primitive to mean "possible collider" and needs its own review;
+    the ION algorithm used it only to underline triples for display. New
+    tests cover the circle case directly and add a population oracle that
+    checks every set returned for every amenable pair in random PAGs
+    against the generating model's true effect, which tests the answer
+    rather than the reasoning.
+
+78. Fixed a Fisher Z test that ignored its conditioning set. In
+`IndTestFisherZFisherPValue`, the conditioning set was copied into an
+empty list rather than the set supplied, so every test was effectively a
+test of marginal independence regardless of what was conditioned on.
+The same test used the first dataset's sample size for all datasets
+rather than each dataset's own.
+
+79. Corrected the sample size used by the Fisher Z test under test-wise
+deletion, which must be the number of rows complete on x, y, and the
+conditioning set, so that it matches the partial correlation actually
+computed.
+
+80. Sped up test-wise deletion in the SEM BIC score by replacing
+per-cell covariance computation with a cached covariance keyed on the row
+subset, and made the effective sample size persist consistently through
+the penalty term.
+
+81. Fixed array allocation in the MAG BIC scores (SEM, degenerate
+Gaussian, and conditional Gaussian), which truncated or threw on
+conditioning sets above a certain size, with regression tests covering
+bidirected districts and exact DAG correspondence.
+
+82. Hardened the ridged pseudo-inverse used by the rank tests: the
+covariance matrix is checked for non-finite values, singular value
+decomposition failures are caught, and an eigendecomposition-based
+pseudo-inverse is used as a fallback.
+
+83. Fixed handling of missing and non-finite values in the Discretizer,
+which previously produced invalid cutpoints: non-finite values are
+filtered, quantile indices are corrected, and cutpoints are validated.
+
+84. Fixed over-destruction of session models during reassessment. Model
+reassessment compared the declared parameter types of a box's
+constructor rather than the concrete classes of the parents actually
+bound at construction, so valid models were sometimes destroyed when an
+upstream box changed in a way that did not in fact invalidate them.
+
+85. Made logging process-local. The logger previously persisted its
+configuration in user preferences, so a logging setting left behind by a
+script affected later interface sessions and vice versa.
+
+86. Reverted an attempt to handle deterministic relations by flooring
+residual variances in the SEM BIC score. The `residualVarianceFloor`
+parameter and its logic have been removed; deterministic relations are
+instead detected and reported on the audit side, where the user can see
+them and decide what to drop, rather than being papered over inside the
+score.
+
+87. Corrected two-cycle detection in FASK. Isolated two-cycles with no
+candidate conditioning sets were missed, conditioning sets that could
+not be assessed were handled incorrectly, and mixed-sign two-cycles were
+not detected. Deterministic tests now cover isolated two-cycles,
+mixed-sign cases, acyclic controls, and common-cause pairs.
+
+88. Fixed stale rendering of curved edges. Edge bounds are now
+synchronized before painting, and painting is skipped for edges whose
+bounds are out of date, which removes the artifacts that appeared while
+dragging nodes.
+
+89. Fixed node identity across graphs in the comparison statistics.
+Statistics that walk paths or check ancestry could be given an estimated
+graph and a true graph holding distinct node objects with the same names,
+which made the traversal unreliable; nodes are now aligned explicitly,
+graph traversal handles same-named nodes from different graphs safely,
+and the statistics consistently use the true DAG or the graph derived
+from it rather than the raw true graph.
+
+90. Fixed graph identification in the Tabular Comparison box, which
+failed to handle a graph source wrapped in a data wrapper.
+
+91. Stopped FGES from warning on every search in oracle mode. The final
+model score was always computed, which logs a warning when the score is
+a d-separation oracle; that step is now skipped and the model score
+reported as not available. Separately, FGES now re-evaluates insertions
+found invalid rather than discarding them, which improves adjacency
+recovery.
+
+92. Fixed propagation of thread interruptions in the adjacency search, so
+that a stopped search stops cleanly: the calling thread is captured and
+monitored, and interruptions no longer leak onto pooled workers.
+
+93. Fixed starting values and residual handling in SEM estimation. The
+optimizers started from a fixed box of values that is hopeless on data
+with large variances; starting values are now drawn with reference to the
+sample variances -- error variances as a fraction of the sample variance,
+loadings as square roots of it. A new warning reports when an estimate
+fails to reproduce the sample variances, which catches an optimizer that
+never moved from its start.
+
+94. Fixed stale display in the tier editor. A hash map keyed on mutable
+objects has been replaced with an identity map, scroll position is
+preserved when the structure panels are rebuilt, the editor scrolls to
+and focuses a newly added structure, and the tier-count spinner no longer
+applies stale updates that silently change the tiers.
+
+95. Narrowed model-changed events to actual model edits. Redraws and
+initialization previously fired the same event as a genuine edit, which
+caused unnecessary recomputation downstream and spurious prompts about
+unsaved work.
+
+96. Made Show and Hide Error Terms behave consistently across the SEM
+editors, reloading the graph rather than only resetting labels, and
+defaulting error terms to hidden when an editor opens.
+
+97. Fixed variable order in pooled datasets. Datasets pooled for
+multi-dataset search or for pooling over imputations are now reordered to
+match the first dataset rather than being assumed to agree, and pooling
+is refused outright when a dataset has missing or extra variables.
+
+98. Added notifications when a graph implies no independence facts.
+The Markov Checker and Vertex Checker previously reported an empty result
+for an empty or near-empty graph with no explanation; they now say that
+there is nothing to test.
+
+99. Fixed duplicate and inconsistent entries in the test and score
+registries: a duplicated `poolImputations` parameter definition was
+removed, merged model lists are made distinct before sorting, and
+algorithm filtering compares by name rather than object identity.
+
+100. Fixed longest-match tokenizing in the expression lexer, so that an
+operator or function name that is a prefix of a longer one no longer
+shadows it.
+
+101. Versioned the effects cache used by CStaR, since the semantics of
+the cached minimum absolute effects changed, and added the method that
+computes them correctly for CStaR's purposes rather than reusing a
+differently defined quantity.
+
+102. Sped up collider orientation in CD-NOD by skipping sepset
+enumeration over context nodes and reordering the orientability checks,
+and added an optional collider audit with disagreement tracking to the
+CD-NOD-BOSS wrapper.
+
+103. Sped up equation fitting for deterministic relations, which
+previously recomputed a covariance matrix on every call; a shared
+precision matrix and a reusable fitter bring the wide-dataset case down
+to cubic scaling in the number of variables, with caps and a kill switch
+for datasets where the computation is not worth doing at all.
+
+104. Updated several parameter defaults and their documentation:
+`thresholdBHat` to 0.1, `twoCycleAlpha` to 0.0 in the FASK-Pool
+documentation, and `useBes` to true across the hybrid latent-variable
+algorithms, the last for correctness under faithfulness rather than for
+speed. The `@Experimental` annotation was added to PC-AR and removed from
+the LV heuristic, and the latent-variable classifications of the
+Trek-MIMIC and RFCI-BSC annotations were corrected.
+
+105. Persisted the user's answer to the latent-confounder question across
+sessions, so that a fresh search box defaults to the last choice made
+rather than always to "no".
+
+106. Reorganized and alphabetized the parameter definitions, replaced
+hardcoded parameter strings with constants throughout, and added the
+definitions that were missing, so that every parameter referenced in code
+has an entry in the manual.
+
+107. Eliminated all 1,429 javadoc doclint warnings in the interface
+module, documenting every public member and the private fields of
+serializable classes, adding the missing parameter, return, and throws
+tags, and correcting several comments that were inaccurate. No behavior
+changes.
