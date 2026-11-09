@@ -1,6 +1,6 @@
 # Updates for Version 8.0.0
 
-*Page last updated: November 8, 2026.*
+*Page last updated: November 9, 2026.*
 
 Interim up-to-date beta versions of the Tetrad launch JAR with the
 updates listed below can be downloaded using this link in **py-tetrad**:
@@ -26,15 +26,23 @@ It also adds a substantial body of work on latent-variable discovery,
 missing data, and usability. New in this area are the RLCD family of
 rank-based latent causal discovery methods, with background knowledge,
 missing-data and ceiling-censoring support, and a stability report;
-stratified rank tests for data gathered under several regimes; the
-BFCI-Bryan algorithms and a reorganized correctness contract for FCIT;
-pooled multi-dataset methods for the LiNGAM and FASK families; robust
+stratified rank tests for data gathered under several regimes; a single
+three-way correctness contract shared by FCIT, FCIT-ZM, and the Star-FCI
+family (BFCI, GFCI, SP-FCI, GRaSP-FCI); pooled multi-dataset methods for the LiNGAM and FASK families; robust
 and pooled SEM estimation; an extended missing-data framework with its
 own family of evaluation harnesses; and a broad set of interface changes
 aimed at real data analysis -- graph layout, curved edge routing, zoom
 and font scaling, multi-target graph comparison, dataset selection in the
 estimator editors, and the plot matrix made reachable wherever it is
 useful.
+
+The newest latent-variable algorithms -- BFCI in its consolidated form,
+the LV heuristic, and RLCD -- are marked experimental for this release.
+They run and are tested, but their behavior at scale on real data has not
+yet been measured, and their options may still change. Algorithms removed
+or renamed since 7.6.10 are retained as unregistered stubs so that
+sessions saved by earlier versions continue to load (item 108 under Bug
+Fixes).
 
 In addition, all identified bugs in the Tetrad interface have been fixed
 and the py-tetrad Python wrapper updated to the latest version. One
@@ -1107,6 +1115,10 @@ to the implementation as written. The observed-explanation guard cannot
 see a saturated triangle of observed variables. Several of the newer
 options are unit-tested but not yet measured at scale.
 
+For these reasons RLCD is marked **experimental** in this release. It is
+available in the search interface when experimental algorithms are
+shown, and its options may change before it is promoted.
+
 ------------------------------------------------------------------------
 
 ## 80. Added missing-data, censoring, and stability support to RLCD.
@@ -1165,23 +1177,53 @@ estimated automatically.
 
 ------------------------------------------------------------------------
 
-## 83. Added the BFCI-Bryan and BFCI-Bryan-Score algorithms.
+## 83. Merged the BFCI-Bryan correctness machinery into Star-FCI.
 
-Two experimental latent-variable algorithms have been added. **BFCI-Bryan**
-extends the Star-FCI framework with sepset projection and re-selection,
-so that separating sets stay faithful to the current PAG as edges are
-removed, together with an optional I-map gate that requires each
-committed state to be an I-map of the independence test at a
-configurable significance level, and an option to re-harvest sepsets.
-**BFCI-Bryan-Score** adds RICF-BIC scoring to the removal step, so that
-a removal must be both legal and score-justified, with joint removals
-available when no single removal is legal.
+During the development cycle two experimental algorithms, BFCI-Bryan and
+BFCI-Bryan-Score, were added as separate arms for comparison against
+BFCI. They followed Bryan Andrews's formulation of the gated Star-FCI
+removal step: the state of the search is the committed sepset map alone,
+the carried graph is always the projection of that map, separating sets
+are re-selected rather than frozen when a candidate induces an illegal
+orientation, and an optional I-map gate requires each committed state to
+be an I-map of the independence test. The Score variant added a RICF-BIC
+scoring step to every gated move.
 
-Both algorithms memoize separating sets and legality checks across
-trials, track which trials have already failed so that redundant visits
-are skipped, and reuse precomputed Zhang MAGs rather than reconverting.
-Both now support mixed continuous and discrete data. Cost diagnostics
-for gate trials and skipped visits can be logged.
+For the release, that machinery has been moved into the base `StarFci`
+class, where it is shared by BFCI, GFCI, SP-FCI, and GRaSP-FCI, and the
+I-map gate and score step themselves now live in a single
+`CorrectnessGates` helper that is also used by FCIT and FCIT-ZM (see
+item 84). All five Star-FCI algorithms, and FCIT and FCIT-ZM, therefore
+offer the same three-way `fcitCorrectness` choice: 1 = guarantee that
+each committed state is an I-map of the test; 2 = require a strict score
+improvement, under RICF BIC on the converted MAG, for every removal; 3 =
+run the saturating step for stalled removals. The default is 1 for the
+algorithms exposed in the interface. Background knowledge, including
+tiers, forbidden and required edges, continues to be respected under all
+three options; parity tests confirm that each option produces the same
+PAG as the corresponding standalone fork did, with and without knowledge.
+
+BFCI-Bryan and BFCI-Bryan-Score no longer appear in the algorithm
+chooser. Their classes are retained, unregistered, so that sessions saved
+with them continue to load; such a session re-runs through BFCI with the
+equivalent correctness option (option 1 or 3 for BFCI-Bryan, depending on
+its saved I-map setting; option 2 for BFCI-Bryan-Score). The `usePass0`
+and `reharvestSepsets` options of the forks were not carried over and are
+ignored with a logged notice.
+
+The status of the three options should be kept distinct. Option 1 is
+proved to commit only states that assert no independence the test has
+not confirmed; its freedom from stalls rests on a conjecture about Markov
+equivalence of projections that has been checked exhaustively only on
+small graphs, and when `imapAlpha` is set equal to the test's alpha its
+accuracy on finite data is reduced. Option 3 is proved correct in the
+oracle under the GFCI assumptions. Option 2 is a heuristic filter and
+carries no correctness guarantee of its own; it requires a SEM BIC score
+with a zero structure prior.
+
+The consolidated BFCI is marked **experimental** for this release, since
+the default option is new and its behavior on real data at scale has not
+yet been measured.
 
 ------------------------------------------------------------------------
 
@@ -1190,9 +1232,13 @@ for gate trials and skipped visits can be logged.
 The several independent switches governing how strictly FCIT enforces
 correctness have been replaced by one `fcitCorrectness` parameter with
 three modes: guarantee that each committed state is an I-map of the
-test, require that no removal drops the score (using RICF BIC on the
-converted MAG), or run the saturating step for stalled removals. A
-`retrySepsetsOnRevert` option retries separator search for pairs whose
+test, require that every removal strictly improves the score (using RICF
+BIC on the converted MAG), or run the saturating step for stalled
+removals. The same parameter, with the same three meanings, now governs
+FCIT-ZM and the Star-FCI family (item 83), with the gates implemented
+once in a shared `CorrectnessGates` helper. FCIT-SL is deliberately
+excluded: it has no saturating step, and its Step-Lemma class walk is its
+own escape from stalls. A `retrySepsetsOnRevert` option retries separator search for pairs whose
 removal was reverted, and separator search itself has been refactored
 into a resumable sweep with conflict-driven mark-flip escalation.
 Logging reports which mode is active and why a removal was gated.
@@ -1209,16 +1255,17 @@ Background-knowledge handling has been moved into the base `StarFci`
 class, so the separate knowledge-preserving subclass is no longer
 needed, and the legality check now validates PAGs modulo knowledge,
 which gives a stricter guarantee without erasing marks that knowledge
-itself forced. Two new parameters are exposed across GFCI, BFCI,
-SP-FCI, GRaSP-FCI, and FCIT: `guaranteePag`, which enforces a final
-legality check and repair, and `logCiDetails`, which logs the
-conditional independence tests with their p-values. Separators found
+itself forced. A `guaranteePag` parameter, which enforces a final
+legality check and repair, is exposed on FCI, FCI-Max, and CFCI; the
+Star-FCI family certifies legality on every commit and so does not need
+it. Separators found
 during discriminating-path search are now remembered across trials,
 which materially speeds up rule R4 on large models, and a depth clamp
 bounds subset search in large possible-D-SEP pools. The unmaintained
 `StarFciOld` implementation has been removed. Two further experimental
-variants, **BFCI-C** and **BFCI-D**, explore sepset projection and a
-recursive-blocking fallback for R4.
+variants, **BFCI-C** and **BFCI-D**, explored sepset projection and a
+recursive-blocking fallback for R4; they are retained in the code base
+but are not registered in the interface.
 
 ------------------------------------------------------------------------
 
@@ -1685,6 +1732,22 @@ A new conversion method computes the PAG of a DAG with a timeout and an
 option for selection bias, so that a conversion that will not finish on
 a large graph can be abandoned rather than hanging the search or the
 interface that called it.
+
+------------------------------------------------------------------------
+
+## 114. Marked the newest latent-variable algorithms experimental.
+
+For this release the consolidated **BFCI** (item 83), the **LV
+heuristic**, and **RLCD** (items 79 and 80) carry the `@Experimental`
+annotation, so they appear in the search interface only when experimental
+algorithms are shown. Each is unit-tested, and BFCI has parity tests
+against the forks it replaces, but none has yet been measured on real
+data at scale under its release defaults, and the options of all three
+may still change. FCIT, FCIT-ZM, GFCI, SP-FCI, and GRaSP-FCI are not
+experimental; note, however, that GFCI, SP-FCI, and GRaSP-FCI now
+default to correctness option 1 rather than to the saturating step that
+earlier versions ran unconditionally, so their output on a given dataset
+can differ from 7.6.10.
 
 ------------------------------------------------------------------------
 
@@ -2227,9 +2290,10 @@ for datasets where the computation is not worth doing at all.
 104. Updated several parameter defaults and their documentation:
 `thresholdBHat` to 0.1 and `useBes` to true across the hybrid latent-variable
 algorithms, the last for correctness under faithfulness rather than for
-speed. The `@Experimental` annotation was added to PC-AR and removed from
-the LV heuristic, and the latent-variable classifications of the
-Trek-MIMIC and RFCI-BSC annotations were corrected.
+speed. The `@Experimental` annotation was added to PC-AR, and the
+latent-variable classifications of the Trek-MIMIC and RFCI-BSC annotations
+were corrected. (The LV heuristic was briefly promoted and then returned
+to experimental status for the release; see item 114 under New Features.)
 
 105. Persisted the user's answer to the latent-confounder question across
 sessions, so that a fresh search box defaults to the last choice made
@@ -2245,3 +2309,37 @@ module, documenting every public member and the private fields of
 serializable classes, adding the missing parameter, return, and throws
 tags, and correcting several comments that were inaccurate. No behavior
 changes.
+
+108. Added backward-compatibility stubs for every algorithm, test, score,
+and statistic class removed or renamed since 7.6.10 (BOSS-FCI, ICA-LiNGAM,
+ICA-LiNG-D, PAG-Sample-RFCI, the time-series rank test, the two
+"compatible possibly directed edge" statistics, IMaGES-BOSS, FCI-Cyclic-PW,
+the DG BIC test, the rank BIC score, BOSS-POD, DM-PC, and DM-FCIT), together
+with a stub for the renamed Adjustment Total Effects model in the
+interface, which resolves on loading to its successor. Tetrad sessions are
+plain Java serializations that record algorithm and model class names, so
+a missing class makes the whole session unloadable. Each stub keeps its
+original name, package, and serial version identifier, has its registration
+annotations commented out so that it does not appear in the interface, and
+delegates to its successor where one exists; the three with no successor
+load but refuse to run, with a message naming the replacement.
+
+109. Fixed the possible-collider predicate in ICD, which tested
+"not a definite noncollider" rather than the canonical rule "definite
+collider, or the endpoints are adjacent" used by Spirtes, Glymour, and
+Scheines and by the reference implementation. The two rules differ on
+circle-marked triples, so possible-D-SEP sets, and hence ICD's output on
+PAGs with circle endpoints, could be wrong. A unit test now distinguishes
+the two rules.
+
+110. Removed the stale guard in the six FCIT wrappers (FCIT, FCIT-ZM,
+FCIT-SL, and the Markov, MAG-Markov, and SL-score-check variants) that
+rejected d-separation oracle input unless GRaSP supplied the starting
+graph. BOSS has accepted a graph as an oracle since October, so the guard
+was wrong rather than cautious. In its place, a warning is logged when an
+oracle run starts from BOSS with BES turned off, since BES is what gives
+BOSS its CPDAG guarantee in the oracle.
+
+111. Fixed the elapsed time reported for searches run from an oracle
+graph, which was always zero because the timer was read only on the
+data-input branch of the search runner.
