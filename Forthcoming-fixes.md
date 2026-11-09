@@ -1,4 +1,4 @@
-# Updates for Version 7.6.11
+# Updates for Version 8.0.0
 
 *Page last updated: November 8, 2026.*
 
@@ -954,9 +954,11 @@ reporting of saturating steps.
 Several methods that have been superseded or that did not survive
 evaluation have been removed to reduce confusion:
 
--   **LegendreBicScore** and **LegendreLrIndTest** (orthogonal
-    polynomial mixed-data methods) have been removed, along with their
-    supporting utilities and documentation entries.
+-   **LegendreLrIndTest** (an orthogonal polynomial mixed-data method)
+    has been removed, and **LegendreBicScore** has been withdrawn from
+    the score chooser, along with their supporting utilities and
+    documentation entries. The score class itself remains in the library,
+    unregistered, so code that calls it directly still compiles.
 -   Legacy **Minimax CI** implementations (`MinimaxTRffIndTest`,
     `MinimaxTRffTest`, `NeykovMinimaxCITest`) have been removed in
     favor of the current implementation.
@@ -1949,7 +1951,8 @@ redundant row/column index checks.
 that dependent fields update consistently.
 
 62. Updated several parameter defaults in the documentation and code:
-`faskLeftRightRule` to 2, `twoCycleAlpha` to 0.05, `applyR1` to false,
+`faskLeftRightRule` to 2, `twoCycleAlpha` to 0.0, which turns two-cycle
+detection off unless the user raises it, `applyR1` to false,
 `excludeSelectionBias` to true, and `randomSelectionSize` to 0 with a
 lower bound of 0.
 
@@ -2222,8 +2225,7 @@ to cubic scaling in the number of variables, with caps and a kill switch
 for datasets where the computation is not worth doing at all.
 
 104. Updated several parameter defaults and their documentation:
-`thresholdBHat` to 0.1, `twoCycleAlpha` to 0.0 in the FASK-Pool
-documentation, and `useBes` to true across the hybrid latent-variable
+`thresholdBHat` to 0.1 and `useBes` to true across the hybrid latent-variable
 algorithms, the last for correctness under faithfulness rather than for
 speed. The `@Experimental` annotation was added to PC-AR and removed from
 the LV heuristic, and the latent-variable classifications of the
