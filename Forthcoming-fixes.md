@@ -1743,11 +1743,11 @@ annotation, so they appear in the search interface only when experimental
 algorithms are shown. Each is unit-tested, and BFCI has parity tests
 against the forks it replaces, but none has yet been measured on real
 data at scale under its release defaults, and the options of all three
-may still change. FCIT, FCIT-ZM, GFCI, SP-FCI, and GRaSP-FCI are not
-experimental; note, however, that GFCI, SP-FCI, and GRaSP-FCI now
-default to correctness option 1 rather than to the saturating step that
-earlier versions ran unconditionally, so their output on a given dataset
-can differ from 7.6.10.
+may still change. FCIT, FCIT-ZM, and FCIT-SL remain experimental, as
+they were in 7.6.10. GFCI, SP-FCI, and GRaSP-FCI are not experimental;
+note, however, that they now default to correctness option 1 rather than
+to the saturating step that earlier versions ran unconditionally, so
+their output on a given dataset can differ from 7.6.10.
 
 ------------------------------------------------------------------------
 
