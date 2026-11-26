@@ -57,7 +57,9 @@ Save Session Description...**. The description lists the session's boxes
 in order, how they are connected, where they sit, which model each box
 holds, and the choices made in it: the algorithm, test, and score of a
 search, the settings of a simulation, the specification of a
-discretization, the target and regressors of a regression, and so on.
+discretization, the target and regressors of a regression, which rows a
+selection keeps, how a split divides them, what a grid search compares,
+and so on.
 
 Settings are reported against their registered defaults. A parameter
 left at its default is not listed; one that was changed appears as
