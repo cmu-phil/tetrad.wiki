@@ -90,7 +90,8 @@ done and names any setting it could not restore.
 that repeats the session's searches through py-tetrad. The script calls
 the same algorithm classes the interface uses, with the same test, score,
 and parameters, reads data with the options recorded from the Load Data
-dialog, and passes background knowledge as text.
+dialog, and passes background knowledge as text. Each graph is printed,
+and saved as a text file that a Graph box in Tetrad can load.
 
 The export has limits, and a preview dialog states them before anything
 is saved. It lists each box as written into the script, left for the
