@@ -1,6 +1,6 @@
 # Updates for Version 8.0.1
 
-*Page last updated: November 25, 2026.*
+*Page last updated: November 26, 2026.*
 
 Interim up-to-date beta versions of the Tetrad launch JAR with the
 updates listed below can be downloaded using this link in **py-tetrad**:
@@ -224,8 +224,12 @@ deferring ties reached the best score found by any rule in 35 of 40
 searches, against 27 of 40 when ties were left out. It also took several
 times as many runs, and at 25 variables every search ran to its cap. With
 Yes, a higher cap on the number of runs is worth considering for larger
-problems. Whether deferring ties is a better use of those runs than more
-random starts was not tested.
+problems.
+
+In a later comparison at equal time, on 53 data sets of 12 to 50
+variables, more random starts (`numStarts`) with no splitting reached the
+best score and found the other top models more often than splitting did,
+with ties set aside or not and at split deltas of 2, 10, and 50.
 
 In 8.0.0, rounding decided which exact ties were set aside. A Top-K
 search with splitting therefore takes more runs by default than it did,
@@ -289,9 +293,18 @@ algorithm now offers them after a search, best first, as graphs, scores,
 and variable orders. With bootstrapping there are none to give, since
 the search is run on each resample.
 
-In py-tetrad, `TetradSearch` has a new `run_boss_topk`. The best graph
-is the result, as for any other search, and `get_topk_graphs()`,
-`get_topk_scores()`, and `get_topk_orders()` give the models kept.
+The algorithm also says how many runs the search made and whether its
+cap on runs, `maxRuns`, cut it short, that is, whether a placement that
+had been set aside was left unsearched. The console output says so too.
+Before, a search that reached its cap gave its models with nothing to
+show that they were the best of only part of what there was.
+
+In py-tetrad, `TetradSearch` has a new `run_boss_topk`, in Python and in
+the R class under `pytetrad/R`. The best graph is the result, as for any
+other search, and `get_topk_graphs()`, `get_topk_scores()`, and
+`get_topk_orders()` give the models kept. `get_topk_num_runs()` and
+`get_topk_stopped_by_max_runs()` give the number of runs and whether the
+cap cut the search short.
 
 ------------------------------------------------------------------------
 
