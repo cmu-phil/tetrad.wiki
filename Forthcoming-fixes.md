@@ -58,12 +58,13 @@ in order, how they are connected, where they sit, which model each box
 holds, and the choices made in it: the algorithm, test, and score of a
 search, the settings of a simulation, the specification of a
 discretization, the target and regressors of a regression, which rows a
-selection keeps, how a split divides them, what a grid search compares,
-and so on.
+selection keeps, how a split divides them, how a causal unmix box
+divides them into components, what a grid search compares and how its
+Markov checker is set, and so on.
 
 Settings are reported against their registered defaults. A parameter
 left at its default is not listed; one that was changed appears as
-`Changed: name = value (default d)`. To make that possible, 41 settings
+`Changed: name = value (default d)`. To make that possible, 78 settings
 used by boxes other than Search were added to the parameter registry.
 For data loaded from a file, the file name and the options chosen in the
 Load Data dialog are recorded too.
@@ -95,17 +96,27 @@ and parameters, reads data with the options recorded from the Load Data
 dialog, and passes background knowledge as text. Each graph is printed,
 and saved as a text file that a Graph box in Tetrad can load.
 
+A box that changes data, such as one that discretizes, selects rows,
+standardizes, or makes time-lagged data, is written as the box's own
+step, run on the data from the box above with the settings the box had.
+This is done for 34 kinds of data box that take their data from one data
+box and hold one data set. Four of them draw random numbers, and the
+script says that their data will not be the session's.
+
 The export has limits, and a preview dialog states them before anything
 is saved. It lists each box as written into the script, left for the
 user to complete by hand, not run, or left out, and offers **Save
-Script...** or **Cancel**. Boxes that change data, such as discretization
-or row selection, are not yet written as code; the script stops at such
-a step with a `NotImplementedError` that says what is needed.
+Script...** or **Cancel**. A simulation, a box that takes several data
+boxes as input or holds several data sets, and a box that works from
+what was selected by hand are not written as code; the script stops at
+such a step with a `NotImplementedError` that says what is needed.
 
 In testing, eleven searches across seven hand-built sessions gave the
 same graph from the generated script as in the session, and 40 of 41
 algorithms matched on a per-algorithm run. The one that differed,
-LiNGAM, also differs from itself between runs of the same script.
+LiNGAM, also differs from itself between runs of the same script. For 30
+kinds of data-changing box, the data the step gave in a script run under
+py-tetrad were the data the session's box held.
 
 ------------------------------------------------------------------------
 
@@ -502,3 +513,8 @@ cap cut the search short.
     the result in 14 of 30 data sets. With one start, BOSS Top-K with
     BES now gives what BOSS with BES gives. BOSS itself was not
     affected. BOSS Top-K results with BES on will differ from 8.0.0.
+
+27. Fixed the grid search editor's list of Markov checker tests, which
+    showed the test last chosen on the machine, in any box, and not the
+    test the box was using. A box whose checker used Fisher Z could show
+    another test. It now shows the box's own.
