@@ -518,3 +518,13 @@ cap cut the search short.
     showed the test last chosen on the machine, in any box, and not the
     test the box was using. A box whose checker used Fisher Z could show
     another test. It now shows the box's own.
+
+28. Fixed `get_adjustment_sets` in py-tetrad's `TetradSearch`. Called as
+    its example called it, with the source, the target, and then the
+    graph type, it gave the adjustment sets for the effect of the target
+    on the source. Called as its signature read, it failed. It now takes
+    them in that order and gives the sets for the effect of the source on
+    the target. Results got from it before should be redone. The same
+    method in the R class under `pytetrad/R`, which had stopped working,
+    now takes the graph type too, and that class's `markov_check` runs
+    again.
