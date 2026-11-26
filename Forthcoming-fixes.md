@@ -278,6 +278,20 @@ their latents.
 
 ------------------------------------------------------------------------
 
+## 14. Made the models kept by BOSS Top-K available to code.
+
+BOSS Top-K returned its best graph and printed the other models it kept
+to the console, where code that called it could not reach them. The
+algorithm now offers them after a search, best first, as graphs, scores,
+and variable orders. With bootstrapping there are none to give, since
+the search is run on each resample.
+
+In py-tetrad, `TetradSearch` has a new `run_boss_topk`. The best graph
+is the result, as for any other search, and `get_topk_graphs()`,
+`get_topk_scores()`, and `get_topk_orders()` give the models kept.
+
+------------------------------------------------------------------------
+
 # Bug fixes and technical improvements
 
 1.  Stopped the BOSS, BOSS Top-K, and CD-NOD BOSS-score wrappers from
@@ -464,3 +478,11 @@ their latents.
     search over single-edge deletions with an audit of FCIT's commits,
     whether RLCD places edges between indicators of one latent, and a
     harness that produces the manual's screenshots.
+
+26. Fixed BOSS Top-K with BES turned on. It ran BES on the graph of
+    whichever order was last scored, not on the graph its run had
+    arrived at, and then rearranged the order to fit that graph. With
+    three starts on 25 variables, turning BES on lowered the score of
+    the result in 14 of 30 data sets. With one start, BOSS Top-K with
+    BES now gives what BOSS with BES gives. BOSS itself was not
+    affected. BOSS Top-K results with BES on will differ from 8.0.0.
