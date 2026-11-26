@@ -64,7 +64,7 @@ Markov checker is set, and so on.
 
 Settings are reported against their registered defaults. A parameter
 left at its default is not listed; one that was changed appears as
-`Changed: name = value (default d)`. To make that possible, 78 settings
+`Changed: name = value (default d)`. To make that possible, 79 settings
 used by boxes other than Search were added to the parameter registry.
 For data loaded from a file, the file name and the options chosen in the
 Load Data dialog are recorded too.
@@ -528,3 +528,11 @@ cap cut the search short.
     method in the R class under `pytetrad/R`, which had stopped working,
     now takes the graph type too, and that class's `markov_check` runs
     again.
+
+29. Made the conditioning sets of the grid search box's Markov checker a
+    choice. Since December 2025 the box used one type whatever was
+    stored, and its editor had no control for it. The comparison
+    settings now have a **Markov Checker Conditioning Sets** list, the
+    choice is saved with the box, and a session description records it
+    when it is not the default. The default is unchanged: the ordered
+    local Markov property with sink elimination.
