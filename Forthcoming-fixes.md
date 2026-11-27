@@ -536,3 +536,13 @@ cap cut the search short.
     choice is saved with the box, and a session description records it
     when it is not the default. The default is unchanged: the ordered
     local Markov property with sink elimination.
+
+30. Added scores and tests for discrete and mixed data to the R class
+    under `pytetrad/R`, which offered only SEM BIC and Fisher Z: BDeu,
+    Chi Square, and G Square for discrete data, and the Conditional
+    Gaussian and Degenerate Gaussian scores and tests for mixed data.
+    Its `get_adjustment_sets` gained the Henckel pruning and O-set
+    options the Python one has. Also fixed `stable_fas` in that class's
+    `run_pc` and `run_fci`, which was set under a name Tetrad does not
+    have, so that asking for the unstable adjacency search had no
+    effect.
