@@ -317,6 +317,30 @@ other search, and `get_topk_graphs()`, `get_topk_scores()`, and
 `get_topk_stopped_by_max_runs()` give the number of runs and whether the
 cap cut the search short.
 
+## 15. Added notes on boxes and a note for the session.
+
+A note saying what a box is for can now be written on the box itself.
+Right-click the box and choose **Note...**, or press the **Add Note...**
+button in the box's window. A box that has a note shows a small yellow
+mark on its colored band, and resting the pointer on the box shows the
+note. The note belongs to the box and not to its contents, so it stays
+when the contents are destroyed, and goes with the box when the box is
+cloned or copied.
+
+A session has a note of its own, for what cannot be said of any one box.
+It is opened with **File \> Session Note...**, with the **Session Note**
+button at the foot of the box palette, or by right-clicking an empty part
+of the workbench.
+
+Both kinds of note are written into a session description, come back when
+a description is loaded, and appear as comments in a py-tetrad script.
+
+The **Note** button has been taken off the box palette, since a Note box
+was not attached to the box it was about. Sessions saved with Note boxes
+still load, and those boxes can still be read and changed. Notes add no
+field to the saved-session format, so sessions saved by earlier versions
+load as before.
+
 ------------------------------------------------------------------------
 
 # Bug fixes and technical improvements
