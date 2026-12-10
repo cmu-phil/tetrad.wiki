@@ -1,6 +1,6 @@
 # Updates for Version 8.0.1
 
-*Page last updated: November 26, 2026.*
+*Page last updated: December 10, 2026.*
 
 Interim up-to-date beta versions of the Tetrad launch JAR with the
 updates listed below can be downloaded using this link in **py-tetrad**:
@@ -22,12 +22,17 @@ number of bare errors with messages that say what is missing and where to
 supply it; and it makes the documented default of every parameter the
 value that is actually used.
 
-It also adds the LCD-NOD algorithm for latent structure in data gathered
-under several regimes, covariance-matrix input and an effective sample
-size for RLCD, loading of SEM instantiated models from XML and lavaan
-files, and further controls for FCIT and the Star-FCI family.
+It also adds two latent-variable searches, BOSS-MD, which uses a score
+and no tests, and FCIT-MC, which removes an edge only if the graph still
+does well on the Markov checker; the tiered background knowledge of
+Andrews, Spirtes, and Cooper (2020) as an option in the searches for a
+PAG; a per-edge penalty for the scores for mixed and nonlinear data; the
+LCD-NOD algorithm for latent structure in data gathered under several
+regimes; covariance-matrix input and an effective sample size for RLCD;
+loading of SEM instantiated models from XML and lavaan files; and
+further controls for FCIT and the Star-FCI family.
 
-Four correctness fixes deserve attention before results are relied on.
+Nine correctness fixes deserve attention before results are relied on.
 
 -   **BOSS results differ from 8.0.0.** A defect in the multi-threaded
     move, present in every build since March 9, 2026, put a node one
@@ -42,9 +47,24 @@ Four correctness fixes deserve attention before results are relied on.
     pair. See item 5 under Bug Fixes.
 -   **Two data loaders dropped columns silently** when a file began with
     a comment line. See item 18 under Bug Fixes.
+-   **Required edges could also be missing from the result of a search
+    for a PAG:** GFCI, GRaSP-FCI, SP-FCI, BFCI, FCIT-ZM, and FCIT-SL.
+    See item 31 under Bug Fixes.
+-   **The Markov checker could report a correct PAG or MAG as violating
+    Markov.** See item 32 under Bug Fixes. Fisher Z in the checker under
+    the EM and pairwise missing-data policies was also wrong; see item
+    33.
+-   **The Degenerate Gaussian test (DG-LRT)** was not a likelihood ratio
+    test for a discrete variable of three or more categories. See item
+    34 under Bug Fixes.
+-   **With tiers, BFCI, GFCI, GRaSP-FCI, SP-FCI, and FCIT conditioned on
+    later variables,** and removed true adjacencies by doing so. See
+    item 37 under Bug Fixes.
+-   **The "definitely direct" and "possibly direct" edge marks of a PAG
+    were the wrong way round.** See item 40 under Bug Fixes.
 
-LCD-NOD is marked experimental for this release, as RLCD and the
-consolidated BFCI were in 8.0.0.
+LCD-NOD, BOSS-MD, and FCIT-MC are marked experimental for this release,
+as RLCD and the consolidated BFCI were in 8.0.0.
 
 ------------------------------------------------------------------------
 
@@ -73,17 +93,22 @@ The description is meant to be read: by a collaborator, in a methods
 section, in a bug report, or by an LLM asked what an analysis did. It
 holds no data and no results.
 
+The menu item asks whether the description should be saved to a file or
+copied to the clipboard, for pasting into a mail message.
+
 ------------------------------------------------------------------------
 
 ## 2. Added loading of a session from a description.
 
 **File \> Load Session Description...** builds a new session from a
-description file. The boxes, connections, positions, and settings are
-recreated; the data are not, since the description does not hold them.
-Each box keeps its description until its model can be made, and applies
-it then, so that once data are supplied the algorithm, test, score, and
-parameters come back as they were. The loader reports what remains to be
-done and names any setting it could not restore.
+description, read from a file or pasted from the clipboard. Text around
+a pasted description, as in a mail message, does no harm. The boxes,
+connections, positions, and settings are recreated; the data are not,
+since the description does not hold them. Each box keeps its description
+until its model can be made, and applies it then, so that once data are
+supplied the algorithm, test, score, and parameters come back as they
+were. The loader reports what remains to be done and names any setting
+it could not restore.
 
 ------------------------------------------------------------------------
 
@@ -317,6 +342,8 @@ other search, and `get_topk_graphs()`, `get_topk_scores()`, and
 `get_topk_stopped_by_max_runs()` give the number of runs and whether the
 cap cut the search short.
 
+------------------------------------------------------------------------
+
 ## 15. Added notes on boxes and a note for the session.
 
 A note saying what a box is for can now be written on the box itself.
@@ -340,6 +367,211 @@ was not attached to the box it was about. Sessions saved with Note boxes
 still load, and those boxes can still be read and changed. Notes add no
 field to the saved-session format, so sessions saved by earlier versions
 load as before.
+
+------------------------------------------------------------------------
+
+## 16. Added BOSS-MD, a latent-variable search that uses a score and no tests.
+
+**BOSS-MD**, short for BOSS-MAG Descent, has been added to the search
+interface. It runs BOSS and takes the resulting DAG, which is a legal
+MAG. It then repeatedly tries to delete one edge, accepting a deletion
+only if a MAG score goes up and the graph stays a legal MAG. Before a
+deletion it may first move to another MAG in the same Markov equivalence
+class, by at most `magDescentMaxMarkChanges` changes (default 2) of the
+kind that Zhang and Spirtes (2005) show keep the class. The result is
+the PAG of the final MAG. The aim is to replace the testing steps of the
+hybrid searches (GFCI, BFCI, FCIT), which can undo good work done by
+BOSS, with scoring steps.
+
+It takes a score from the score chooser and no test, so it runs on
+continuous, discrete, and mixed data and on a covariance matrix. BOSS
+runs on the score chosen, and the MAG score is the imset score built
+from that same score (Andrews, Cooper, Richardson, and Spirtes 2022).
+The exact Gaussian MAG BIC is kept as an option with SEM BIC,
+`magDescentExactScore`, off by default. Background knowledge is
+supported, the tiered reading of item 18 included. Given a graph in
+place of data, the search runs from an m-separation oracle.
+
+What is established and what is not. In the large-sample limit a
+deletion is accepted only if the graph still contains the true
+distribution, so true adjacencies are not removed. The search is not
+known to reach the true equivalence class, and can stop with extra
+adjacencies left. Under an oracle, and run without its limits on the
+changes it may try, it returns the true PAG if no such stopping point
+lies beneath the graph BOSS returns; that condition is an assumption,
+not a result. True edges that BOSS missed are not restored. In a first
+small comparison on data it did about as well as BFCI and no better than
+FCIT.
+
+BOSS-MD is marked **experimental**. In interim builds it was listed as
+BOSS-MAG Descent; choices saved under that name still work. GMAS, an
+earlier search of the same kind, is deprecated and no longer listed in
+the interface. Sessions that used it still load.
+
+------------------------------------------------------------------------
+
+## 17. Added FCIT-MC, FCIT with a Markov-check gate.
+
+**FCIT-MC** removes an edge only if the graph after the removal still
+does well on the Markov checker's statistics, compared with a threshold
+(`markovCheckGateThreshold`, default 0.05) and with the graph before the
+removal. If the starting graph passes the Markov check, the result does
+too. If the starting graph fails, the search cannot repair it and says
+so in the log; a smaller penalty discount usually helps.
+
+`markovCheckGateConditioningSetType` chooses which implied
+independencies the gate tests: 1 for the Ordered Local Markov Property,
+which is the default, or 2 for Recursive Blocking. These are the Markov
+checker's conditioning set types of the same names. A result is
+guaranteed to pass only for the type the gate used, so check it in the
+Markov checker with the same type.
+
+A pass is weaker evidence here than for a graph chosen another way,
+since the search selects on the same statistics from the same data.
+Under an m-separation oracle with a BOSS start, FCIT-MC returned the
+true PAG on 100 of 100 random DAGs of 12 variables, 3 of them latent;
+that is checked, not proved. FCIT-MC is marked **experimental**.
+
+------------------------------------------------------------------------
+
+## 18. Added tiered background knowledge as an option in searches for a PAG.
+
+By default, tiers say that a variable in a later tier does not cause one
+in an earlier tier. A search for a PAG then puts an arrowhead at the
+later variable, and an edge across tiers can still come out as `a o-> b`
+or `a <-> b`. Andrews, Spirtes, and Cooper (2020) define tiered
+background knowledge more strongly: an earlier variable is a cause of
+any later variable it is adjacent to, so every edge across tiers is
+`a --> b`.
+
+A new parameter, `tieredBackgroundKnowledge`, off by default, selects
+that reading in FCI, FCI-Max, CFCI, RFCI, GFCI, GRaSP-FCI, SP-FCI, BFCI,
+FCIT, FCIT-ZM, FCIT-SL, FCIT-MC, LV-Heuristic, and BOSS-MD. The
+knowledge must then be of the paper's kind: every variable in a tier, at
+least two tiers, and nothing else, so no forbidden or required edges.
+Otherwise the search stops and lists the reasons.
+
+The paper's procedure runs FCI once for each tier; Tetrad applies the
+reading in a single run. Under an independence oracle the single run
+gave the paper's own answers for its Figures 3 and 7, and the same PAG
+as the paper's procedure on 500 of 500 random models. That the two agree
+in general is argued, not proved. On simulated data where the assumption
+held, the option turned about 200 circles into tails, right about 96 to
+98 times in 100, and left the adjacencies as they were. Where the
+assumption failed, wrong tails went from 6 to 30 for BFCI and from 6 to
+35 for FCIT.
+
+Use the option only if an earlier variable that is adjacent to a later
+one is a cause of it. A directed edge does not rule out a latent common
+cause in addition. The paper assumes no selection bias. For data ordered
+in time, it applies when latent confounding is within a time and not
+across times.
+
+In py-tetrad, `TetradSearch` takes `tiered_background_knowledge=True` on
+each of its searches for a PAG, and
+`check_tiered_background_knowledge()` lists what in the knowledge is in
+the way. Code that builds a search class directly can call
+`knowledge.asTieredBackgroundKnowledge(names)` and give the search the
+copy it returns.
+
+------------------------------------------------------------------------
+
+## 19. Added a per-edge penalty to DG-BIC and BF-BIC, and a one-equation option to BF-LRT.
+
+BIC charges its penalty for each parameter. An edge between two discrete
+variables of several categories has many parameters, so the score asks
+far more evidence for it than for an edge between continuous variables,
+and misses such edges more often; the graph then tends to fail a Markov
+check. With the new `penaltyPerEdge` option, DG-BIC and BF-BIC charge
+the penalty for each edge instead, at the level of evidence the penalty
+discount implies for an edge between two continuous variables. For
+DG-BIC, data with no discrete variable give the same result either way.
+The option is off by default and is not part of the published scores.
+
+BF-LRT and BF-BIC as published treat every basis column of a variable as
+a response. The mean of a higher-order column given two or more other
+variables is not a sum of functions of them one at a time. So BF-LRT
+rejected true independencies, in 83 percent of tests at level 0.05 on
+linear Gaussian data with two common causes, and BF-BIC added edges
+between variables that share parents. BF-BIC already had an option for
+this, `doOneEquationOnly`, under which only the raw variable is a
+response. BF-LRT now reads the same option. With it on, true CPDAGs of
+linear Gaussian data failed the Markov checker 3 times in 40, where they
+failed 6 times in 40 with Fisher Z. On nonlinear data the one-equation
+test is much better than the published one but is not exact.
+
+`doOneEquationOnly` is off by default, which gives the score and test as
+published. With it on, BF-BIC is not score-equivalent, so BOSS or GRaSP
+is to be preferred to FGES. For BF-BIC the per-edge penalty helped only
+together with the one-equation option.
+
+In py-tetrad, `use_degenerate_gaussian_score` and
+`use_basis_function_bic` take `penalty_per_edge`, and
+`do_one_equation_only` on `use_basis_function_lrt` now reaches the test.
+
+------------------------------------------------------------------------
+
+## 20. Added an endpointwise ensemble for bootstrap results.
+
+The **Ensemble Display** menu of a graph from a bootstrap search has a
+new choice, **Endpointwise**, which votes on each endpoint mark
+separately. An edge is kept if it is present in at least the edge
+threshold's fraction of the resamples, 0.5 by default. An arrowhead or
+tail is kept if it sits at that endpoint in at least the mark
+threshold's fraction of all the resamples, 0.9 by default. Any other
+endpoint of a kept edge is shown as a circle, meaning not settled by the
+resamples. The other choices vote on the whole edge type, so an edge
+whose two marks are each stable but whose joint type is split is
+dropped, or shown with an unstable mark.
+
+The result is a summary for reading, mark by mark. It is generally not a
+legal graph of the search's type. In ten FCIT searches with 50 resamples
+at the default penalty discount, the arrowheads that were right went
+from 96 of 108 in the plain result to 53 of 53 at sample size 1000, and
+from 120 of 137 to 97 of 100 at 5000. Tails improved but were not made
+reliable. That is one simulation design.
+
+------------------------------------------------------------------------
+
+## 21. Added background knowledge to Causal Unmix.
+
+The Causal Unmix box now takes a Knowledge box as a second parent. For
+each variable, Causal Unmix picks by correlation the variables it will
+regress on before it looks for components. With knowledge, a variable
+that the knowledge forbids as a parent of the target, by tiers or by a
+forbidden edge, is not a candidate, and a required parent is always
+included. The knowledge plays no other part. A session description
+records it.
+
+------------------------------------------------------------------------
+
+## 22. Made the Stats List box choose what to compare to.
+
+When a comparison is first opened, the Stats List box now chooses
+"Compare to Truth", "Compare to CPDAG", or "Compare to PAG" from the
+kinds of edges in the estimated graph. The choice can still be changed
+from the menu. Two limits: a DAG search whose result happens to have
+every edge compelled is compared to the CPDAG, and the
+Misclassifications and Edgewise Comparison boxes still need the choice
+made by hand.
+
+------------------------------------------------------------------------
+
+## 23. Renamed the statistics for PAG and MAG searches to one scheme.
+
+The statistics for assessing a search for a PAG or MAG, 85 of them, now
+follow one pattern, Subject-Property-Measure in plain words: for example
+`Bidir-LatentTrek-N` for the number of bidirected edges with a
+latent-source trek in the true DAG, and `Arrow-Prec-DAG` for arrowhead
+precision against the true DAG. A name has no spaces, arrows, or
+brackets, so it is safe as a column name.
+
+Every description names the kind of graph it is about, so the statistics
+can be found in the Stats List chooser by typing "PAG" or "MAG". Where a
+statistic has a known value for a correct PAG, its description says so.
+Statistics that compute the same number share a name. Choices saved
+under the old names still load. Several of these statistics were also
+corrected; see item 41 under Bug Fixes.
 
 ------------------------------------------------------------------------
 
@@ -498,11 +730,12 @@ load as before.
     could snap a node to the grid, and the placement of session nodes
     when the workbench is zoomed.
 
-21. Renamed the abbreviation of the statistic that counts estimated
-    bidirected edges whose endpoints share a direct latent common parent
-    in the true DAG, from "\<-\> Correct" to "#X\<-\>Y,X\<-L-\>Y", since
-    it does not count bidirected edges of the true PAG. Sessions saved
-    with the old abbreviation still select it.
+21. Renamed the statistic that counts estimated bidirected edges whose
+    endpoints share a direct latent common parent in the true DAG, from
+    "\<-\> Correct" to `Bidir-LatentParent-N`, since it does not count
+    bidirected edges of the true PAG. The name follows the scheme of
+    item 23 under New Features. Sessions saved with either of the older
+    abbreviations still select it.
 
 22. The search class behind PC-MB, called directly, refuses an empty or
     null target with a message. The check in the multi-threaded BOSS
@@ -570,3 +803,218 @@ load as before.
     `run_pc` and `run_fci`, which was set under a name Tetrad does not
     have, so that asking for the unstable adjacency search had no
     effect.
+
+31. Fixed GFCI, GRaSP-FCI, SP-FCI, BFCI, FCIT-ZM, and FCIT-SL, which
+    could remove a required edge. Their edge-removal step did not skip
+    required adjacencies, so a required edge between two variables that
+    the data tested as independent was taken out. In a test over eleven
+    search configurations on random models with latent variables, 120 of
+    264 required edges were missing from the results; none are now. FCI,
+    RFCI, and FCIT were not affected.
+
+    A required edge is now always in the graph. In a few percent of
+    random models it comes back without its orientation. When the graph
+    with its knowledge marks is not a legal PAG, these searches return
+    the graph without the knowledge marks, and say so in the log. That
+    behavior is not new.
+
+32. Fixed a defect in the Markov checker for graphs with bidirected
+    edges. The Markov blanket of a variable could include the variable
+    itself when a path of colliders led back to it. The ordered local
+    Markov and Markov blanket checks then tested some independencies
+    conditional on one of the two variables being tested, which always
+    look dependent. Graphs with bidirected edges, correct PAGs included,
+    could be reported as violating Markov when they did not. Markov
+    checker results for PAGs and MAGs from earlier versions should be
+    rerun.
+
+33. Fixed the Markov checker's Stop button, and its speed for tests that
+    are expensive to set up. The checker reset its test's rows before
+    every fact, even when all rows were used. For BF-LRT with the EM
+    missing-data policy this reran the whole EM estimate for each fact,
+    which could take minutes each and could not be stopped. The checker
+    now leaves the test alone unless a fraction of the sample is asked
+    for, and the EM estimate stops when Stop is pressed. Opening the
+    checker no longer starts extra background processes, and setting
+    parameters no longer freezes the window.
+
+    The same change corrects Fisher Z under the EM and pairwise policies
+    in the Markov checker, which had in fact been run with test-wise
+    deletion. Markov checker results for Fisher Z under those policies
+    should be rerun.
+
+34. Corrected the Degenerate Gaussian likelihood ratio test (DG-LRT) for
+    discrete variables of three or more categories. For a test whose
+    first variable was such a variable, the statistic was not the
+    likelihood ratio and had too few degrees of freedom. The test gave a
+    different answer when the two variables were named in the other
+    order, or when a variable's categories were numbered differently,
+    and its p-values were not uniform under independence, so that
+    correct graphs often failed the Markov checker. The statistic is now
+    the likelihood ratio of the Degenerate Gaussian score. DG-LRT
+    results on data with such variables will change.
+
+35. Fixed the Lee and Hastie simulation, which left some latent
+    variables in the data. A latent variable that the simulation made
+    discrete was kept as a measured column, while the true graph still
+    called it latent. Simulations with latent variables from this model
+    should be rerun.
+
+36. Stopped the linear SEM simulation from changing the caller's Fisher
+    Z settings. It set the shrinkage mode to Ledoit-Wolf and the
+    regularization to 0.001 in the parameters it was given. Neither
+    affects the simulation, but a Fisher Z test built afterwards from
+    the same parameters shrank its correlations. On true CPDAGs of
+    linear Gaussian data the Markov checker then failed 39 times in 40,
+    against 3 with the registered defaults. Also fixed BF-BIC with the
+    one-equation option for a discrete child, which was scored on the
+    first of its indicator columns only.
+
+37. Stopped BFCI, GFCI, GRaSP-FCI, SP-FCI, FCIT, and FCIT-MC from
+    conditioning on variables that the tiers place later than both
+    variables under test. Such a variable causes neither of the two and
+    is never needed to separate them, and each further conditioning set
+    tried is another chance for a test to accept an independence that is
+    not there. In one test, 2,488 of the 2,952 tests BFCI made
+    conditioned on a later variable.
+
+    On simulated data with tiers, BFCI kept more true adjacencies, with
+    adjacency recall going from 0.485 to 0.585 in one design, and
+    adjacency precision did not change. The share of arrowheads that are
+    right fell by one to three points. For FCIT at its defaults the
+    change removed about a third of the tests and left 37 of 40 graphs
+    as they were. Results of these searches with tiers will differ from
+    8.0.0.
+
+    Only tiers are consulted, and a variable in no tier is never
+    excluded. The argument that nothing is lost assumes the tiers are
+    true; it is argued, not machine-checked. FCI already had the filter.
+    FCIT-ZM and FCIT-SL do not have it yet.
+
+38. Bounded the memory used by test-wise deletion. Two caches, of rows
+    and of covariances, grew without limit, so that a long search with a
+    test under test-wise deletion could run out of memory. On mixed data
+    of 19 variables and 32,000 rows that happened after about 2,100
+    tests on a one-gigabyte heap. The same run now stays under 75
+    megabytes for 24,000 tests, is about twice as fast, and gives the
+    same p-values.
+
+    A caution, now stated in the code's documentation of the Degenerate
+    Gaussian score: test-wise deletion should not be used with a score
+    search (BOSS, GRaSP, SP, FGES). Two parent sets of one variable are
+    then scored on different rows, and false edges are added at a rate
+    that does not fall with the sample size: in 29 to 50 of 100
+    simulated data sets, against 0 to 8 with the pairwise covariance.
+    Use the pairwise or EM covariance policy for such searches.
+    Test-wise deletion remains sound for a single independence test. The
+    combination is documented, not prevented.
+
+39. Fixed the Ensemble Display menu, in which no choice other than
+    Median had any effect. Since a change of October 2026 a search
+    result reached the workbench without its sampling graph, and every
+    other choice failed with an error that reached only the console. The
+    menu works again, and is greyed out, with a tooltip, for a graph
+    that has no sampling graph.
+
+40. Fixed the PAG edge marks "definitely direct" and "possibly direct",
+    which had been the wrong way round since November 2024. An edge from
+    X to Y is now marked definitely direct when no other potentially
+    directed path leads from X to Y. On the true PAGs of 400 random
+    DAGs, every edge now marked definitely direct is direct in the DAG,
+    664 of 664; before, 763 of 915 were. The thick edges in the graph
+    workbench and the statistics that count these edges change
+    accordingly. A graph saved as text with its marks keeps the old
+    marks until it is marked up again.
+
+41. Corrected several statistics for PAG and MAG searches, named as in
+    item 23 under New Features.
+
+    -   `PAG-Maximal` gave no value for a graph that is not maximal,
+        where it should give 0, so its row disappeared from the table
+        exactly when it mattered.
+    -   `MAG-Legal` read 0 for every PAG with a circle endpoint.
+    -   `Visible-NoLatentParent-N` and
+        `Visible-Compatible-NotAncestor-N` read 0 unless another
+        statistic had run first.
+    -   `Compatible-N`, and the other statistics restricted to edges
+        compatible with the true PAG, counted edges that the true PAG
+        lacks.
+    -   `Bidir-LatentTrek-N` now counts only treks whose source is
+        latent. The weaker count, a latent common ancestor of any kind,
+        is kept as `Bidir-LatentAncestor-N`.
+    -   Three statistics that need a true graph were offered for
+        empirical data, and three that do not need one failed without
+        it.
+
+42. Made BOSS Top-K take its random starts as BOSS does. Each start of
+    Top-K now begins from the order the last one ended at, as in BOSS.
+    With several starts and no splitting the two had differed for this
+    reason alone.
+
+43. Made dialogs open on the monitor the Tetrad window is on. With
+    Tetrad on an external monitor, a dialog with no parent window came
+    up on the primary screen. Fifteen such dialogs now name their
+    parent, and any other dialog that opens on a different monitor from
+    the window it belongs to is moved over that window.
+
+    Also fixed a failure to start. On a machine where no session had
+    ever been saved or loaded, Tetrad stopped with an error before its
+    window appeared. This affected 8.0.0.
+
+44. Fixed the slow display of a large result of a latent-variable
+    search. The edge marks of a PAG were computed on the workbench's own
+    graph, which put a copy of the whole graph on the Undo stack eight
+    times for each directed edge, every time the box was opened.
+    Reopening a Search box on a PAG of 545 nodes and 1,256 edges took 27
+    seconds and now takes 1. The search itself was never run again.
+
+    Sped up the Richards layout for large graphs, and stopped the
+    workbench laying out a new graph twice. Layouts of graphs above
+    roughly 300 nodes and 600 edges can differ from before, since the
+    work spent on reducing edge crossings now has a limit.
+
+45. Removed superseded latent-variable search classes, and renamed two.
+    Twenty search classes that were earlier or experimental versions of
+    BFCI, GFCI, GRaSP-FCI, SP-FCI, FCIT, FCIT-ZM, and FCIT-SL, and that
+    no algorithm in the interface used, have been removed from
+    `edu.cmu.tetrad.search`: `StarFciOriginal`, `StarFciGuaranteePag`,
+    `StarFciKeepKnowledgeOrientations`, `StarFciB`, `StarFciC`,
+    `StarFciD`, `BfciC`, `BfciD`, `BfciBryan`, `BfciBryanScore`,
+    `BfciScoreCheck`, `FcitKeepKnowledgeOrientations`, `FcitMarkov`,
+    `FcitMagMarkov`, `Fcit2`, `FcitZm2`, `FcitSl2`, `FcitSlScoreCheck`,
+    and the classes that were named `FcitZm` and `FcitSl` in 8.0.0.
+
+    The classes that FCIT-ZM and FCIT-SL run,
+    `FcitZmKeepKnowledgeOrientations` and
+    `FcitSlKeepKnowledgeOrientations`, are now named `FcitZm` and
+    `FcitSl`. Code that used the long names should use the short ones.
+    Code that called `FcitZm` or `FcitSl` directly needs no change and
+    now gets the current class, which keeps background knowledge. The
+    algorithms listed in the interface are unchanged, and saved sessions
+    still load.
+
+46. Fixed py-tetrad's `TetradSearch`, which could not be imported on an
+    installation without the `networkx` package. An unused import of it
+    had been in the module since October 2026, and `networkx` is not
+    among py-tetrad's requirements. Also, `use_basis_function_lrt` no
+    longer warns that `do_one_equation_only` is ignored, which stopped
+    being true with item 19 under New Features.
+
+47. Corrected the spelling of "Random Forward DAG" in the interface, and
+    spelled out FFML as Fourier-Feature Marginal Likelihood.
+
+48. Added tests that guard the above: that required edges are in the
+    result of every search for a PAG; that BFCI and FCIT make no test on
+    a later tier; that the Markov blanket of a variable leaves the
+    variable out; that the Markov checker stops when asked and keeps a
+    test's rows; that the edge marks of a PAG are computed without
+    changing the graph; that the renamed statistics are found under
+    their old names; and that a session saved before BOSS-MD took a
+    score still loads.
+
+49. Added study harnesses for the work above: the precision of
+    latent-variable searches from sample, FCIT-MC against FCIT, the
+    Markov checker with DG-LRT and with BF-LRT on simulated mixed and
+    nonlinear data, Causal Unmix with knowledge, and, for BOSS-MD, the
+    stopping points under an oracle and the agreement of the imset score
+    with the exact MAG score.
