@@ -22,15 +22,14 @@ number of bare errors with messages that say what is missing and where to
 supply it; and it makes the documented default of every parameter the
 value that is actually used.
 
-It also adds two latent-variable searches, BOSS-MD, which uses a score
-and no tests, and FCIT-MC, which removes an edge only if the graph still
-does well on the Markov checker; the tiered background knowledge of
-Andrews, Spirtes, and Cooper (2020) as an option in the searches for a
-PAG; a per-edge penalty for the scores for mixed and nonlinear data; the
-LCD-NOD algorithm for latent structure in data gathered under several
-regimes; covariance-matrix input and an effective sample size for RLCD;
-loading of SEM instantiated models from XML and lavaan files; and
-further controls for FCIT and the Star-FCI family.
+It also adds FCIT-MC, a latent-variable search that removes an edge only
+if the graph still does well on the Markov checker; the tiered background
+knowledge of Andrews, Spirtes, and Cooper (2020) as an option in the
+searches for a PAG; a per-edge penalty for the scores for mixed and
+nonlinear data; the LCD-NOD algorithm for latent structure in data
+gathered under several regimes; covariance-matrix input and an effective
+sample size for RLCD; loading of SEM instantiated models from XML and
+lavaan files; and further controls for FCIT and the Star-FCI family.
 
 Nine correctness fixes deserve attention before results are relied on.
 
@@ -63,8 +62,8 @@ Nine correctness fixes deserve attention before results are relied on.
 -   **The "definitely direct" and "possibly direct" edge marks of a PAG
     were the wrong way round.** See item 40 under Bug Fixes.
 
-LCD-NOD, BOSS-MD, and FCIT-MC are marked experimental for this release,
-as RLCD and the consolidated BFCI were in 8.0.0.
+LCD-NOD and FCIT-MC are marked experimental for this release, as RLCD
+and the consolidated BFCI were in 8.0.0.
 
 ------------------------------------------------------------------------
 
@@ -370,47 +369,7 @@ load as before.
 
 ------------------------------------------------------------------------
 
-## 16. Added BOSS-MD, a latent-variable search that uses a score and no tests.
-
-**BOSS-MD**, short for BOSS-MAG Descent, has been added to the search
-interface. It runs BOSS and takes the resulting DAG, which is a legal
-MAG. It then repeatedly tries to delete one edge, accepting a deletion
-only if a MAG score goes up and the graph stays a legal MAG. Before a
-deletion it may first move to another MAG in the same Markov equivalence
-class, by at most `magDescentMaxMarkChanges` changes (default 2) of the
-kind that Zhang and Spirtes (2005) show keep the class. The result is
-the PAG of the final MAG. The aim is to replace the testing steps of the
-hybrid searches (GFCI, BFCI, FCIT), which can undo good work done by
-BOSS, with scoring steps.
-
-It takes a score from the score chooser and no test, so it runs on
-continuous, discrete, and mixed data and on a covariance matrix. BOSS
-runs on the score chosen, and the MAG score is the imset score built
-from that same score (Andrews, Cooper, Richardson, and Spirtes 2022).
-The exact Gaussian MAG BIC is kept as an option with SEM BIC,
-`magDescentExactScore`, off by default. Background knowledge is
-supported, the tiered reading of item 18 included. Given a graph in
-place of data, the search runs from an m-separation oracle.
-
-What is established and what is not. In the large-sample limit a
-deletion is accepted only if the graph still contains the true
-distribution, so true adjacencies are not removed. The search is not
-known to reach the true equivalence class, and can stop with extra
-adjacencies left. Under an oracle, and run without its limits on the
-changes it may try, it returns the true PAG if no such stopping point
-lies beneath the graph BOSS returns; that condition is an assumption,
-not a result. True edges that BOSS missed are not restored. In a first
-small comparison on data it did about as well as BFCI and no better than
-FCIT.
-
-BOSS-MD is marked **experimental**. In interim builds it was listed as
-BOSS-MAG Descent; choices saved under that name still work. GMAS, an
-earlier search of the same kind, is deprecated and no longer listed in
-the interface. Sessions that used it still load.
-
-------------------------------------------------------------------------
-
-## 17. Added FCIT-MC, FCIT with a Markov-check gate.
+## 16. Added FCIT-MC, FCIT with a Markov-check gate.
 
 **FCIT-MC** removes an edge only if the graph after the removal still
 does well on the Markov checker's statistics, compared with a threshold
@@ -434,7 +393,7 @@ that is checked, not proved. FCIT-MC is marked **experimental**.
 
 ------------------------------------------------------------------------
 
-## 18. Added tiered background knowledge as an option in searches for a PAG.
+## 17. Added tiered background knowledge as an option in searches for a PAG.
 
 By default, tiers say that a variable in a later tier does not cause one
 in an earlier tier. A search for a PAG then puts an arrowhead at the
@@ -446,10 +405,10 @@ any later variable it is adjacent to, so every edge across tiers is
 
 A new parameter, `tieredBackgroundKnowledge`, off by default, selects
 that reading in FCI, FCI-Max, CFCI, RFCI, GFCI, GRaSP-FCI, SP-FCI, BFCI,
-FCIT, FCIT-ZM, FCIT-SL, FCIT-MC, LV-Heuristic, and BOSS-MD. The
-knowledge must then be of the paper's kind: every variable in a tier, at
-least two tiers, and nothing else, so no forbidden or required edges.
-Otherwise the search stops and lists the reasons.
+FCIT, FCIT-ZM, FCIT-SL, FCIT-MC, and LV-Heuristic. The knowledge must
+then be of the paper's kind: every variable in a tier, at least two
+tiers, and nothing else, so no forbidden or required edges. Otherwise
+the search stops and lists the reasons.
 
 The paper's procedure runs FCI once for each tier; Tetrad applies the
 reading in a single run. Under an independence oracle the single run
@@ -476,7 +435,7 @@ copy it returns.
 
 ------------------------------------------------------------------------
 
-## 19. Added a per-edge penalty to DG-BIC and BF-BIC, and a one-equation option to BF-LRT.
+## 18. Added a per-edge penalty to DG-BIC and BF-BIC, and a one-equation option to BF-LRT.
 
 BIC charges its penalty for each parameter. An edge between two discrete
 variables of several categories has many parameters, so the score asks
@@ -511,7 +470,7 @@ In py-tetrad, `use_degenerate_gaussian_score` and
 
 ------------------------------------------------------------------------
 
-## 20. Added an endpointwise ensemble for bootstrap results.
+## 19. Added an endpointwise ensemble for bootstrap results.
 
 The **Ensemble Display** menu of a graph from a bootstrap search has a
 new choice, **Endpointwise**, which votes on each endpoint mark
@@ -533,7 +492,7 @@ reliable. That is one simulation design.
 
 ------------------------------------------------------------------------
 
-## 21. Added background knowledge to Causal Unmix.
+## 20. Added background knowledge to Causal Unmix.
 
 The Causal Unmix box now takes a Knowledge box as a second parent. For
 each variable, Causal Unmix picks by correlation the variables it will
@@ -545,7 +504,7 @@ records it.
 
 ------------------------------------------------------------------------
 
-## 22. Made the Stats List box choose what to compare to.
+## 21. Made the Stats List box choose what to compare to.
 
 When a comparison is first opened, the Stats List box now chooses
 "Compare to Truth", "Compare to CPDAG", or "Compare to PAG" from the
@@ -557,7 +516,7 @@ made by hand.
 
 ------------------------------------------------------------------------
 
-## 23. Renamed the statistics for PAG and MAG searches to one scheme.
+## 22. Renamed the statistics for PAG and MAG searches to one scheme.
 
 The statistics for assessing a search for a PAG or MAG, 85 of them, now
 follow one pattern, Subject-Property-Measure in plain words: for example
@@ -734,7 +693,7 @@ corrected; see item 41 under Bug Fixes.
     endpoints share a direct latent common parent in the true DAG, from
     "\<-\> Correct" to `Bidir-LatentParent-N`, since it does not count
     bidirected edges of the true PAG. The name follows the scheme of
-    item 23 under New Features. Sessions saved with either of the older
+    item 22 under New Features. Sessions saved with either of the older
     abbreviations still select it.
 
 22. The search class behind PC-MB, called directly, refuses an empty or
@@ -927,7 +886,7 @@ corrected; see item 41 under Bug Fixes.
     marks until it is marked up again.
 
 41. Corrected several statistics for PAG and MAG searches, named as in
-    item 23 under New Features.
+    item 22 under New Features.
 
     -   `PAG-Maximal` gave no value for a graph that is not maximal,
         where it should give 0, so its row disappeared from the table
@@ -998,23 +957,22 @@ corrected; see item 41 under Bug Fixes.
     had been in the module since October 2026, and `networkx` is not
     among py-tetrad's requirements. Also, `use_basis_function_lrt` no
     longer warns that `do_one_equation_only` is ignored, which stopped
-    being true with item 19 under New Features.
+    being true with item 18 under New Features.
 
-47. Corrected the spelling of "Random Forward DAG" in the interface, and
-    spelled out FFML as Fourier-Feature Marginal Likelihood.
+47. Deprecated GMAS, which is no longer listed in the interface.
+    Sessions that used it still load. Also corrected the spelling of
+    "Random Forward DAG" in the interface, and spelled out FFML as
+    Fourier-Feature Marginal Likelihood.
 
 48. Added tests that guard the above: that required edges are in the
     result of every search for a PAG; that BFCI and FCIT make no test on
     a later tier; that the Markov blanket of a variable leaves the
     variable out; that the Markov checker stops when asked and keeps a
     test's rows; that the edge marks of a PAG are computed without
-    changing the graph; that the renamed statistics are found under
-    their old names; and that a session saved before BOSS-MD took a
-    score still loads.
+    changing the graph; and that the renamed statistics are found under
+    their old names.
 
 49. Added study harnesses for the work above: the precision of
     latent-variable searches from sample, FCIT-MC against FCIT, the
     Markov checker with DG-LRT and with BF-LRT on simulated mixed and
-    nonlinear data, Causal Unmix with knowledge, and, for BOSS-MD, the
-    stopping points under an oracle and the agreement of the imset score
-    with the exact MAG score.
+    nonlinear data, and Causal Unmix with knowledge.
